@@ -2,7 +2,7 @@ name: Automated CTI Feed Ingestion
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 6 */2 * *' # Runs every 2 days (~15 deploys/month = well within Netlify's 300 free credits)
   workflow_dispatch:
 
 permissions:
