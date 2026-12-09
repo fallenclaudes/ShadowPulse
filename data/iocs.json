@@ -1,69 +1,1638 @@
 [
   {
-    "id": "ioc-101",
-    "ioc": "185.220.101.44:443",
+    "id": "2086761",
+    "ioc": "216.126.86.110:48023",
     "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Lumma Stealer",
-    "confidence": 95,
-    "firstSeen": "2026-12-08 09:12:00 UTC",
+    "threatType": "payload_delivery",
+    "malware": "Mirai",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 21:24:35 UTC",
     "tags": [
-      "LummaC2",
-      "ClickFix",
-      "C2"
+      "Dropper",
+      "Mirai"
     ]
   },
   {
-    "id": "ioc-102",
-    "ioc": "verify-human-check[.]cloud",
+    "id": "2086759",
+    "ioc": "https://spoo.me/alore-xuyg",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Remus",
+    "confidence": 100,
+    "firstSeen": "2026-12-09 21:22:13 UTC",
+    "tags": [
+      "alore",
+      "RemusStealer"
+    ]
+  },
+  {
+    "id": "2086760",
+    "ioc": "https://spoo.me/alore-m2-xuyg",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Remus",
+    "confidence": 100,
+    "firstSeen": "2026-12-09 21:22:13 UTC",
+    "tags": [
+      "alore",
+      "RemusStealer"
+    ]
+  },
+  {
+    "id": "2086757",
+    "ioc": "ra0.beka200.org",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Vidar",
+    "confidence": 100,
+    "firstSeen": "2026-12-09 21:05:34 UTC",
+    "tags": [
+      "Vidar"
+    ]
+  },
+  {
+    "id": "2086758",
+    "ioc": "beka200.org",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Vidar",
+    "confidence": 100,
+    "firstSeen": "2026-12-09 21:05:34 UTC",
+    "tags": [
+      "Vidar"
+    ]
+  },
+  {
+    "id": "2086756",
+    "ioc": "8508db7d5b00837026ff47f5a4a345f582682b05b74fd54fa9cb1b7836aa09f7",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 90,
+    "firstSeen": "2026-12-09 21:03:10 UTC",
+    "tags": [
+      "elf",
+      "Mirai"
+    ]
+  },
+  {
+    "id": "2086755",
+    "ioc": "5d9a6613766574de53bf2329eba9ad64872a24464e01a306c845a95c1bee34b2",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 90,
+    "firstSeen": "2026-12-09 21:03:09 UTC",
+    "tags": [
+      "elf",
+      "Mirai"
+    ]
+  },
+  {
+    "id": "2086754",
+    "ioc": "63bb39c82cca4652292108cb48e15e4c2b6b5912f9b8407824de37860b58eac7",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 90,
+    "firstSeen": "2026-12-09 21:03:08 UTC",
+    "tags": [
+      "elf",
+      "Mirai"
+    ]
+  },
+  {
+    "id": "2086753",
+    "ioc": "81.181.113.28:7193",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Potassium",
+    "confidence": 100,
+    "firstSeen": "2026-12-09 21:03:05 UTC",
+    "tags": [
+      "botnet",
+      "DDoS",
+      "Mirai",
+      "potassium",
+      "woof"
+    ]
+  },
+  {
+    "id": "2086751",
+    "ioc": "145.63.143.29:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "SectopRAT",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 21:02:25 UTC",
+    "tags": [
+      "Arechclient2",
+      "etherhiding",
+      "SectopRAT"
+    ]
+  },
+  {
+    "id": "2086752",
+    "ioc": "212.43.144.80:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "SectopRAT",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 21:02:25 UTC",
+    "tags": [
+      "Arechclient2",
+      "etherhiding",
+      "SectopRAT"
+    ]
+  },
+  {
+    "id": "2086475",
+    "ioc": "https://github.com/hiz3l/ashen-ledger-ds3/releases/download/v37/AshenLedgerUpdate.zip",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "ATOMSILO",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:36 UTC",
+    "tags": [
+      "github-release",
+      "malware-distribution"
+    ]
+  },
+  {
+    "id": "2086476",
+    "ioc": "0839b92ac72489200112a333bdba10fa7042d7067e50a0db3b38dfc0733d2b7f",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "ATOMSILO",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:35 UTC",
+    "tags": [
+      "github-release",
+      "malware-distribution"
+    ]
+  },
+  {
+    "id": "2086481",
+    "ioc": "llnvbtlh.free.tryportwarp.cc",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "NjRAT",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:34 UTC",
+    "tags": [
+      "config",
+      "njrat"
+    ]
+  },
+  {
+    "id": "2086493",
+    "ioc": "api.aavcareer.ink",
     "type": "domain",
     "threatType": "payload_delivery",
-    "malware": "Lumma Stealer",
+    "malware": "Unknown Stealer",
+    "confidence": 85,
+    "firstSeen": "2026-12-09 20:36:34 UTC",
+    "tags": [
+      "Blackfish",
+      "Darkfibr3",
+      "npm",
+      "RAT",
+      "shrike",
+      "stealer",
+      "supplychain"
+    ]
+  },
+  {
+    "id": "2086494",
+    "ioc": "aavcareer.ink",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Stealer",
+    "confidence": 85,
+    "firstSeen": "2026-12-09 20:36:33 UTC",
+    "tags": [
+      "Blackfish",
+      "Darkfibr3",
+      "npm",
+      "RAT",
+      "shrike",
+      "stealer",
+      "supplychain"
+    ]
+  },
+  {
+    "id": "2086495",
+    "ioc": "d8e492ea07fd77f98ed41d4f6ce9750556d12116b6d5efea32c9e5f7bde4763d",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:32 UTC",
+    "tags": [
+      "honeypot",
+      "sftp-upload",
+      "ssh",
+      "sshd"
+    ]
+  },
+  {
+    "id": "2086496",
+    "ioc": "9c3a258d8720c002f734801f5212f125e5387e871267a425e1cf02291482e5e8",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:32 UTC",
+    "tags": [
+      "honeypot",
+      "sftp-upload",
+      "ssh",
+      "sshd"
+    ]
+  },
+  {
+    "id": "2086498",
+    "ioc": "aiinvaders.art",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
     "confidence": 90,
-    "firstSeen": "2026-12-07 18:40:00 UTC",
+    "firstSeen": "2026-12-09 20:36:31 UTC",
+    "tags": [
+      "Blackfish",
+      "Darkfibr3",
+      "GHSA",
+      "npm",
+      "shrike",
+      "supplychain"
+    ]
+  },
+  {
+    "id": "2086499",
+    "ioc": "https://aiinvaders.art/uttr.tar",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
+    "confidence": 90,
+    "firstSeen": "2026-12-09 20:36:31 UTC",
+    "tags": [
+      "Blackfish",
+      "Darkfibr3",
+      "Dropper",
+      "GHSA",
+      "npm",
+      "shrike",
+      "supplychain"
+    ]
+  },
+  {
+    "id": "2086500",
+    "ioc": "http://167.179.80.67:9500/hit",
+    "type": "url",
+    "threatType": "botnet_cc",
+    "malware": "Unknown Stealer",
+    "confidence": 80,
+    "firstSeen": "2026-12-09 20:36:30 UTC",
+    "tags": [
+      "Blackfish",
+      "Darkfibr3",
+      "DependencyConfusion",
+      "GHSA",
+      "npm",
+      "shrike",
+      "supplychain"
+    ]
+  },
+  {
+    "id": "2086501",
+    "ioc": "http://107.172.191.83:18082/dep26.sh",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:29 UTC",
+    "tags": [
+      "docker-api",
+      "linux",
+      "payload-delivery"
+    ]
+  },
+  {
+    "id": "2086507",
+    "ioc": "www.velkacenamohelnice.cz",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "IClickFix",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:28 UTC",
     "tags": [
       "ClickFix",
-      "FakeCaptcha"
+      "etherhiding",
+      "Polygon"
     ]
   },
   {
-    "id": "ioc-103",
-    "ioc": "sso-helpdesk-okta-auth[.]com",
+    "id": "2086508",
+    "ioc": "tuningshop-pree.at",
     "type": "domain",
-    "threatType": "phishing_c2",
-    "malware": "Scattered Spider Kit",
-    "confidence": 95,
-    "firstSeen": "2026-12-07 11:05:00 UTC",
+    "threatType": "payload_delivery",
+    "malware": "IClickFix",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:27 UTC",
     "tags": [
-      "ScatteredSpider",
-      "AiTM",
-      "EntraID"
+      "ClickFix",
+      "etherhiding",
+      "Polygon"
     ]
   },
   {
-    "id": "ioc-104",
-    "ioc": "94.156.71.218:8443",
+    "id": "2086509",
+    "ioc": "manisaburunestetigi.com.tr",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "IClickFix",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:27 UTC",
+    "tags": [
+      "ClickFix",
+      "etherhiding",
+      "Polygon"
+    ]
+  },
+  {
+    "id": "2086510",
+    "ioc": "part.bentojackpot.shop",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "IClickFix",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:36:26 UTC",
+    "tags": [
+      "BSC-testnet",
+      "ClickFix",
+      "etherhiding"
+    ]
+  },
+  {
+    "id": "2086750",
+    "ioc": "fd8e6a8bc34c458ded166d560701dd0c05cd914842716f026bf8f4c1db23ebf1",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:54 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086749",
+    "ioc": "fcaf2cb38c98a77cccd7beede5aefb8331acae6e465aaacf7a97e9858819d69a",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:53 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086748",
+    "ioc": "fbf28d117751fa5104972f4165dde6c1902ef1f91c7e5bd6f0a4d90a7742ddbf",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:52 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086747",
+    "ioc": "f74bd21d38bb78e6569a7723c531c12032ef7170e6f07aec4077f0bb2ec393bc",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:51 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086746",
+    "ioc": "f661666b0ed2f1b86481e7d489ea3c283029e9468eb2f4037ce508b0d486de53",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:48 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086745",
+    "ioc": "f1481a7d395f1f7f837209ce0bd7648586a92fcfee07d847e8a2969bdcdf9cf2",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:47 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086743",
+    "ioc": "edc651054cad16cd54c9a04daaddc965f0faa72b46101338f30f7d5b406f3664",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:46 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086744",
+    "ioc": "ef76e3bfe0b1084b29a7df8fc4c086f975b2d90b95fb6c6c8a8a206a8ed2433c",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:46 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086742",
+    "ioc": "ea8a8154af9d585849fafd7b723bb6e8167443fede8a27d72797dd78e07d097b",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:45 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086740",
+    "ioc": "e7c6a008e96f39ca1176517971f9db91cc57a928843c4df34adb6dc4376d2906",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:44 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086741",
+    "ioc": "e82e07aded3c8c1eae470ca8f819787c1f65924df534ebf0dc6aaf4f2f41081f",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:44 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086739",
+    "ioc": "e6065a8ba58aa1a3206a8a0ef9da10bf10bc834098f8cfc00e93bb2d011bf180",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:43 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086738",
+    "ioc": "e45af91c93abe54197cf6a1d7a6e6734a1f8f42d2eaad5287ca36ba635c793c5",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:41 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086737",
+    "ioc": "e2afcb62163af405590eadfa67ecf291f75ac1315171f3fe05be9ab18732d69e",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:40 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086736",
+    "ioc": "d6c1d97df6bbfb56d782826779d6cd7ce67c58b3819ab03625dc2c2f1e82ce79",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:39 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086735",
+    "ioc": "cdae4d3923042556fdee98ad9b7b42c89b6ecc92f6ceb3daf036ea48418b0670",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:38 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086734",
+    "ioc": "aac96e2acc6d830dbb395de1734ffd21217ce1ece37fbad18b8a137cd857d708",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:35 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086733",
+    "ioc": "9685c1704fdbc8adce0beb092a4292f64b1d1aedad8a9508e4af6936aa271224",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:34 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086732",
+    "ioc": "8e85a0004b634d39c1d15fffac89e5a3afe2db71091846a9724a189b10bd6671",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:32 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086731",
+    "ioc": "8d6e08cd9e67acff38b5baa705a345edb11b3133041c650ec3a818a5b63e95fa",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:31 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086730",
+    "ioc": "776f5d588e1163ca6773a380331cc419a13f89a16f0365eafc7212c5c6f2e048",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:29 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086729",
+    "ioc": "6f9f76b37270e59eee1efb9d29a3f6e913ffbe6000e627ac01015b67e9f0ec1b",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:28 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086728",
+    "ioc": "4e4120d9ea075e54a745c73edff49f1cf8db8170a474a7c6123a385da228b5be",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:24 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086726",
+    "ioc": "2b42ae245775e01a06757a1f10ccace87a36026665dcc874a14c620bbf22005f",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:21 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086727",
+    "ioc": "2cb669a1d18020f2d01db5912fed512d0e2d8e1ae361a07c48f2728feeedbc80",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:21 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086725",
+    "ioc": "1c471276e4a57f4fa3eee6052a1df58b3315be72438e015d6026ae47e4c12509",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:19 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086724",
+    "ioc": "0d1b974065142c64a57347bf2433ff66e9ecc496b2ac98a1d700facb79ead4df",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:35:17 UTC",
+    "tags": [
+      "SnoopyTriage"
+    ]
+  },
+  {
+    "id": "2086723",
+    "ioc": "101.43.94.77:80",
     "type": "ip:port",
     "threatType": "botnet_cc",
-    "malware": "Cobalt Strike",
-    "confidence": 88,
-    "firstSeen": "2026-12-06 21:30:00 UTC",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:27:22 UTC",
     "tags": [
-      "Beacon",
-      "Ransomware-Precursor"
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
     ]
   },
   {
-    "id": "ioc-105",
-    "ioc": "3f9a8b2e4d1c7a6f09e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6",
-    "type": "sha256",
-    "threatType": "payload",
-    "malware": "AsyncRAT",
-    "confidence": 92,
-    "firstSeen": "2026-12-05 14:22:00 UTC",
+    "id": "2086722",
+    "ioc": "103.17.118.70:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:27:07 UTC",
     "tags": [
-      "AsyncRAT",
-      "Loader"
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086721",
+    "ioc": "103.236.78.56:1888",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:27:03 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086720",
+    "ioc": "103.42.30.172:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:59 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086719",
+    "ioc": "106.75.2.31:30101",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:49 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086718",
+    "ioc": "109.199.115.170:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:42 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086717",
+    "ioc": "110.40.166.91:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:41 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086716",
+    "ioc": "119.28.225.123:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:28 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086715",
+    "ioc": "121.41.91.71:19999",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:26:22 UTC",
+    "tags": [
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086714",
+    "ioc": "124.156.238.178:35000",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:26:17 UTC",
+    "tags": [
+      "AOF",
+      "Cairn",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086713",
+    "ioc": "124.156.240.131:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:16 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086712",
+    "ioc": "13.51.254.100:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:26:05 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086711",
+    "ioc": "137.220.185.106:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:54 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086710",
+    "ioc": "137.220.185.78:8080",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:53 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086708",
+    "ioc": "142.86.98.194:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:44 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086709",
+    "ioc": "142.86.90.141:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:44 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086706",
+    "ioc": "147.124.218.196:19000",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:25:35 UTC",
+    "tags": [
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086707",
+    "ioc": "146.103.57.95:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:35 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086705",
+    "ioc": "147.93.122.124:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:31 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086704",
+    "ioc": "148.135.44.226:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:30 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086702",
+    "ioc": "149.56.22.232:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:21 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086703",
+    "ioc": "149.41.204.141:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:21 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086701",
+    "ioc": "150.109.147.125:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:25:19 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086700",
+    "ioc": "161.120.220.214:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:54 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086699",
+    "ioc": "162.14.206.93:8080",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:52 UTC",
+    "tags": [
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086698",
+    "ioc": "169.58.33.76:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:24:42 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086697",
+    "ioc": "170.106.14.146:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:41 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086696",
+    "ioc": "172.235.202.16:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:40 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086695",
+    "ioc": "182.16.14.118:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:24:29 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086693",
+    "ioc": "189.13.222.220:8080",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:12 UTC",
+    "tags": [
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086692",
+    "ioc": "189.31.46.10:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:11 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086691",
+    "ioc": "192.238.249.111:5678",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:24:09 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086689",
+    "ioc": "199.167.138.127:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:58 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086690",
+    "ioc": "199.167.138.119:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:58 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086688",
+    "ioc": "199.167.138.136:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:57 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086687",
+    "ioc": "199.167.138.17:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:55 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086686",
+    "ioc": "199.167.138.193:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:54 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086685",
+    "ioc": "199.167.138.196:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:53 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086683",
+    "ioc": "199.167.138.232:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:50 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086684",
+    "ioc": "199.167.138.228:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:50 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086681",
+    "ioc": "199.167.138.37:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:48 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086682",
+    "ioc": "199.167.138.3:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:48 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086680",
+    "ioc": "199.167.138.73:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:47 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086679",
+    "ioc": "203.160.52.51:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:36 UTC",
+    "tags": [
+      "AOF",
+      "CyberStrikeAI",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086678",
+    "ioc": "23.132.164.27:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:23:07 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086677",
+    "ioc": "23.94.26.231:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:23:02 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086676",
+    "ioc": "3.25.96.80:80",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:22:55 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086675",
+    "ioc": "31.56.189.207:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:53 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086674",
+    "ioc": "36.141.94.230:8000",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:47 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086673",
+    "ioc": "38.190.192.35:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:45 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086672",
+    "ioc": "38.190.211.91:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:44 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086671",
+    "ioc": "38.76.164.19:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:38 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086670",
+    "ioc": "38.76.200.174:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:22:36 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086669",
+    "ioc": "42.237.18.45:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:33 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086667",
+    "ioc": "43.130.110.145:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:30 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086668",
+    "ioc": "43.129.55.17:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:30 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086666",
+    "ioc": "43.133.246.159:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:26 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086665",
+    "ioc": "43.134.10.241:8095",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:25 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086664",
+    "ioc": "43.152.233.167:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:21 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086663",
+    "ioc": "43.157.131.23:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:14 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086662",
+    "ioc": "43.157.229.2:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:11 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086661",
+    "ioc": "43.166.222.153:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:03 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086660",
+    "ioc": "43.166.28.100:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:01 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086659",
+    "ioc": "43.166.31.233:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:22:00 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086658",
+    "ioc": "43.173.11.107:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:21:56 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086657",
+    "ioc": "46.19.142.171:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 75,
+    "firstSeen": "2026-12-09 20:21:40 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
+    ]
+  },
+  {
+    "id": "2086656",
+    "ioc": "47.90.203.35:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2026-12-09 20:21:27 UTC",
+    "tags": [
+      "AOF",
+      "ARTEX",
+      "offensive-agency"
     ]
   }
 ]

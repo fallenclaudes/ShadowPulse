@@ -1,5 +1,17 @@
 [
   {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-09T21:14:07.000Z",
+    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
     "id": "aHR0cHM6Ly93d3cuYm",
     "title": "Bare metal host Latitude.sh breach led to customer server hacks",
     "source": "BleepingComputer",
@@ -868,18 +880,6 @@
     "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
     "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
     "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-03T22:27:31.000Z",
-    "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-    "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-    "severity": "Critical",
     "cves": [],
     "tags": []
   },
