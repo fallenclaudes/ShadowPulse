@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ShadowPulse CTI | Open-Source Threat Intelligence & Weekly Hunting Platform</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338bdf8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3Ccircle cx='12' cy='11' r='2.5'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -11,7 +12,13 @@
     <!-- Sidebar Navigation -->
     <aside class="sidebar">
       <div class="brand">
-        <div class="brand-icon">SP</div>
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v4"/>
+            <path d="M12 16h.01"/>
+          </svg>
+        </div>
         <div>
           <div class="brand-title">ShadowPulse</div>
           <div class="brand-sub">OPEN CTI &amp; HUNT HUB</div>
@@ -20,30 +27,37 @@
 
       <nav class="nav-menu" id="navMenu">
         <button class="nav-btn active" data-view="dashboard">
-          <span class="nav-dot"></span> Executive &amp; Hunt Overview
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          <span>Executive &amp; Hunt Overview</span>
         </button>
         <button class="nav-btn" data-view="news">
-          <span class="nav-dot"></span> Advisories &amp; Threat News
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+          <span>Advisories &amp; Threat News</span>
           <span class="nav-badge" id="badgeNews">0</span>
         </button>
         <button class="nav-btn" data-view="actors">
-          <span class="nav-dot"></span> Threat Actors (APT / Crime)
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8v12l3-3 2.5 2.5L12 19l2.5 2.5L17 19l3 3V10a8 8 0 0 0-8-8z"/><circle cx="9" cy="10" r="1"/><circle cx="15" cy="10" r="1"/></svg>
+          <span>Threat Actors (APT / Crime)</span>
           <span class="nav-badge" id="badgeActors">0</span>
         </button>
         <button class="nav-btn" data-view="malware">
-          <span class="nav-dot"></span> Malware Families &amp; TTPs
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
+          <span>Malware Families &amp; TTPs</span>
           <span class="nav-badge" id="badgeMalware">0</span>
         </button>
         <button class="nav-btn" data-view="kevs">
-          <span class="nav-dot"></span> CISA KEV &amp; Vuln Radar
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          <span>CISA KEV &amp; Vuln Radar</span>
           <span class="nav-badge badge-crit" id="badgeKevs">0</span>
         </button>
         <button class="nav-btn" data-view="iocs">
-          <span class="nav-dot"></span> IOC &amp; Hunt Query Forge
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          <span>IOC &amp; Hunt Query Forge</span>
           <span class="nav-badge" id="badgeIocs">0</span>
         </button>
         <button class="nav-btn" data-view="workbench">
-          <span class="nav-dot"></span> Weekly Hunt Workbench
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg>
+          <span>Weekly Hunt Workbench</span>
           <span class="nav-badge badge-accent" id="badgeQueue">0</span>
         </button>
       </nav>
@@ -53,7 +67,8 @@
           <div class="sync-label">LAST FEED INGESTION</div>
           <div class="sync-time" id="lastSyncTime">Loading...</div>
           <button class="btn btn-sm btn-outline full-width" id="btnLiveSync" title="Pull latest CISA KEV &amp; RSS feeds directly in browser">
-            &#8635; Live Browser Sync
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            Live Browser Sync
           </button>
         </div>
         <div class="repo-note">
@@ -67,6 +82,7 @@
       <!-- Top Control Bar -->
       <header class="topbar">
         <div class="search-wrap">
+          <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           <input type="text" id="globalSearch" placeholder="Search CVEs, Threat Actors, Malware, IPs, Domains, or TTPs (e.g., Lumma, Exchange, Scattered Spider)..." />
         </div>
         <div class="topbar-controls">
@@ -90,27 +106,42 @@
             <h1>Weekly Threat Hunting Intelligence Overview</h1>
             <p class="subtitle">Centralized situational awareness modeled on Digital Shadows &mdash; prioritize high-signal advisories, active KEVs, and adversary TTPs for this week's hunt sprint.</p>
           </div>
-          <button class="btn btn-primary" onclick="switchView('workbench')">Open Weekly Hunt Plan (<span id="dashQueueCount">0</span>)</button>
+          <button class="btn btn-primary" onclick="switchView('workbench')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg>
+            Open Weekly Hunt Plan (<span id="dashQueueCount">0</span>)
+          </button>
         </div>
 
         <div class="kpi-grid">
           <div class="kpi-card">
-            <div class="kpi-label">INGESTED ADVISORIES &amp; NEWS</div>
+            <div class="kpi-top">
+              <div class="kpi-label">INGESTED ADVISORIES &amp; NEWS</div>
+              <svg class="kpi-ico text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/></svg>
+            </div>
             <div class="kpi-value" id="kpiNews">0</div>
             <div class="kpi-meta" id="kpiNewsCrit">0 Critical alerts in window</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">CISA KNOWN EXPLOITED (KEV)</div>
+            <div class="kpi-top">
+              <div class="kpi-label">CISA KNOWN EXPLOITED (KEV)</div>
+              <svg class="kpi-ico text-crit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+            </div>
             <div class="kpi-value text-crit" id="kpiKevs">0</div>
             <div class="kpi-meta" id="kpiKevRansom">0 linked to ransomware</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">TRACKED ADVERSARIES &amp; MALWARE</div>
+            <div class="kpi-top">
+              <div class="kpi-label">TRACKED ADVERSARIES &amp; MALWARE</div>
+              <svg class="kpi-ico text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8v12l3-3 2.5 2.5L12 19l2.5 2.5L17 19l3 3V10a8 8 0 0 0-8-8z"/></svg>
+            </div>
             <div class="kpi-value text-accent" id="kpiEntities">0</div>
             <div class="kpi-meta">MITRE ATT&amp;CK STIX 2.1 Synced</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-label">ACTIVE IOCS &amp; HUNT QUEUE</div>
+            <div class="kpi-top">
+              <div class="kpi-label">ACTIVE IOCS &amp; HUNT QUEUE</div>
+              <svg class="kpi-ico text-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
             <div class="kpi-value text-ok" id="kpiIocs">0</div>
             <div class="kpi-meta" id="kpiQueuedMeta">0 items queued for weekly hunt</div>
           </div>
@@ -211,14 +242,14 @@
         <div class="view-header">
           <div>
             <h1>IOC Repository &amp; Multi-Platform Hunt Query Forge</h1>
-            <p class="subtitle">Generate ready-to-run hunting queries for <strong>SentinelOne Deep Visibility (S1QL)</strong>, <strong>Microsoft Defender XDR (KQL)</strong>, and <strong>Stellar Cyber</strong>.</p>
+            <p class="subtitle">Generate ready-to-run hunting queries for <strong>SentinelOne Deep Visibility (S1QL v2)</strong>, <strong>Microsoft Defender XDR (KQL)</strong>, and <strong>Stellar Cyber</strong>.</p>
           </div>
         </div>
 
         <div class="panel mb-16">
           <div class="panel-header">
             <h2>Interactive Hunt Query Generator</h2>
-            <span class="tag tag-accent">SentinelOne &bull; M365 Defender &bull; Stellar Cyber</span>
+            <span class="tag tag-accent">SentinelOne S1QL v2 &bull; M365 Defender &bull; Stellar Cyber</span>
           </div>
           <div class="query-builder-controls">
             <input type="text" id="huntTargetInput" placeholder="Enter Malware, Actor, Domain, IP, SHA256, or CVE (e.g., Lumma Stealer, 185.220.101.44, CVE-2026-145693)..." value="Lumma Stealer" />
@@ -227,7 +258,7 @@
           <div class="query-outputs">
             <div class="query-box">
               <div class="query-box-head">
-                <span>SentinelOne Deep Visibility (S1QL)</span>
+                <span>SentinelOne Deep Visibility (S1QL v2)</span>
                 <button class="btn btn-xs btn-outline" onclick="copyQuery('outS1')">Copy</button>
               </div>
               <pre id="outS1"></pre>
