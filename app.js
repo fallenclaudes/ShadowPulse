@@ -473,25 +473,25 @@ function generateHuntQueries(rawTerm) {
   let stellar = '';
 
   if (isIp) {
-    s1 = `DstIP = "${cleanIp}" OR SrcIP = "${cleanIp}"`;
+    s1 = `event.category = "network" AND (\n  dst.ip.address = "${cleanIp}" OR src.ip.address = "${cleanIp}"\n)`;
     kql = `DeviceNetworkEvents\n| where Timestamp > ago(7d)\n| where RemoteIP == "${cleanIp}"\n| project Timestamp, DeviceName, AccountName, InitiatingProcessFileName, InitiatingProcessCommandLine, RemoteIP, RemotePort`;
     stellar = `(dstip:"${cleanIp}" OR srcip:"${cleanIp}") AND msg_class:*`;
   } else if (isHash) {
-    s1 = `TgtFileSha256 = "${term}" OR SrcProcSha256 = "${term}" OR TgtFileSha1 = "${term}"`;
+    s1 = `tgt.file.sha256 = "${term}" OR tgt.process.image.sha256 = "${term}" OR src.process.image.sha256 = "${term}"`;
     kql = `union DeviceProcessEvents, DeviceFileEvents\n| where Timestamp > ago(7d)\n| where SHA256 == "${term}" or SHA1 == "${term}"\n| project Timestamp, DeviceName, ActionType, FileName, FolderPath, InitiatingProcessCommandLine`;
     stellar = `file.hash.sha256:"${term}" OR process.hash.sha256:"${term}"`;
   } else if (isDomain) {
-    s1 = `DnsRequest contains "${term}" OR Url contains "${term}"`;
+    s1 = `event.type in:anycase ("DNS", "HTTP", "TCP") AND (\n  event.dns.request contains:anycase "${term}" OR url.address contains:anycase "${term}"\n)`;
     kql = `union DeviceNetworkEvents, DnsEvents\n| where Timestamp > ago(7d)\n| where RemoteUrl has "${term}" or Name has "${term}"\n| project Timestamp, DeviceName, InitiatingProcessFileName, RemoteUrl, RemoteIP`;
     stellar = `dns.question.name:*${term}* OR http.host:*${term}* OR url.full:*${term}*`;
   } else if (isCve) {
-    s1 = `(SrcProcCmdLine contains "${term}" OR TgtFilePath contains "${term}") OR (SrcProcName in ("w3wp.exe","httpd","nginx","powershell.exe","cmd.exe") AND ChildProcName in ("cmd.exe","powershell.exe","sh","bash","whoami.exe"))`;
+    s1 = `event.type = "Process Creation" AND (\n  tgt.process.cmdline contains:anycase "${term}"\n  OR (\n    src.process.name in:anycase ("w3wp.exe", "httpd", "nginx", "tomcat9.exe", "java.exe")\n    AND tgt.process.name in:anycase ("cmd.exe", "powershell.exe", "pwsh.exe", "sh", "bash", "whoami.exe")\n  )\n)`;
     kql = `DeviceTvmSoftwareVulnerabilities\n| where CveId == "${term.toUpperCase()}"\n| project DeviceName, OSPlatform, SoftwareVendor, SoftwareName, SoftwareVersion, RecommendedSecurityUpdate`;
     stellar = `cve:"${term.toUpperCase()}" OR alert.signature:*${term.toUpperCase()}*`;
   } else {
-    // Behavioral / Malware / Actor keyword hunt
-    s1 = `(SrcProcCmdLine containsCIS "${term}" OR SrcProcDisplayName containsCIS "${term}" OR TgtFilePath containsCIS "${term}") OR (SrcProcName in ("mshta.exe","powershell.exe","wscript.exe","rundll32.exe") AND SrcProcParentName = "explorer.exe")`;
-    kql = `DeviceProcessEvents\n| where Timestamp > ago(7d)\n| where ProcessCommandLine has "${term}" or FileName has "${term}" or (InitiatingProcessFileName =~ "explorer.exe" and FileName in~ ("mshta.exe","powershell.exe","cmd.exe","wscript.exe"))\n| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine`;
+    // Behavioral & Keyword Hunt (S1QL v2)
+    s1 = `event.type = "Process Creation" AND (\n  tgt.process.name contains:anycase "${term}"\n  OR tgt.process.cmdline contains:anycase "${term}"\n  OR (\n    src.process.name in:anycase ("explorer.exe", "winword.exe", "excel.exe", "outlook.exe")\n    AND tgt.process.name in:anycase ("mshta.exe", "powershell.exe", "pwsh.exe", "wscript.exe", "cscript.exe", "rundll32.exe")\n  )\n)`;
+    kql = `DeviceProcessEvents\n| where Timestamp > ago(7d)\n| where ProcessCommandLine has "${term}" or FileName has "${term}" or (InitiatingProcessFileName in~ ("explorer.exe","winword.exe","excel.exe") and FileName in~ ("mshta.exe","powershell.exe","cmd.exe","wscript.exe"))\n| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine`;
     stellar = `(process.command_line:*${term}* OR threat.name:*${term}* OR event.action:*${term}*)`;
   }
 
