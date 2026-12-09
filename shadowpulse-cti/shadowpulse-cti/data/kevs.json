@@ -1,0 +1,58 @@
+[
+  {
+    "cveID": "CVE-2026-145693",
+    "vendorProject": "Microsoft",
+    "product": "Exchange Server",
+    "vulnerabilityName": "Microsoft Exchange Server Cross-Site Scripting (XSS) Vulnerability",
+    "dateAdded": "2026-12-07",
+    "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the Web (OWA) allowing script execution in a victim session.",
+    "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+    "dueDate": "2026-12-10",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-79"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-131530",
+    "vendorProject": "SMTP / Mail Gateway",
+    "product": "Enterprise Mail Transfer Agent",
+    "vulnerabilityName": "Unauthenticated Remote Code Execution via Crafted SMTP Headers",
+    "dateAdded": "2026-12-09",
+    "shortDescription": "An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, resulting in root-level command execution.",
+    "requiredAction": "Apply vendor security patch immediately and audit mail relay logs.",
+    "dueDate": "2026-12-12",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-95"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-103406",
+    "vendorProject": "Hewlett Packard Enterprise (HPE)",
+    "product": "Juniper Session Smart Router",
+    "vulnerabilityName": "HPE Juniper Session Smart Router OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-01",
+    "shortDescription": "Improper neutralization of special elements used in an OS command allows unauthenticated attackers to execute arbitrary commands.",
+    "requiredAction": "Apply mitigations per vendor instructions.",
+    "dueDate": "2026-12-15",
+    "knownRansomwareCampaignUse": "Known",
+    "cwes": [
+      "CWE-78"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-133324",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab Authentication Bypass / Improper Fail-Safe",
+    "dateAdded": "2026-12-01",
+    "shortDescription": "Mitel MiCollab contains a vulnerability that allows unauthorized administrative access when specific edge endpoints are exposed.",
+    "requiredAction": "Apply vendor updates per Mitel advisory.",
+    "dueDate": "2026-12-15",
+    "knownRansomwareCampaignUse": "Known",
+    "cwes": [
+      "CWE-636"
+    ]
+  }
+]
