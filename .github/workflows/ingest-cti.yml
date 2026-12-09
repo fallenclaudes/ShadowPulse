@@ -1,0 +1,33 @@
+name: Automated CTI Feed Ingestion
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run CTI Ingestion Pipeline
+        env:
+          THREATFOX_AUTH_KEY: ${{ secrets.e8a856b29def0ce44f8d21b4aec4963b590ecd66bc1c2cf1}}
+        run: node scripts/ingest.mjs
+
+      - name: Commit and push updated intelligence feeds
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "ShadowPulse CTI Bot"
+          git add data/*.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(cti): update threat intelligence feeds [skip ci]" && git push)
