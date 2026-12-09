@@ -55,6 +55,11 @@
           <span>IOC &amp; Hunt Query Forge</span>
           <span class="nav-badge" id="badgeIocs">0</span>
         </button>
+        <button class="nav-btn" data-view="playbooks">
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <span>Critical Playbooks</span>
+          <span class="nav-badge badge-crit" id="badgePlaybooks">0</span>
+        </button>
         <button class="nav-btn" data-view="workbench">
           <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg>
           <span>Weekly Hunt Workbench</span>
@@ -319,7 +324,18 @@
       </section>
     </main>
   </div>
-
+  
+<!-- VIEW 8: CRITICAL ALERT PLAYBOOKS -->
+      <section class="view" id="view-playbooks">
+        <div class="view-header">
+          <div>
+            <h1>Critical Incident &amp; Advisory Playbooks</h1>
+            <p class="subtitle">Auto-generated step-by-step triage, hunting, and remediation playbooks <strong>strictly for high-impact threats</strong> (CISA KEVs, active zero-days, and Critical RCEs).</p>
+          </div>
+        </div>
+        <div id="playbooksList" class="stack-list"></div>
+      </section>
+  
   <!-- Entity Detail Modal -->
   <div class="modal-backdrop" id="detailModal">
     <div class="modal-card">
