@@ -1,81 +1,1557 @@
 [
   {
+    "id": "G0071",
+    "name": "Orangeworm",
+    "aliases": [],
+    "description": "Orangeworm is a group that has targeted organizations in the healthcare sector in the United States, Europe, and Asia since at least 2015, likely for the purpose of corporate espionage.(Citation: Symantec Orangeworm April 2018) Reverse engineering of Kwampirs, directly associated with Orangeworm activity, indicates significant functional and development overlaps with Shamoon.(Citation: Cylera Kwampirs 2022)",
+    "modified": "2026-11-02T16:24:07.517Z",
+    "url": "https://attack.mitre.org/groups/G0071"
+  },
+  {
+    "id": "G0082",
+    "name": "APT38",
+    "aliases": [
+      "NICKEL GLADSTONE",
+      "BeagleBoyz",
+      "Bluenoroff",
+      "Stardust Chollima",
+      "Sapphire Sleet",
+      "COPERNICIUM"
+    ],
+    "description": "APT38 is a North Korean state-sponsored threat group that specializes in financial cyber operations; it has been attributed to the Reconnaissance General Bureau.(Citation: CISA AA20-239A BeagleBoyz August 2020) Active since at least 2014, APT38 has targeted banks, financial institutions, casinos, cryptocurrency exchanges, SWIFT system endpoints, and ATMs in at least 38 countries worldwide. Significant operations include the 2016 Bank of Bangladesh heist, Bancomext (Citation: ",
+    "modified": "2026-10-09T03:56:03.463Z",
+    "url": "https://attack.mitre.org/groups/G0082"
+  },
+  {
+    "id": "G1059",
+    "name": "NIMBUS MANTICORE",
+    "aliases": [
+      "UNC1549",
+      "TA455",
+      "COBALT SMOKEY"
+    ],
+    "description": "NIMBUS MANTICORE is a State Sponsored cyber espionage group associated with the Iranian Regime specifically the Iranian Revolutionary Guard Corps (IRGC). NIMBUS MANTICORE has employed social engineering attacks to include HR related themes and has leveraged custom malware against its victims. NIMBUS MANTICORE has sought sensitive information in victims’ environments to include network/IT documentation, intellectual property and emails. NIMBUS MANTICORE has also leveraged comp",
+    "modified": "2026-10-05T14:45:56.927Z",
+    "url": "https://attack.mitre.org/groups/G1059"
+  },
+  {
+    "id": "G0047",
+    "name": "Gamaredon Group",
+    "aliases": [
+      "IRON TILDEN",
+      "Primitive Bear",
+      "ACTINIUM",
+      "Armageddon",
+      "Shuckworm",
+      "DEV-0157",
+      "Aqua Blizzard",
+      "NastyShrew"
+    ],
+    "description": "Gamaredon Group is a suspected Russian cyber espionage group that has targeted military, law enforcement, judiciary, non-profit, and non-governmental organizations in Ukraine since at least 2013. The name Gamaredon Group derives from a misspelling of the word \"Armageddon,\" found in early campaigns.(Citation: Palo Alto Gamaredon Feb 2017)(Citation: TrendMicro Gamaredon April 2020)(Citation: ESET Gamaredon June 2020)(Citation: Symantec Shuckworm January 2022)(Citation: Microsof",
+    "modified": "2026-10-01T23:37:12.271Z",
+    "url": "https://attack.mitre.org/groups/G0047"
+  },
+  {
+    "id": "G1058",
+    "name": "The Gentlemen",
+    "aliases": [
+      "Storm-2697",
+      "GOLD SHERWOOD"
+    ],
+    "description": "The Gentlemen is a group that maintains the The Gentlemen Ransomware-as-a-service (RaaS). The Gentlemen was first observed in mid-2025 who had posed The Gentlemen Ransomware as a closed ransomware and shortly later opened the ransomware as a RaaS to affiliates in September 2025. The Gentlemen has been affiliated with the threat group Storm-2697 and GOLD SHERWOOD.(Citation: MSTI_GentelmenRansomware_May2026)(Citation: Intel471_TheGentlemen_Aug2026)(Citation: Sophos_TheGentlemen",
+    "modified": "2026-09-30T17:41:50.958Z",
+    "url": "https://attack.mitre.org/groups/G1058"
+  },
+  {
+    "id": "G1045",
+    "name": "Salt Typhoon",
+    "aliases": [],
+    "description": "Salt Typhoon is a People's Republic of China (PRC) state-backed actor that has been active since at least 2019 and responsible for numerous compromises of network infrastructure at major U.S. telecommunication and internet service providers (ISP). Salt Typhoon has targeted and leveraged public facing network edge devices to gain access to victim environments. Salt Typhoon has been publicly associated with activities resembling other security industry reported activity groups ",
+    "modified": "2026-09-23T16:05:01.158Z",
+    "url": "https://attack.mitre.org/groups/G1045"
+  },
+  {
+    "id": "G1044",
+    "name": "APT42",
+    "aliases": [],
+    "description": "APT42 is an Iranian-sponsored threat group that conducts cyber espionage and surveillance.(Citation: Mandiant APT42-charms) The group primarily focuses on targets in the Middle East region, but has targeted a variety of industries and countries since at least 2015.(Citation: Mandiant APT42-charms) APT42 starts cyber operations through spearphishing emails and/or the PINEFLOWER Android malware, then monitors and collects information from the compromised systems and devices.(Ci",
+    "modified": "2026-09-22T18:32:31.345Z",
+    "url": "https://attack.mitre.org/groups/G1044"
+  },
+  {
     "id": "G1015",
     "name": "Scattered Spider",
     "aliases": [
-      "UNC3944",
+      "Roasted 0ktapus",
       "Octo Tempest",
-      "0ktapus",
-      "Muddled Libra"
+      "Storm-0875",
+      "UNC3944"
     ],
-    "description": "Financially motivated threat group specializing in social engineering, help-desk vishing, MFA fatigue/device-code phishing, Entra ID privilege escalation, and deploying RMM tools (ScreenConnect, AnyDesk) before ransomware detonation.",
-    "modified": "2026-12-07T00:00:00.000Z",
-    "url": "https://attack.mitre.org/groups/G1015/",
-    "ttps": [
-      "T1078.004",
-      "T1566.004",
-      "T1219",
-      "T1098.005"
-    ],
-    "huntHint": "Hunt for anomalous Entra ID device registrations, help-desk MFA resets, and unapproved RMM binaries (ScreenConnect, TacticalRMM, AnyDesk) spawned by browser processes."
+    "description": "Scattered Spider is a native English-speaking cybercriminal group active since at least 2022. (Citation: CrowdStrike Scattered Spider Profile) (Citation: MSTIC Octo Tempest Operations October 2023) The group initially targeted customer relationship management (CRM) providers, business process outsourcing (BPO) firms, and telecommunications and technology companies before expanding in 2023 to gaming, hospitality, retail, managed service provider (MSP), manufacturing, and finan",
+    "modified": "2026-09-11T19:37:15.760Z",
+    "url": "https://attack.mitre.org/groups/G1015"
   },
   {
-    "id": "G1017",
-    "name": "Volt Typhoon",
+    "id": "G0112",
+    "name": "Windshift",
     "aliases": [
-      "BRONZE SILHOUETTE",
-      "Vanguard Panda",
-      "DEV-0391"
+      "Bahamut"
     ],
-    "description": "State-sponsored cyber espionage actor targeting critical infrastructure and enterprise edge appliances. Relies heavily on Living-off-the-Land Binaries (LOLBins), WMIC, ntdsutil, and compromised SOHO routers as operational relays.",
-    "modified": "2026-12-05T00:00:00.000Z",
-    "url": "https://attack.mitre.org/groups/G1017/",
-    "ttps": [
-      "T1003.003",
-      "T1047",
-      "T1090.002",
-      "T1078"
-    ],
-    "huntHint": "Hunt for ntdsutil.exe or vssadmin creating shadow copies, unusual WMI remote execution, and outbound VPN logins from residential/SOHO ISP ASNs."
+    "description": "Windshift is a threat group that has been active since at least 2017, targeting specific individuals for surveillance in government departments and critical infrastructure across the Middle East.(Citation: SANS Windshift August 2018)(Citation: objective-see windtail1 dec 2018)(Citation: objective-see windtail2 jan 2019)",
+    "modified": "2026-09-02T18:52:46.473Z",
+    "url": "https://attack.mitre.org/groups/G0112"
   },
   {
-    "id": "G0016",
-    "name": "APT29",
+    "id": "G0070",
+    "name": "Dark Caracal",
+    "aliases": [],
+    "description": "Dark Caracal is threat group that has been attributed to the Lebanese General Directorate of General Security (GDGS) and has operated since at least 2012. (Citation: Lookout Dark Caracal Jan 2018)",
+    "modified": "2026-09-02T18:51:43.655Z",
+    "url": "https://attack.mitre.org/groups/G0070"
+  },
+  {
+    "id": "G1056",
+    "name": "TeamPCP",
     "aliases": [
-      "Midnight Blizzard",
-      "Cozy Bear",
-      "The Dukes",
-      "UNC2452"
+      "PCPCat",
+      "ShellForce",
+      "DeadCatx3",
+      "SHADOW-WATER-058",
+      "UNC6780"
     ],
-    "description": "Espionage group attributed to Russia's SVR. Conducts OAuth application consent phishing, password spraying against cloud tenants, and stealthy token replay against Microsoft 365 and Entra ID.",
-    "modified": "2026-11-28T00:00:00.000Z",
-    "url": "https://attack.mitre.org/groups/G0016/",
-    "ttps": [
-      "T1528",
-      "T1110.003",
-      "T1550.001",
-      "T1078.004"
+    "description": "TeamPCP is a financially-motivated, cloud-native threat group that has been active since at least September 2025. Initially focused on ransomware and cryptocurrency theft, TeamPCP shifted in early 2026 to systematic, worm-driven credential theft and software supply chain attacks targeting Continuous Integration and Continuous Delivery (CI/CD) workflows. TeamPCP has monetized access through extortion and through partnerships with ransomware actors including Vect and CipherForc",
+    "modified": "2026-09-02T17:31:48.218Z",
+    "url": "https://attack.mitre.org/groups/G1056"
+  },
+  {
+    "id": "G0011",
+    "name": "PittyTiger",
+    "aliases": [],
+    "description": "PittyTiger is a threat group believed to operate out of China that uses multiple different types of malware to maintain command and control.(Citation: Bizeul 2014)(Citation: Villeneuve 2014)",
+    "modified": "2026-07-31T20:48:53.544Z",
+    "url": "https://attack.mitre.org/groups/G0011"
+  },
+  {
+    "id": "G0064",
+    "name": "APT33",
+    "aliases": [
+      "HOLMIUM",
+      "Elfin",
+      "Peach Sandstorm"
     ],
-    "huntHint": "Hunt for high-privilege OAuth app permissions (Mail.Read, offline_access), legacy protocol sign-ins, and anomalous Exchange Online mailbox export/search operations."
+    "description": "APT33 is a suspected Iranian threat group that has carried out operations since at least 2013. The group has targeted organizations across multiple industries in the United States, Saudi Arabia, and South Korea, with a particular interest in the aviation and energy sectors.(Citation: FireEye APT33 Sept 2017)(Citation: FireEye APT33 Webinar Sept 2017)",
+    "modified": "2026-07-31T20:48:52.730Z",
+    "url": "https://attack.mitre.org/groups/G0064"
+  },
+  {
+    "id": "G0090",
+    "name": "WIRTE",
+    "aliases": [
+      "Ashen Lepus"
+    ],
+    "description": "WIRTE is a cyberespionage actor, believed to be a subgroup of the Hamas-affiliated Gaza Cybergang, that has been active since at least August 2018. WIRTE has targeted diplomatic, financial, military, legal, and technology organizations across the Middle East, North Africa, and in Europe to gather intelligence. WIRTE has remained persistently active despite the ongoing Israel-Hamas conflict and has expanded their operations to include wiper malware attacks against Israeli targ",
+    "modified": "2026-07-31T20:48:52.082Z",
+    "url": "https://attack.mitre.org/groups/G0090"
+  },
+  {
+    "id": "G1001",
+    "name": "HEXANE",
+    "aliases": [
+      "Lyceum",
+      "Siamesekitten",
+      "Spirlin"
+    ],
+    "description": "HEXANE is a cyber espionage threat group that has targeted oil & gas, telecommunications, aviation, and internet service provider organizations since at least 2017. Targeted companies have been located in the Middle East and Africa, including Israel, Saudi Arabia, Kuwait, Morocco, and Tunisia. HEXANE's TTPs appear similar to APT33 and OilRig but due to differences in victims and tools it is tracked as a separate entity.(Citation: Dragos Hexane)(Citation: Kaspersky Lyceum Octo",
+    "modified": "2026-07-31T20:48:51.374Z",
+    "url": "https://attack.mitre.org/groups/G1001"
+  },
+  {
+    "id": "G0056",
+    "name": "PROMETHIUM",
+    "aliases": [
+      "StrongPity"
+    ],
+    "description": "PROMETHIUM is an activity group focused on espionage that has been active since at least 2012. The group has conducted operations globally with a heavy emphasis on Turkish targets. PROMETHIUM has demonstrated similarity to another activity group called NEODYMIUM due to overlapping victim and campaign characteristics.(Citation: Microsoft NEODYMIUM Dec 2016)(Citation: Microsoft SIR Vol 21)(Citation: Talos Promethium June 2020)",
+    "modified": "2026-07-31T20:48:51.011Z",
+    "url": "https://attack.mitre.org/groups/G0056"
+  },
+  {
+    "id": "G0102",
+    "name": "Wizard Spider",
+    "aliases": [
+      "UNC1878",
+      "TEMP.MixMaster",
+      "Grim Spider",
+      "FIN12",
+      "GOLD BLACKBURN",
+      "ITG23",
+      "Periwinkle Tempest",
+      "DEV-0193",
+      "Pistachio Tempest",
+      "DEV-0237"
+    ],
+    "description": "Wizard Spider is a Russia-based financially motivated threat group originally known for the creation and deployment of TrickBot since at least 2016. Wizard Spider possesses a diverse arsenal of tools and has conducted ransomware campaigns against a variety of organizations, ranging from major corporations to hospitals.(Citation: CrowdStrike Ryuk January 2019)(Citation: DHS/CISA Ransomware Targeting Healthcare October 2020)(Citation: CrowdStrike Wizard Spider October 2020)",
+    "modified": "2026-07-31T20:48:49.730Z",
+    "url": "https://attack.mitre.org/groups/G0102"
+  },
+  {
+    "id": "G1004",
+    "name": "LAPSUS$",
+    "aliases": [
+      "DEV-0537",
+      "Strawberry Tempest"
+    ],
+    "description": "LAPSUS$ is cyber criminal threat group that has been active since at least mid-2021. LAPSUS$ specializes in large-scale social engineering and extortion operations, including destructive attacks without the use of ransomware. The group has targeted organizations globally, including in the government, manufacturing, higher education, energy, healthcare, technology, telecommunications, and media sectors.(Citation: BBC LAPSUS Apr 2022)(Citation: MSTIC DEV-0537 Mar 2022)(Citation",
+    "modified": "2026-07-31T20:48:49.009Z",
+    "url": "https://attack.mitre.org/groups/G1004"
+  },
+  {
+    "id": "G0085",
+    "name": "FIN4",
+    "aliases": [],
+    "description": "FIN4 is a financially-motivated threat group that has targeted confidential information related to the public financial market, particularly regarding healthcare and pharmaceutical companies, since at least 2013.(Citation: FireEye Hacking FIN4 Dec 2014)(Citation: FireEye FIN4 Stealing Insider NOV 2014) FIN4 is unique in that they do not infect victims with typical persistent malware, but rather they focus on capturing credentials authorized to access email and other non-publi",
+    "modified": "2026-07-31T20:48:48.493Z",
+    "url": "https://attack.mitre.org/groups/G0085"
+  },
+  {
+    "id": "G1006",
+    "name": "Earth Lusca",
+    "aliases": [
+      "TAG-22",
+      "Charcoal Typhoon",
+      "CHROMIUM",
+      "ControlX"
+    ],
+    "description": "Earth Lusca is a suspected China-based cyber espionage group that has been active since at least April 2019. Earth Lusca has targeted organizations in Australia, China, Hong Kong, Mongolia, Nepal, the Philippines, Taiwan, Thailand, Vietnam, the United Arab Emirates, Nigeria, Germany, France, and the United States. Targets included government institutions, news media outlets, gambling companies, educational institutions, COVID-19 research organizations, telecommunications comp",
+    "modified": "2026-07-31T20:48:47.844Z",
+    "url": "https://attack.mitre.org/groups/G1006"
+  },
+  {
+    "id": "G1032",
+    "name": "INC Ransom",
+    "aliases": [
+      "GOLD IONIC"
+    ],
+    "description": "INC Ransom is a ransomware and data extortion threat group associated with the deployment of INC Ransomware that has been active since at least July 2023. INC Ransom  has targeted organizations worldwide most commonly in the industrial, healthcare, and education sectors in the US and Europe.(Citation: Bleeping Computer INC Ransomware March 2024)(Citation: Cybereason INC Ransomware November 2023)(Citation: Secureworks GOLD IONIC April 2024)(Citation: SentinelOne INC Ransomware",
+    "modified": "2026-07-31T20:48:47.333Z",
+    "url": "https://attack.mitre.org/groups/G1032"
   },
   {
     "id": "G0032",
     "name": "Lazarus Group",
     "aliases": [
+      "Labyrinth Chollima",
       "HIDDEN COBRA",
       "Guardians of Peace",
       "ZINC",
+      "NICKEL ACADEMY",
       "Diamond Sleet"
     ],
-    "description": "DPRK state-sponsored group conducting both cyber espionage and financial theft, frequently abusing trojanized open-source packages, fake recruiter lures, and BYOVD driver exploitation.",
-    "modified": "2026-11-22T00:00:00.000Z",
-    "url": "https://attack.mitre.org/groups/G0032/",
-    "ttps": [
-      "T1195.002",
-      "T1068",
-      "T1059.001",
-      "T1566.001"
+    "description": "Lazarus Group is a North Korean state-sponsored cyber threat group attributed to the Reconnaissance General Bureau (RGB). (Citation: US-CERT HIDDEN COBRA June 2017) (Citation: Treasury North Korean Cyber Groups September 2019) Lazarus Group has been active since at least 2009 and is reportedly responsible for the November 2014 destructive wiper attack on Sony Pictures Entertainment, identified by Novetta as part of Operation Blockbuster. Malware used by Lazarus Group correlat",
+    "modified": "2026-07-31T20:48:46.106Z",
+    "url": "https://attack.mitre.org/groups/G0032"
+  },
+  {
+    "id": "G0115",
+    "name": "GOLD SOUTHFIELD",
+    "aliases": [
+      "Pinchy Spider"
     ],
-    "huntHint": "Hunt for developer workstations executing unsigned binaries from AppData/Temp, suspicious npm/pip post-install scripts, and vulnerable kernel driver loads."
+    "description": "GOLD SOUTHFIELD is a financially motivated threat group active since at least 2018 that operates the REvil Ransomware-as-a Service (RaaS). GOLD SOUTHFIELD provides backend infrastructure for affiliates recruited on underground forums to perpetrate high value deployments. By early 2020, GOLD SOUTHFIELD started capitalizing on the new trend of stealing data and further extorting the victim to pay for their data to not get publicly leaked.(Citation: Secureworks REvil September 2",
+    "modified": "2026-07-31T20:48:45.767Z",
+    "url": "https://attack.mitre.org/groups/G0115"
+  },
+  {
+    "id": "G0007",
+    "name": "APT28",
+    "aliases": [
+      "IRON TWILIGHT",
+      "SNAKEMACKEREL",
+      "Swallowtail",
+      "Group 74",
+      "Sednit",
+      "Sofacy",
+      "Pawn Storm",
+      "Fancy Bear",
+      "STRONTIUM",
+      "Tsar Team",
+      "Threat Group-4127",
+      "TG-4127",
+      "Forest Blizzard",
+      "FROZENLAKE",
+      "GruesomeLarch"
+    ],
+    "description": "APT28 is a threat group that has been attributed to Russia's General Staff Main Intelligence Directorate (GRU) 85th Main Special Service Center (GTsSS) military unit 26165.(Citation: NSA/FBI Drovorub August 2020)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021) This group has been active since at least 2004.(Citation: DOJ GRU Indictment Jul 2018)(Citation: Ars Technica GRU indictment Jul 2018)(Citation: Crowdstrike DNC June 2016)(Citation: FireEye APT28)(C",
+    "modified": "2026-07-31T20:48:44.067Z",
+    "url": "https://attack.mitre.org/groups/G0007"
+  },
+  {
+    "id": "G1033",
+    "name": "Star Blizzard",
+    "aliases": [
+      "SEABORGIUM",
+      "Callisto Group",
+      "TA446",
+      "COLDRIVER"
+    ],
+    "description": "Star Blizzard is a cyber espionage and influence group originating in Russia that has been active since at least 2019. Star Blizzard campaigns align closely with Russian state interests and have included persistent phishing and credential theft against academic, defense, government, NGO, and think tank organizations in NATO countries, particularly the US and the UK.(Citation: Microsoft Star Blizzard August 2022)(Citation: CISA Star Blizzard Advisory December 2023)(Citation: S",
+    "modified": "2026-07-31T20:48:42.370Z",
+    "url": "https://attack.mitre.org/groups/G1033"
+  },
+  {
+    "id": "G0088",
+    "name": "TEMP.Veles",
+    "aliases": [
+      "XENOTIME"
+    ],
+    "description": "TEMP.Veles is a Russia-based threat group that has targeted critical infrastructure. The group has been observed utilizing TRITON, a malware framework designed to manipulate industrial safety systems.(Citation: FireEye TRITON 2019)(Citation: FireEye TEMP.Veles 2018)(Citation: FireEye TEMP.Veles JSON April 2019)",
+    "modified": "2026-07-31T20:48:41.930Z",
+    "url": "https://attack.mitre.org/groups/G0088"
+  },
+  {
+    "id": "G0114",
+    "name": "Chimera",
+    "aliases": [],
+    "description": "Chimera is a suspected China-based threat group that has been active since at least 2018 targeting the semiconductor industry in Taiwan as well as data from the airline industry.(Citation: Cycraft Chimera April 2020)(Citation: NCC Group Chimera January 2021)",
+    "modified": "2026-07-31T20:48:40.932Z",
+    "url": "https://attack.mitre.org/groups/G0114"
+  },
+  {
+    "id": "G0053",
+    "name": "FIN5",
+    "aliases": [],
+    "description": "FIN5 is a financially motivated threat group that has targeted personally identifiable information and payment card information. The group has been active since at least 2008 and has targeted the restaurant, gaming, and hotel industries. The group is made up of actors who likely speak Russian. (Citation: FireEye Respond Webinar July 2017) (Citation: Mandiant FIN5 GrrCON Oct 2016) (Citation: DarkReading FireEye FIN5 Oct 2015)",
+    "modified": "2026-07-31T20:48:39.976Z",
+    "url": "https://attack.mitre.org/groups/G0053"
+  },
+  {
+    "id": "G1028",
+    "name": "APT-C-23",
+    "aliases": [
+      "Mantis",
+      "Arid Viper",
+      "Desert Falcon",
+      "TAG-63",
+      "Grey Karkadann",
+      "Big Bang APT",
+      "Two-tailed Scorpion"
+    ],
+    "description": "APT-C-23 is a threat group that has been active since at least 2014.(Citation: symantec_mantis) APT-C-23 has primarily focused its operations on the Middle East, including Israeli military assets. APT-C-23 has developed mobile spyware targeting Android and iOS devices since 2017.(Citation: welivesecurity_apt-c-23)",
+    "modified": "2026-07-31T20:48:39.666Z",
+    "url": "https://attack.mitre.org/groups/G1028"
+  },
+  {
+    "id": "G1002",
+    "name": "BITTER",
+    "aliases": [
+      "T-APT-17"
+    ],
+    "description": "BITTER is a suspected South Asian cyber espionage threat group that has been active since at least 2013. BITTER has targeted government, energy, and engineering organizations in Pakistan, China, Bangladesh, and Saudi Arabia.(Citation: Cisco Talos Bitter Bangladesh May 2022)(Citation: Forcepoint BITTER Pakistan Oct 2016)",
+    "modified": "2026-07-31T20:48:39.235Z",
+    "url": "https://attack.mitre.org/groups/G1002"
+  },
+  {
+    "id": "G1019",
+    "name": "MoustachedBouncer",
+    "aliases": [],
+    "description": "MoustachedBouncer is a cyberespionage group that has been active since at least 2014 targeting foreign embassies in Belarus.(Citation: MoustachedBouncer ESET August 2023)",
+    "modified": "2026-07-31T20:48:38.550Z",
+    "url": "https://attack.mitre.org/groups/G1019"
+  },
+  {
+    "id": "G0065",
+    "name": "Leviathan",
+    "aliases": [
+      "MUDCARP",
+      "Kryptonite Panda",
+      "Gadolinium",
+      "BRONZE MOHAWK",
+      "TEMP.Jumper",
+      "APT40",
+      "TEMP.Periscope",
+      "Gingham Typhoon"
+    ],
+    "description": "Leviathan is a Chinese state-sponsored cyber espionage group that has been attributed to the Ministry of State Security's (MSS) Hainan State Security Department and an affiliated front company.(Citation: CISA AA21-200A APT40 July 2021) Active since at least 2009, Leviathan has targeted the following sectors: academia, aerospace/aviation, biomedical, defense industrial base, government, healthcare, manufacturing, maritime, and transportation across the US, Canada, Australia, E",
+    "modified": "2026-07-31T20:48:37.749Z",
+    "url": "https://attack.mitre.org/groups/G0065"
+  },
+  {
+    "id": "G0142",
+    "name": "Confucius",
+    "aliases": [
+      "Confucius APT"
+    ],
+    "description": "Confucius is a cyber espionage group that has primarily targeted military personnel, high-profile personalities, business persons, and government organizations in South Asia since at least 2013. Security researchers have noted similarities between Confucius and Patchwork, particularly in their respective custom malware code and targets.(Citation: TrendMicro Confucius APT Feb 2018)(Citation: TrendMicro Confucius APT Aug 2021)(Citation: Uptycs Confucius APT Jan 2021)",
+    "modified": "2026-07-31T20:48:37.252Z",
+    "url": "https://attack.mitre.org/groups/G0142"
+  },
+  {
+    "id": "G0079",
+    "name": "DarkHydrus",
+    "aliases": [],
+    "description": "DarkHydrus is a threat group that has targeted government agencies and educational institutions in the Middle East since at least 2016. The group heavily leverages open-source tools and custom payloads for carrying out attacks. (Citation: Unit 42 DarkHydrus July 2018) (Citation: Unit 42 Playbook Dec 2017)",
+    "modified": "2026-07-31T20:48:36.928Z",
+    "url": "https://attack.mitre.org/groups/G0079"
+  },
+  {
+    "id": "G0049",
+    "name": "OilRig",
+    "aliases": [
+      "COBALT GYPSY",
+      "IRN2",
+      "APT34",
+      "Helix Kitten",
+      "Evasive Serpens",
+      "Hazel Sandstorm",
+      "EUROPIUM",
+      "ITG13",
+      "Earth Simnavaz",
+      "Crambus",
+      "TA452"
+    ],
+    "description": "OilRig is a suspected Iranian threat group that has targeted Middle Eastern and international victims since at least 2014. The group has targeted a variety of sectors, including financial, government, energy, chemical, and telecommunications. It appears the group carries out supply chain attacks, leveraging the trust relationship between organizations to attack their primary targets. The group works on behalf of the Iranian government based on infrastructure details that cont",
+    "modified": "2026-07-31T20:48:34.886Z",
+    "url": "https://attack.mitre.org/groups/G0049"
+  },
+  {
+    "id": "G0034",
+    "name": "Sandworm Team",
+    "aliases": [
+      "ELECTRUM",
+      "Telebots",
+      "IRON VIKING",
+      "BlackEnergy (Group)",
+      "Quedagh",
+      "Voodoo Bear",
+      "IRIDIUM",
+      "Seashell Blizzard",
+      "FROZENBARENTS",
+      "APT44"
+    ],
+    "description": "Sandworm Team is a destructive threat group that has been attributed to Russia's General Staff Main Intelligence Directorate (GRU) Main Center for Special Technologies (GTsST) military unit 74455.(Citation: US District Court Indictment GRU Unit 74455 October 2020)(Citation: UK NCSC Olympic Attacks October 2020) This group has been active since at least 2009.(Citation: iSIGHT Sandworm 2014)(Citation: CrowdStrike VOODOO BEAR)(Citation: USDOJ Sandworm Feb 2020)(Citation: NCSC Sa",
+    "modified": "2026-07-31T20:48:32.342Z",
+    "url": "https://attack.mitre.org/groups/G0034"
+  },
+  {
+    "id": "G0046",
+    "name": "FIN7",
+    "aliases": [
+      "GOLD NIAGARA",
+      "ITG14",
+      "Carbon Spider",
+      "ELBRUS",
+      "Sangria Tempest"
+    ],
+    "description": "FIN7 is a financially-motivated threat group that has been active since 2013. FIN7 has targeted the retail, restaurant, hospitality, software, consulting, financial services, medical equipment, cloud services, media, food and beverage, transportation, pharmaceutical, and utilities industries in the United States. A portion of FIN7 was operated out of a front company called Combi Security and often used point-of-sale malware for targeting efforts. Since 2020, FIN7 shifted oper",
+    "modified": "2026-07-31T20:48:31.412Z",
+    "url": "https://attack.mitre.org/groups/G0046"
+  },
+  {
+    "id": "G0037",
+    "name": "FIN6",
+    "aliases": [
+      "Magecart Group 6",
+      "ITG08",
+      "Skeleton Spider",
+      "TAAL",
+      "Camouflage Tempest"
+    ],
+    "description": "FIN6 is a cyber crime group that has stolen payment card data and sold it for profit on underground marketplaces. This group has aggressively targeted and compromised point of sale (PoS) systems in the hospitality and retail sectors.(Citation: FireEye FIN6 April 2016)(Citation: FireEye FIN6 Apr 2019)",
+    "modified": "2026-07-31T20:48:30.435Z",
+    "url": "https://attack.mitre.org/groups/G0037"
+  },
+  {
+    "id": "G0069",
+    "name": "MuddyWater",
+    "aliases": [
+      "Earth Vetala",
+      "MERCURY",
+      "Static Kitten",
+      "Seedworm",
+      "TEMP.Zagros",
+      "Mango Sandstorm",
+      "TA450",
+      "MuddyKrill"
+    ],
+    "description": "MuddyWater is a cyber espionage group assessed to be a subordinate element within Iran's Ministry of Intelligence and Security (MOIS).(Citation: CYBERCOM Iranian Intel Cyber January 2022) Since at least 2017, MuddyWater has targeted a range of government and private organizations across sectors, including telecommunications, local government, finance, defense, and oil and natural gas organizations, in the Middle East (specifically the UAE and Saudi Arabia), Asia, Africa, Euro",
+    "modified": "2026-07-31T20:48:29.347Z",
+    "url": "https://attack.mitre.org/groups/G0069"
+  },
+  {
+    "id": "G0035",
+    "name": "Dragonfly",
+    "aliases": [
+      "TEMP.Isotope",
+      "DYMALLOY",
+      "Berserk Bear",
+      "TG-4192",
+      "Crouching Yeti",
+      "IRON LIBERTY",
+      "Energetic Bear",
+      "Ghost Blizzard",
+      "BROMINE"
+    ],
+    "description": "Dragonfly is a cyber espionage group that has been attributed to Russia's Federal Security Service (FSB) Center 16.(Citation: DOJ Russia Targeting Critical Infrastructure March 2022)(Citation: UK GOV FSB Factsheet April 2022) Active since at least 2010, Dragonfly has targeted defense and aviation companies, government entities, companies related to industrial control systems, and critical infrastructure sectors worldwide through supply chain, spearphishing, and drive-by compr",
+    "modified": "2026-07-31T20:48:28.048Z",
+    "url": "https://attack.mitre.org/groups/G0035"
+  },
+  {
+    "id": "G0096",
+    "name": "APT41",
+    "aliases": [
+      "Wicked Panda",
+      "Brass Typhoon",
+      "BARIUM"
+    ],
+    "description": "APT41 is a threat group that researchers have assessed as Chinese state-sponsored espionage group that also conducts financially-motivated operations. Active since at least 2012, APT41 has been observed targeting various industries, including but not limited to healthcare, telecom, technology, finance, education, retail and video game industries in 14 countries.(Citation: apt41_mandiant) Notable behaviors include using a wide range of malware and tools to complete mission obj",
+    "modified": "2026-07-31T20:48:26.542Z",
+    "url": "https://attack.mitre.org/groups/G0096"
+  },
+  {
+    "id": "G0040",
+    "name": "Patchwork",
+    "aliases": [
+      "Hangover Group",
+      "Dropping Elephant",
+      "Chinastrats",
+      "MONSOON",
+      "Operation Hangover"
+    ],
+    "description": "Patchwork is a cyber espionage group that was first observed in December 2015. While the group has not been definitively attributed, circumstantial evidence suggests the group may be a pro-Indian or Indian entity. Patchwork has been seen targeting industries related to diplomatic and government agencies. Much of the code used by this group was copied and pasted from online forums. Patchwork was also seen operating spearphishing campaigns targeting U.S. think tank groups in Ma",
+    "modified": "2026-07-31T20:48:25.895Z",
+    "url": "https://attack.mitre.org/groups/G0040"
+  },
+  {
+    "id": "G0094",
+    "name": "Kimsuky",
+    "aliases": [
+      "Black Banshee",
+      "Velvet Chollima",
+      "Emerald Sleet",
+      "THALLIUM",
+      "APT43",
+      "TA427",
+      "Springtail",
+      "Earth Kumiho",
+      "PatheticSlug"
+    ],
+    "description": "Kimsuky is a Democratic People's Republic of Korea (DPRK)-based cyber espionage group that has been active since at least 2012. The group initially targeted South Korean government agencies, think tanks, and subject-matter experts in various fields. Its operations expanded to include the United Nations and organizations in the government, education, business services, and manufacturing sectors across the United States, Japan, Russia, and Europe. Kimsuky has focused collection",
+    "modified": "2026-07-31T20:48:24.117Z",
+    "url": "https://attack.mitre.org/groups/G0094"
+  },
+  {
+    "id": "G0133",
+    "name": "Nomadic Octopus",
+    "aliases": [
+      "DustSquad"
+    ],
+    "description": "\nNomadic Octopus is a Russian-speaking cyber espionage threat group that has primarily targeted Central Asia, including local governments, diplomatic missions, and individuals, since at least 2014. Nomadic Octopus has been observed conducting campaigns involving Android and Windows malware, mainly using the Delphi programming language, and building custom variants.(Citation: Security Affairs DustSquad Oct 2018)(Citation: Securelist Octopus Oct 2018)(Citation: ESET Nomadic Oct",
+    "modified": "2026-07-31T18:48:30.218Z",
+    "url": "https://attack.mitre.org/groups/G0133"
+  },
+  {
+    "id": "G0073",
+    "name": "APT19",
+    "aliases": [
+      "Codoso",
+      "C0d0so0",
+      "Codoso Team",
+      "Sunshop Group"
+    ],
+    "description": "APT19 is a Chinese-based threat group that has targeted a variety of industries, including defense, finance, energy, pharmaceutical, telecommunications, high tech, education, manufacturing, and legal services. In 2017, a phishing campaign was used to target seven law and investment firms. (Citation: FireEye APT19) Some analysts track APT19 and Deep Panda as the same group, but it is unclear from open source information if the groups are the same. (Citation: ICIT China's Espio",
+    "modified": "2026-07-31T18:48:29.759Z",
+    "url": "https://attack.mitre.org/groups/G0073"
+  },
+  {
+    "id": "G1016",
+    "name": "FIN13",
+    "aliases": [
+      "Elephant Beetle"
+    ],
+    "description": "FIN13 is a financially motivated cyber threat group that has targeted the financial, retail, and hospitality industries in Mexico and Latin America, as early as 2016. FIN13 achieves its objectives by stealing intellectual property, financial data, mergers and acquisition information, or PII.(Citation: Mandiant FIN13 Aug 2022)(Citation: Sygnia Elephant Beetle Jan 2022)",
+    "modified": "2026-07-31T18:48:29.757Z",
+    "url": "https://attack.mitre.org/groups/G1016"
+  },
+  {
+    "id": "G0061",
+    "name": "FIN8",
+    "aliases": [
+      "Syssphinx"
+    ],
+    "description": "FIN8 is a financially motivated threat group that has been active since at least January 2016, and known for targeting organizations in the hospitality, retail, entertainment, insurance, technology, chemical, and financial sectors. In June 2021, security researchers detected FIN8 switching from targeting point-of-sale (POS) devices to distributing a number of ransomware variants.(Citation: FireEye Obfuscation June 2017)(Citation: FireEye Fin8 May 2016)(Citation: Bitdefender S",
+    "modified": "2026-07-31T18:48:28.923Z",
+    "url": "https://attack.mitre.org/groups/G0061"
+  },
+  {
+    "id": "G0051",
+    "name": "FIN10",
+    "aliases": [],
+    "description": "FIN10 is a financially motivated threat group that has targeted organizations in North America since at least 2013 through 2016. The group uses stolen data exfiltrated from victims to extort organizations. (Citation: FireEye FIN10 June 2017)",
+    "modified": "2026-07-31T18:48:28.130Z",
+    "url": "https://attack.mitre.org/groups/G0051"
+  },
+  {
+    "id": "G0027",
+    "name": "Threat Group-3390",
+    "aliases": [
+      "Earth Smilodon",
+      "TG-3390",
+      "Emissary Panda",
+      "BRONZE UNION",
+      "APT27",
+      "Iron Tiger",
+      "LuckyMouse",
+      "Linen Typhoon"
+    ],
+    "description": "Threat Group-3390 is a Chinese threat group that has extensively used strategic Web compromises to target victims.(Citation: Dell TG-3390) The group has been active since at least 2010 and has targeted organizations in the aerospace, government, defense, technology, energy, manufacturing and gambling/betting sectors.(Citation: SecureWorks BRONZE UNION June 2017)(Citation: Securelist LuckyMouse June 2018)(Citation: Trend Micro DRBControl February 2020)",
+    "modified": "2026-07-31T18:48:27.731Z",
+    "url": "https://attack.mitre.org/groups/G0027"
+  },
+  {
+    "id": "G0130",
+    "name": "Ajax Security Team",
+    "aliases": [
+      "Operation Woolen-Goldfish",
+      "AjaxTM",
+      "Rocket Kitten",
+      "Flying Kitten",
+      "Operation Saffron Rose"
+    ],
+    "description": "Ajax Security Team is a group that has been active since at least 2010 and believed to be operating out of Iran. By 2014 Ajax Security Team transitioned from website defacement operations to malware-based cyber espionage campaigns targeting the US defense industrial base and Iranian users of anti-censorship technologies.(Citation: FireEye Operation Saffron Rose 2013)",
+    "modified": "2026-07-31T18:48:27.351Z",
+    "url": "https://attack.mitre.org/groups/G0130"
+  },
+  {
+    "id": "G0059",
+    "name": "Magic Hound",
+    "aliases": [
+      "TA453",
+      "COBALT ILLUSION",
+      "Charming Kitten",
+      "ITG18",
+      "Phosphorus",
+      "Newscaster",
+      "APT35",
+      "Mint Sandstorm"
+    ],
+    "description": "Magic Hound is an Iranian-sponsored threat group that conducts long term, resource-intensive cyber espionage operations, likely on behalf of the Islamic Revolutionary Guard Corps. They have targeted European, U.S., and Middle Eastern government and military personnel, academics, journalists, and organizations such as the World Health Organization (WHO), via complex social engineering campaigns since at least 2014.(Citation: FireEye APT35 2018)(Citation: ClearSky Kittens Back ",
+    "modified": "2026-07-31T18:48:27.286Z",
+    "url": "https://attack.mitre.org/groups/G0059"
+  },
+  {
+    "id": "G0068",
+    "name": "PLATINUM",
+    "aliases": [],
+    "description": "PLATINUM is an activity group that has targeted victims since at least 2009. The group has focused on targets associated with governments and related organizations in South and Southeast Asia. (Citation: Microsoft PLATINUM April 2016)",
+    "modified": "2026-07-31T18:48:27.175Z",
+    "url": "https://attack.mitre.org/groups/G0068"
+  },
+  {
+    "id": "G0075",
+    "name": "Rancor",
+    "aliases": [],
+    "description": "Rancor is a threat group that has led targeted campaigns against the South East Asia region. Rancor uses politically-motivated lures to entice victims to open malicious documents. (Citation: Rancor Unit42 June 2018)",
+    "modified": "2026-07-31T18:48:26.231Z",
+    "url": "https://attack.mitre.org/groups/G0075"
+  },
+  {
+    "id": "G1034",
+    "name": "Daggerfly",
+    "aliases": [
+      "Evasive Panda",
+      "BRONZE HIGHLAND"
+    ],
+    "description": "Daggerfly is a People's Republic of China-linked APT entity active since at least 2012. Daggerfly has targeted individuals, government and NGO entities, and telecommunication companies in Asia and Africa. Daggerfly is associated with exclusive use of MgBot malware and is noted for several potential supply chain infection campaigns.(Citation: Symantec Daggerfly 2023)(Citation: ESET EvasivePanda 2023)(Citation: Symantec Daggerfly 2024)(Citation: ESET EvasivePanda 2024)",
+    "modified": "2026-07-31T18:48:26.166Z",
+    "url": "https://attack.mitre.org/groups/G1034"
+  },
+  {
+    "id": "G0017",
+    "name": "DragonOK",
+    "aliases": [],
+    "description": "DragonOK is a threat group that has targeted Japanese organizations with phishing emails. Due to overlapping TTPs, including similar custom tools, DragonOK is thought to have a direct or indirect relationship with the threat group Moafee. (Citation: Operation Quantum Entanglement) It is known to use a variety of malware, including Sysget/HelloBridge, PlugX, PoisonIvy, FormerFirstRat, NFlog, and NewCT. (Citation: New DragonOK)",
+    "modified": "2026-07-31T18:48:26.131Z",
+    "url": "https://attack.mitre.org/groups/G0017"
+  },
+  {
+    "id": "G0013",
+    "name": "APT30",
+    "aliases": [],
+    "description": "APT30 is a threat group suspected to be associated with the Chinese government. While Naikon shares some characteristics with APT30, the two groups do not appear to be exact matches.(Citation: FireEye APT30)(Citation: Baumgartner Golovkin Naikon 2015)",
+    "modified": "2026-07-31T18:48:25.451Z",
+    "url": "https://attack.mitre.org/groups/G0013"
+  },
+  {
+    "id": "G1040",
+    "name": "Play",
+    "aliases": [],
+    "description": "Play is a ransomware group that has been active since at least 2022 deploying  Playcrypt ransomware against the business, government, critical infrastructure, healthcare, and media sectors in North America, South America, and Europe. Play actors employ a double-extortion model, encrypting systems after exfiltrating data, and are presumed by security researchers to operate as a closed group.(Citation: CISA Play Ransomware Advisory December 2023)(Citation: Trend Micro Ransomwar",
+    "modified": "2026-07-31T18:48:24.924Z",
+    "url": "https://attack.mitre.org/groups/G1040"
+  },
+  {
+    "id": "G1055",
+    "name": "VOID MANTICORE",
+    "aliases": [
+      "COBALT MYSTIQUE",
+      "Handala Hack",
+      "Homeland Justice",
+      "Karma",
+      "Karmabelow80",
+      "BANISHED KITTEN",
+      "Red Sandstorm"
+    ],
+    "description": "VOID MANTICORE is a threat group assessed to operate on behalf of Iran’s Ministry of Intelligence and Security (MOIS).(Citation: Check Point VOID MANTICORE Handala Hack March 2026) Active since at least mid-2022, VOID MANTICORE has targeted government entities, critical infrastructure, and private sector organizations across Albania, Israel, and the United States.(Citation: Check Point VOID MANTICORE Handala Hack March 2026)(Citation: Palo Alto VOID MANTICORE Iran Cyber Threa",
+    "modified": "2026-07-31T18:48:24.451Z",
+    "url": "https://attack.mitre.org/groups/G1055"
+  },
+  {
+    "id": "G0100",
+    "name": "Inception",
+    "aliases": [
+      "Inception Framework",
+      "Cloud Atlas"
+    ],
+    "description": "Inception is a cyber espionage group active since at least 2014. The group has targeted multiple industries and governmental entities primarily in Russia, but has also been active in the United States and throughout Europe, Asia, Africa, and the Middle East.(Citation: Unit 42 Inception November 2018)(Citation: Symantec Inception Framework March 2018)(Citation: Kaspersky Cloud Atlas December 2014)",
+    "modified": "2026-07-31T18:48:24.355Z",
+    "url": "https://attack.mitre.org/groups/G0100"
+  },
+  {
+    "id": "G1036",
+    "name": "Moonstone Sleet",
+    "aliases": [
+      "Storm-1789"
+    ],
+    "description": "Moonstone Sleet is a North Korean-linked threat actor executing both financially motivated attacks and espionage operations. The group previously overlapped significantly with another North Korean-linked entity, Lazarus Group, but has differentiated its tradecraft since 2023. Moonstone Sleet is notable for creating fake companies and personas to interact with victim entities, as well as developing unique malware such as a variant delivered via a fully functioning game.(Citati",
+    "modified": "2026-07-31T18:48:24.240Z",
+    "url": "https://attack.mitre.org/groups/G1036"
+  },
+  {
+    "id": "G0136",
+    "name": "IndigoZebra",
+    "aliases": [],
+    "description": "IndigoZebra is a suspected Chinese cyber espionage group that has been targeting Central Asian governments since at least 2014.(Citation: HackerNews IndigoZebra July 2021)(Citation: Checkpoint IndigoZebra July 2021)(Citation: Securelist APT Trends Q2 2017)",
+    "modified": "2026-07-31T18:48:23.936Z",
+    "url": "https://attack.mitre.org/groups/G0136"
+  },
+  {
+    "id": "G0134",
+    "name": "Transparent Tribe",
+    "aliases": [
+      "COPPER FIELDSTONE",
+      "APT36",
+      "Mythic Leopard",
+      "ProjectM"
+    ],
+    "description": "Transparent Tribe is a suspected Pakistan-based threat group that has been active since at least 2013, primarily targeting diplomatic, defense, and research organizations in India and Afghanistan.(Citation: Proofpoint Operation Transparent Tribe March 2016)(Citation: Kaspersky Transparent Tribe August 2020)(Citation: Talos Transparent Tribe May 2021)",
+    "modified": "2026-07-31T18:48:23.430Z",
+    "url": "https://attack.mitre.org/groups/G0134"
+  },
+  {
+    "id": "G1047",
+    "name": "Velvet Ant",
+    "aliases": [],
+    "description": "Velvet Ant is a threat actor operating since at least 2021. Velvet Ant is associated with complex persistence mechanisms, the targeting of network devices and appliances during operations, and the use of zero day exploits.(Citation: Sygnia VelvetAnt 2024A)(Citation: Sygnia VelvetAnt 2024B)",
+    "modified": "2026-07-31T18:48:23.128Z",
+    "url": "https://attack.mitre.org/groups/G1047"
+  },
+  {
+    "id": "G0021",
+    "name": "Molerats",
+    "aliases": [
+      "Operation Molerats",
+      "Gaza Cybergang"
+    ],
+    "description": "Molerats is an Arabic-speaking, politically-motivated threat group that has been operating since 2012. The group's victims have primarily been in the Middle East, Europe, and the United States.(Citation: DustySky)(Citation: DustySky2)(Citation: Kaspersky MoleRATs April 2019)(Citation: Cybereason Molerats Dec 2020)",
+    "modified": "2026-07-31T18:48:22.843Z",
+    "url": "https://attack.mitre.org/groups/G0021"
+  },
+  {
+    "id": "G0052",
+    "name": "CopyKittens",
+    "aliases": [],
+    "description": "CopyKittens is an Iranian cyber espionage group that has been operating since at least 2013. It has targeted countries including Israel, Saudi Arabia, Turkey, the U.S., Jordan, and Germany. The group is responsible for the campaign known as Operation Wilted Tulip.(Citation: ClearSky CopyKittens March 2017)(Citation: ClearSky Wilted Tulip July 2017)(Citation: CopyKittens Nov 2015)",
+    "modified": "2026-07-31T18:48:22.254Z",
+    "url": "https://attack.mitre.org/groups/G0052"
+  },
+  {
+    "id": "G0080",
+    "name": "Cobalt Group",
+    "aliases": [
+      "GOLD KINGSWOOD",
+      "Cobalt Gang",
+      "Cobalt Spider"
+    ],
+    "description": "Cobalt Group is a financially motivated threat group that has primarily targeted financial institutions since at least 2016. The group has conducted intrusions to steal money via targeting ATM systems, card processing, payment systems and SWIFT systems. Cobalt Group has mainly targeted banks in Eastern Europe, Central Asia, and Southeast Asia. One of the alleged leaders was arrested in Spain in early 2018, but the group still appears to be active. The group has been known to ",
+    "modified": "2026-07-31T18:48:22.149Z",
+    "url": "https://attack.mitre.org/groups/G0080"
+  },
+  {
+    "id": "G0063",
+    "name": "BlackOasis",
+    "aliases": [],
+    "description": "BlackOasis is a Middle Eastern threat group that is believed to be a customer of Gamma Group. The group has shown interest in prominent figures in the United Nations, as well as opposition bloggers, activists, regional news correspondents, and think tanks. (Citation: Securelist BlackOasis Oct 2017) (Citation: Securelist APT Trends Q2 2017) A group known by Microsoft as NEODYMIUM is reportedly associated closely with BlackOasis operations, but evidence that the group names are",
+    "modified": "2026-07-31T18:48:22.124Z",
+    "url": "https://attack.mitre.org/groups/G0063"
+  },
+  {
+    "id": "G0023",
+    "name": "APT16",
+    "aliases": [],
+    "description": "APT16 is a China-based threat group that has launched spearphishing campaigns targeting Japanese and Taiwanese organizations. (Citation: FireEye EPS Awakens Part 2)",
+    "modified": "2026-07-31T18:48:21.512Z",
+    "url": "https://attack.mitre.org/groups/G0023"
+  },
+  {
+    "id": "G0076",
+    "name": "Thrip",
+    "aliases": [],
+    "description": "Thrip is an espionage group that has targeted satellite communications, telecoms, and defense contractor companies in the U.S. and Southeast Asia. The group uses custom malware as well as \"living off the land\" techniques. (Citation: Symantec Thrip June 2018)",
+    "modified": "2026-07-31T18:48:21.405Z",
+    "url": "https://attack.mitre.org/groups/G0076"
+  },
+  {
+    "id": "G0028",
+    "name": "Threat Group-1314",
+    "aliases": [
+      "TG-1314"
+    ],
+    "description": "Threat Group-1314 is an unattributed threat group that has used compromised credentials to log into a victim's remote access infrastructure. (Citation: Dell TG-1314)",
+    "modified": "2026-07-31T18:48:20.978Z",
+    "url": "https://attack.mitre.org/groups/G0028"
+  },
+  {
+    "id": "G0054",
+    "name": "Sowbug",
+    "aliases": [],
+    "description": "Sowbug is a threat group that has conducted targeted attacks against organizations in South America and Southeast Asia, particularly government entities, since at least 2015. (Citation: Symantec Sowbug Nov 2017)",
+    "modified": "2026-07-31T18:48:20.561Z",
+    "url": "https://attack.mitre.org/groups/G0054"
+  },
+  {
+    "id": "G0091",
+    "name": "Silence",
+    "aliases": [
+      "Whisper Spider"
+    ],
+    "description": "Silence is a financially motivated threat actor targeting financial institutions in different countries. The group was first seen in June 2016. Their main targets reside in Russia, Ukraine, Belarus, Azerbaijan, Poland and Kazakhstan. They compromised various banking systems, including the Russian Central Bank's Automated Workstation Client, ATMs, and card processing.(Citation: Cyber Forensicator Silence Jan 2019)(Citation: SecureList Silence Nov 2017) ",
+    "modified": "2026-07-31T18:48:20.506Z",
+    "url": "https://attack.mitre.org/groups/G0091"
+  },
+  {
+    "id": "G0131",
+    "name": "Tonto Team",
+    "aliases": [
+      "Earth Akhlut",
+      "BRONZE HUNTLEY",
+      "CactusPete",
+      "Karma Panda"
+    ],
+    "description": "Tonto Team is a suspected Chinese state-sponsored cyber espionage threat group that has primarily targeted South Korea, Japan, Taiwan, and the United States since at least 2009; by 2020 they expanded operations to include other Asian as well as Eastern European countries. Tonto Team has targeted government, military, energy, mining, financial, education, healthcare, and technology organizations, including through the Heartbeat Campaign (2009-2012) and Operation Bitter Biscuit",
+    "modified": "2026-07-31T18:48:18.168Z",
+    "url": "https://attack.mitre.org/groups/G0131"
+  },
+  {
+    "id": "G0044",
+    "name": "Winnti Group",
+    "aliases": [
+      "Blackfly"
+    ],
+    "description": "Winnti Group is a threat group with Chinese origins that has been active since at least 2010. The group has heavily targeted the gaming industry, but it has also expanded the scope of its targeting.(Citation: Kaspersky Winnti April 2013)(Citation: Kaspersky Winnti June 2015)(Citation: Novetta Winnti April 2015) Some reporting suggests a number of other groups, including Axiom, APT17, and Ke3chang, are closely linked to Winnti Group.(Citation: 401 TRG Winnti Umbrella May 2018)",
+    "modified": "2026-07-31T18:48:18.078Z",
+    "url": "https://attack.mitre.org/groups/G0044"
+  },
+  {
+    "id": "G0029",
+    "name": "Scarlet Mimic",
+    "aliases": [],
+    "description": "Scarlet Mimic is a threat group that has targeted minority rights activists. This group has not been directly linked to a government source, but the group's motivations appear to overlap with those of the Chinese government. While there is some overlap between IP addresses used by Scarlet Mimic and Putter Panda, it has not been concluded that the groups are the same. (Citation: Scarlet Mimic Jan 2016)",
+    "modified": "2026-07-31T18:48:17.922Z",
+    "url": "https://attack.mitre.org/groups/G0029"
+  },
+  {
+    "id": "G0099",
+    "name": "APT-C-36",
+    "aliases": [
+      "Blind Eagle",
+      "TAG-144",
+      "AguilaCiega",
+      "APT-Q-98"
+    ],
+    "description": "APT-C-36 is a suspected South American threat group that has engaged in espionage and financially motivated operations since at least 2018. APT-C-36 has targeted government institutions and entities in the financial, energy, and professional manufacturing sectors across Colombia and other Latin American countries.(Citation: QiAnXin APT-C-36 Feb2019)(Citation: Kaspersky BlindEagle AUG 2024)(Citation: Check Point Blind Eagle MAR 2025)(Citation: Recorded Future TAG-144 AUG 2025)",
+    "modified": "2026-07-31T18:48:17.693Z",
+    "url": "https://attack.mitre.org/groups/G0099"
+  },
+  {
+    "id": "G0005",
+    "name": "APT12",
+    "aliases": [
+      "IXESHE",
+      "DynCalc",
+      "Numbered Panda",
+      "DNSCALC"
+    ],
+    "description": "APT12 is a threat group that has been attributed to China. The group has targeted a variety of victims including but not limited to media outlets, high-tech companies, and multiple governments.(Citation: Meyers Numbered Panda)",
+    "modified": "2026-07-31T18:48:17.463Z",
+    "url": "https://attack.mitre.org/groups/G0005"
+  },
+  {
+    "id": "G0048",
+    "name": "RTM",
+    "aliases": [],
+    "description": "RTM is a cybercriminal group that has been active since at least 2015 and is primarily interested in users of remote banking systems in Russia and neighboring countries. The group uses a Trojan by the same name (RTM). (Citation: ESET RTM Feb 2017)",
+    "modified": "2026-07-31T18:48:16.598Z",
+    "url": "https://attack.mitre.org/groups/G0048"
+  },
+  {
+    "id": "G0117",
+    "name": "Fox Kitten",
+    "aliases": [
+      "UNC757",
+      "Parisite",
+      "Pioneer Kitten",
+      "RUBIDIUM",
+      "Lemon Sandstorm"
+    ],
+    "description": "Fox Kitten is threat actor with a suspected nexus to the Iranian government that has been active since at least 2017 against entities in the Middle East, North Africa, Europe, Australia, and North America. Fox Kitten has targeted multiple industrial verticals including oil and gas, technology, government, defense, healthcare, manufacturing, and engineering.(Citation: ClearkSky Fox Kitten February 2020)(Citation: CrowdStrike PIONEER KITTEN August 2020)(Citation: Dragos PARISIT",
+    "modified": "2026-07-31T18:48:16.208Z",
+    "url": "https://attack.mitre.org/groups/G0117"
+  },
+  {
+    "id": "G1023",
+    "name": "APT5",
+    "aliases": [
+      "Mulberry Typhoon",
+      "MANGANESE",
+      "BRONZE FLEETWOOD",
+      "Keyhole Panda",
+      "UNC2630"
+    ],
+    "description": "APT5 is a China-based espionage actor that has been active since at least 2007 primarily targeting the telecommunications, aerospace, and defense industries throughout the U.S., Europe, and Asia. APT5 has displayed advanced tradecraft and significant interest in compromising networking devices and their underlying software including through the use of zero-day exploits.(Citation: NSA APT5 Citrix Threat Hunting December 2022)(Citation: Microsoft East Asia Threats September 202",
+    "modified": "2026-07-31T18:48:16.107Z",
+    "url": "https://attack.mitre.org/groups/G1023"
+  },
+  {
+    "id": "G1013",
+    "name": "Metador",
+    "aliases": [],
+    "description": "Metador is a suspected cyber espionage group that was first reported in September 2022. Metador has targeted a limited number of telecommunication companies, internet service providers, and universities in the Middle East and Africa. Security researchers named the group Metador based on the \"I am meta\" string in one of the group's malware samples and the expectation of Spanish-language responses from C2 servers.(Citation: SentinelLabs Metador Sept 2022)",
+    "modified": "2026-07-31T18:48:15.057Z",
+    "url": "https://attack.mitre.org/groups/G1013"
+  },
+  {
+    "id": "G1026",
+    "name": "Malteiro",
+    "aliases": [],
+    "description": "Malteiro is a financially motivated criminal group that is likely based in Brazil and has been active since at least November 2019. The group operates and distributes the Mispadu  banking trojan via a Malware-as-a-Service (MaaS) business model. Malteiro mainly targets victims throughout Latin America (particularly Mexico) and Europe (particularly Spain and Portugal).(Citation: SCILabs Malteiro 2021)",
+    "modified": "2026-07-31T18:48:14.986Z",
+    "url": "https://attack.mitre.org/groups/G1026"
+  },
+  {
+    "id": "G1050",
+    "name": "Water Galura",
+    "aliases": [
+      "GOLD FEATHER"
+    ],
+    "description": "Water Galura are the operators of the Qilin Ransomware-as-a-Service (RaaS) who handle payload generation, ransom negotiations, and the publication of stolen data for Qilin affilates recruited on Russian cybercrime forums. Water Galura have been active since at least 2022 and use a double extortion model where they demand payment for providing decryption keys and for refraining from publishing the stolen data to their leak site.(Citation: BushidoToken Qilin RaaS JUN 2024)(Cita",
+    "modified": "2026-07-31T18:48:14.500Z",
+    "url": "https://attack.mitre.org/groups/G1050"
+  },
+  {
+    "id": "G1030",
+    "name": "Agrius",
+    "aliases": [
+      "Pink Sandstorm",
+      "AMERICIUM",
+      "Agonizing Serpens",
+      "BlackShadow"
+    ],
+    "description": "Agrius is an Iranian threat actor active since 2020 notable for a series of ransomware and wiper operations in the Middle East, with an emphasis on Israeli targets.(Citation: SentinelOne Agrius 2021)(Citation: CheckPoint Agrius 2023) Public reporting has linked Agrius to Iran's Ministry of Intelligence and Security (MOIS).(Citation: Microsoft Iran Cyber 2023)",
+    "modified": "2026-07-31T18:48:13.867Z",
+    "url": "https://attack.mitre.org/groups/G1030"
+  },
+  {
+    "id": "G1014",
+    "name": "LuminousMoth",
+    "aliases": [],
+    "description": "LuminousMoth is a Chinese-speaking cyber espionage group that has been active since at least October 2020. LuminousMoth has targeted high-profile organizations, including government entities, in Myanmar, the Philippines, Thailand, and other parts of Southeast Asia. Some security researchers have concluded there is a connection between LuminousMoth and Mustang Panda based on similar targeting and TTPs, as well as network infrastructure overlaps.(Citation: Kaspersky LuminousMot",
+    "modified": "2026-07-31T18:48:13.778Z",
+    "url": "https://attack.mitre.org/groups/G1014"
+  },
+  {
+    "id": "G0107",
+    "name": "Whitefly",
+    "aliases": [],
+    "description": "Whitefly is a cyber espionage group that has been operating since at least 2017. The group has targeted organizations based mostly in Singapore across a wide variety of sectors, and is primarily interested in stealing large amounts of sensitive information. The group has been linked to an attack against Singapore’s largest public health organization, SingHealth.(Citation: Symantec Whitefly March 2019)",
+    "modified": "2026-07-31T18:48:13.766Z",
+    "url": "https://attack.mitre.org/groups/G0107"
+  },
+  {
+    "id": "G1022",
+    "name": "ToddyCat",
+    "aliases": [],
+    "description": "ToddyCat is a sophisticated threat group that has been active since at least 2020 using custom loaders and malware in multi-stage infection chains against government and military targets across Europe and Asia.(Citation: Kaspersky ToddyCat June 2022)(Citation: Kaspersky ToddyCat Check Logs October 2023)",
+    "modified": "2026-07-31T18:48:13.519Z",
+    "url": "https://attack.mitre.org/groups/G1022"
+  },
+  {
+    "id": "G0123",
+    "name": "Volatile Cedar",
+    "aliases": [
+      "Lebanese Cedar"
+    ],
+    "description": "Volatile Cedar is a Lebanese threat group that has targeted individuals, companies, and institutions worldwide. Volatile Cedar has been operating since 2012 and is motivated by political and ideological interests.(Citation: CheckPoint Volatile Cedar March 2015)(Citation: ClearSky Lebanese Cedar Jan 2021)",
+    "modified": "2026-07-31T18:48:12.835Z",
+    "url": "https://attack.mitre.org/groups/G0123"
+  },
+  {
+    "id": "G0140",
+    "name": "LazyScripter",
+    "aliases": [],
+    "description": "LazyScripter is threat group that has mainly targeted the airlines industry since at least 2018, primarily using open-source toolsets.(Citation: MalwareBytes LazyScripter Feb 2021)",
+    "modified": "2026-07-31T18:48:12.417Z",
+    "url": "https://attack.mitre.org/groups/G0140"
+  },
+  {
+    "id": "G1003",
+    "name": "Ember Bear",
+    "aliases": [
+      "UNC2589",
+      "Bleeding Bear",
+      "DEV-0586",
+      "Cadet Blizzard",
+      "Frozenvista",
+      "UAC-0056"
+    ],
+    "description": "Ember Bear is a Russian state-sponsored cyber espionage group that has been active since at least 2020, linked to Russia's General Staff Main Intelligence Directorate (GRU) 161st Specialist Training Center (Unit 29155).(Citation: CISA GRU29155 2024) Ember Bear has primarily focused operations against Ukrainian government and telecommunication entities, but has also operated against critical infrastructure entities in Europe and the Americas.(Citation: Cadet Blizzard emerges a",
+    "modified": "2026-07-31T18:48:12.127Z",
+    "url": "https://attack.mitre.org/groups/G1003"
+  },
+  {
+    "id": "G0009",
+    "name": "Deep Panda",
+    "aliases": [
+      "Shell Crew",
+      "WebMasters",
+      "KungFu Kittens",
+      "PinkPanther",
+      "Black Vine"
+    ],
+    "description": "Deep Panda is a suspected Chinese threat group known to target many industries, including government, defense, financial, and telecommunications. (Citation: Alperovitch 2014) The intrusion into healthcare company Anthem has been attributed to Deep Panda. (Citation: ThreatConnect Anthem) This group is also known as Shell Crew, WebMasters, KungFu Kittens, and PinkPanther. (Citation: RSA Shell Crew) Deep Panda also appears to be known as Black Vine based on the attribution of bo",
+    "modified": "2026-07-31T18:48:11.915Z",
+    "url": "https://attack.mitre.org/groups/G0009"
+  },
+  {
+    "id": "G1038",
+    "name": "TA578",
+    "aliases": [],
+    "description": "TA578 is a threat actor that has used contact forms and email to initiate communications with victims and to distribute malware including Latrodectus, IcedID, and Bumblebee.(Citation: Latrodectus APR 2024)(Citation: Bitsight Latrodectus June 2024)",
+    "modified": "2026-07-31T18:48:11.583Z",
+    "url": "https://attack.mitre.org/groups/G1038"
+  },
+  {
+    "id": "G0001",
+    "name": "Axiom",
+    "aliases": [
+      "Group 72"
+    ],
+    "description": "Axiom is a suspected Chinese cyber espionage group that has targeted the aerospace, defense, government, manufacturing, and media sectors since at least 2008. Some reporting suggests a degree of overlap between Axiom and Winnti Group but the two groups appear to be distinct based on differences in reporting on TTPs and targeting.(Citation: Kaspersky Winnti April 2013)(Citation: Kaspersky Winnti June 2015)(Citation: Novetta Winnti April 2015)",
+    "modified": "2026-07-31T18:48:11.488Z",
+    "url": "https://attack.mitre.org/groups/G0001"
+  },
+  {
+    "id": "G0012",
+    "name": "Darkhotel",
+    "aliases": [
+      "DUBNIUM",
+      "Zigzag Hail"
+    ],
+    "description": "Darkhotel is a suspected South Korean threat group that has targeted victims primarily in East Asia since at least 2004. The group's name is based on cyber espionage operations conducted via hotel Internet networks against traveling executives and other select guests. Darkhotel has also conducted spearphishing campaigns and infected victims through peer-to-peer and file sharing networks.(Citation: Kaspersky Darkhotel)(Citation: Securelist Darkhotel Aug 2015)(Citation: Microso",
+    "modified": "2026-07-31T18:48:11.260Z",
+    "url": "https://attack.mitre.org/groups/G0012"
+  },
+  {
+    "id": "G0135",
+    "name": "BackdoorDiplomacy",
+    "aliases": [],
+    "description": "BackdoorDiplomacy is a cyber espionage threat group that has been active since at least 2017. BackdoorDiplomacy has targeted Ministries of Foreign Affairs and telecommunication companies in Africa, Europe, the Middle East, and Asia.(Citation: ESET BackdoorDiplomacy Jun 2021)",
+    "modified": "2026-07-31T18:48:10.579Z",
+    "url": "https://attack.mitre.org/groups/G0135"
+  },
+  {
+    "id": "G0020",
+    "name": "Equation",
+    "aliases": [],
+    "description": "Equation is a sophisticated threat group that employs multiple remote access tools. The group is known to use zero-day exploits and has developed the capability to overwrite the firmware of hard disk drives. (Citation: Kaspersky Equation QA)",
+    "modified": "2026-07-31T18:48:10.359Z",
+    "url": "https://attack.mitre.org/groups/G0020"
+  },
+  {
+    "id": "G0127",
+    "name": "TA551",
+    "aliases": [
+      "GOLD CABIN",
+      "Shathak"
+    ],
+    "description": "TA551 is a financially-motivated threat group that has been active since at least 2018. (Citation: Secureworks GOLD CABIN) The group has primarily targeted English, German, Italian, and Japanese speakers through email-based malware distribution campaigns. (Citation: Unit 42 TA551 Jan 2021)",
+    "modified": "2026-07-31T18:48:09.361Z",
+    "url": "https://attack.mitre.org/groups/G0127"
+  },
+  {
+    "id": "G0060",
+    "name": "BRONZE BUTLER",
+    "aliases": [
+      "REDBALDKNIGHT",
+      "Tick"
+    ],
+    "description": "BRONZE BUTLER is a cyber espionage group with likely Chinese origins that has been active since at least 2008. The group primarily targets Japanese organizations, particularly those in government, biotechnology, electronics manufacturing, and industrial chemistry.(Citation: Trend Micro Daserf Nov 2017)(Citation: Secureworks BRONZE BUTLER Oct 2017)(Citation: Trend Micro Tick November 2019)",
+    "modified": "2026-07-31T18:48:09.344Z",
+    "url": "https://attack.mitre.org/groups/G0060"
+  },
+  {
+    "id": "G1051",
+    "name": "Medusa Group",
+    "aliases": [],
+    "description": "Medusa Group has been active since at least 2021 and was initially operated as a closed ransomware group before evolving into a Ransomware-as-a-Service (RaaS) operation. Some reporting indicates that certain attacks may still be conducted directly by the ransomware’s core developers. Public sources have also referred to the group as “Spearwing” or “Medusa Actors.” (Citation: CISA Medusa Group Medusa Ransomware March 2025) (Citation: Broadcom Medusa Ransomware Medusa Group Mar",
+    "modified": "2026-07-31T18:48:09.341Z",
+    "url": "https://attack.mitre.org/groups/G1051"
+  },
+  {
+    "id": "G0122",
+    "name": "Silent Librarian",
+    "aliases": [
+      "TA407",
+      "COBALT DICKENS"
+    ],
+    "description": "Silent Librarian is a group that has targeted research and proprietary data at universities, government agencies, and private sector companies worldwide since at least 2013. Members of  Silent Librarian are known to have been affiliated with the Iran-based Mabna Institute which has conducted cyber intrusions at the behest of the government of Iran, specifically the Islamic Revolutionary Guard Corps (IRGC).(Citation: DOJ Iran Indictments March 2018)(Citation: Phish Labs Silent",
+    "modified": "2026-07-31T18:48:08.693Z",
+    "url": "https://attack.mitre.org/groups/G0122"
+  },
+  {
+    "id": "G0003",
+    "name": "Cleaver",
+    "aliases": [
+      "Threat Group 2889",
+      "TG-2889"
+    ],
+    "description": "Cleaver is a threat group that has been attributed to Iranian actors and is responsible for activity tracked as Operation Cleaver. (Citation: Cylance Cleaver) Strong circumstantial evidence suggests Cleaver is linked to Threat Group 2889 (TG-2889). (Citation: Dell Threat Group 2889)",
+    "modified": "2026-07-31T18:48:08.140Z",
+    "url": "https://attack.mitre.org/groups/G0003"
+  },
+  {
+    "id": "G1054",
+    "name": "MirrorFace",
+    "aliases": [
+      "Earth Kasha"
+    ],
+    "description": "MirrorFace is a People's Republic of China (PRC)-aligned cyberespionage actor believed to be a subgroup under the menuPass umbrella based on targeting, tools, and infrastructure overlaps. MirrorFace has been active since at least 2019, at first exclusively targeting Japanese organizations across the media, defense, diplomatic, financial, manufacturing, and academic sectors. Subsequent MirrorFace operations included targets in Central Europe and featured use of LODEINFO, Hidde",
+    "modified": "2026-07-31T18:48:07.598Z",
+    "url": "https://attack.mitre.org/groups/G1054"
+  },
+  {
+    "id": "G1021",
+    "name": "Cinnamon Tempest",
+    "aliases": [
+      "DEV-0401",
+      "Emperor Dragonfly",
+      "BRONZE STARLIGHT"
+    ],
+    "description": "Cinnamon Tempest is a China-based threat group that has been active since at least 2021 deploying multiple strains of ransomware based on the leaked Babuk source code. Cinnamon Tempest does not operate their ransomware on an affiliate model or purchase access but appears to act independently in all stages of the attack lifecycle. Based on victimology, the short lifespan of each ransomware variant, and use of malware attributed to government-sponsored threat groups, Cinnamon T",
+    "modified": "2026-07-31T18:48:07.234Z",
+    "url": "https://attack.mitre.org/groups/G1021"
+  },
+  {
+    "id": "G0016",
+    "name": "APT29",
+    "aliases": [
+      "IRON RITUAL",
+      "IRON HEMLOCK",
+      "NobleBaron",
+      "Dark Halo",
+      "NOBELIUM",
+      "UNC2452",
+      "YTTRIUM",
+      "The Dukes",
+      "Cozy Bear",
+      "CozyDuke",
+      "SolarStorm",
+      "Blue Kitsune",
+      "UNC3524",
+      "Midnight Blizzard"
+    ],
+    "description": "APT29 is threat group that has been attributed to Russia's Foreign Intelligence Service (SVR).(Citation: White House Imposing Costs RU Gov April 2021)(Citation: UK Gov Malign RIS Activity April 2021) They have operated since at least 2008, often targeting government networks in Europe and NATO member countries, research institutes, and think tanks. APT29 reportedly compromised the Democratic National Committee starting in the summer of 2015.(Citation: F-Secure The Dukes)(Cita",
+    "modified": "2026-07-31T18:48:06.517Z",
+    "url": "https://attack.mitre.org/groups/G0016"
+  },
+  {
+    "id": "G0038",
+    "name": "Stealth Falcon",
+    "aliases": [],
+    "description": "Stealth Falcon is a threat group that has conducted targeted spyware attacks against Emirati journalists, activists, and dissidents since at least 2012. Circumstantial evidence suggests there could be a link between this group and the United Arab Emirates (UAE) government, but that has not been confirmed. (Citation: Citizen Lab Stealth Falcon May 2016)",
+    "modified": "2026-07-31T18:48:06.436Z",
+    "url": "https://attack.mitre.org/groups/G0038"
+  },
+  {
+    "id": "G0030",
+    "name": "Lotus Blossom",
+    "aliases": [
+      "DRAGONFISH",
+      "Spring Dragon",
+      "RADIUM",
+      "Raspberry Typhoon",
+      "Bilbug",
+      "Thrip"
+    ],
+    "description": "Lotus Blossom is a long-standing threat group largely targeting various entities in Asia since at least 2009. In addition to government and related targets, Lotus Blossom has also targeted entities such as digital certificate issuers.(Citation: Lotus Blossom Jun 2015)(Citation: Symantec Bilbug 2022)(Citation: Cisco LotusBlossom 2025)",
+    "modified": "2026-07-31T18:48:06.109Z",
+    "url": "https://attack.mitre.org/groups/G0030"
+  },
+  {
+    "id": "G0103",
+    "name": "Mofang",
+    "aliases": [],
+    "description": "Mofang is a likely China-based cyber espionage group, named for its frequent practice of imitating a victim's infrastructure. This adversary has been observed since at least May 2012 conducting focused attacks against government and critical infrastructure in Myanmar, as well as several other countries and sectors including military, automobile, and weapons industries.(Citation: FOX-IT May 2016 Mofang)",
+    "modified": "2026-07-31T18:48:06.005Z",
+    "url": "https://attack.mitre.org/groups/G0103"
+  },
+  {
+    "id": "G1039",
+    "name": "RedCurl",
+    "aliases": [],
+    "description": "RedCurl is a threat actor active since 2018 notable for corporate espionage targeting a variety of locations, including Ukraine, Canada and the United Kingdom, and a variety of industries, including but not limited to travel agencies, insurance companies, and banks.(Citation: group-ib_redcurl1) RedCurl is allegedly a Russian-speaking threat actor.(Citation: group-ib_redcurl1)(Citation: group-ib_redcurl2) The group’s operations typically start with spearphishing emails to gain",
+    "modified": "2026-07-31T18:48:05.317Z",
+    "url": "https://attack.mitre.org/groups/G1039"
+  },
+  {
+    "id": "G0105",
+    "name": "DarkVishnya",
+    "aliases": [],
+    "description": "DarkVishnya is a financially motivated threat actor targeting financial institutions in Eastern Europe. In 2017-2018 the group attacked at least 8 banks in this region.(Citation: Securelist DarkVishnya Dec 2018)",
+    "modified": "2026-07-31T18:48:04.496Z",
+    "url": "https://attack.mitre.org/groups/G0105"
+  },
+  {
+    "id": "G0033",
+    "name": "Poseidon Group",
+    "aliases": [],
+    "description": "Poseidon Group is a Portuguese-speaking threat group that has been active since at least 2005. The group has a history of using information exfiltrated from victims to blackmail victim companies into contracting the Poseidon Group as a security firm. (Citation: Kaspersky Poseidon Group)",
+    "modified": "2026-07-31T18:48:04.495Z",
+    "url": "https://attack.mitre.org/groups/G0033"
+  },
+  {
+    "id": "G0092",
+    "name": "TA505",
+    "aliases": [
+      "Hive0065",
+      "Spandex Tempest",
+      "CHIMBORAZO"
+    ],
+    "description": "TA505 is a cyber criminal group that has been active since at least 2014. TA505 is known for frequently changing malware, driving global trends in criminal malware distribution, and ransomware campaigns involving Clop.(Citation: Proofpoint TA505 Sep 2017)(Citation: Proofpoint TA505 June 2018)(Citation: Proofpoint TA505 Jan 2019)(Citation: NCC Group TA505)(Citation: Korean FSI TA505 2020)",
+    "modified": "2026-07-31T18:48:04.495Z",
+    "url": "https://attack.mitre.org/groups/G0092"
+  },
+  {
+    "id": "G1053",
+    "name": "Storm-0501",
+    "aliases": [],
+    "description": "Storm-0501 is a financially motivated cyber criminal group that uses commodity and open-source tools to conduct ransomware operations. Storm-0501 has been active since 2021 and has previously been affiliated with Sabbath Ransomware and other Ransomware-as-a-Service (RaaS) variants such as Hive, BlackCat, Hunters International, LockBit 3.0, and Embargo ransomware.(Citation: Avertium Storm-0501 Sabbath Ransomware Arcane January 2022)(Citation: Microsoft Storm-501 Sabbath Ransom",
+    "modified": "2026-07-31T18:48:03.011Z",
+    "url": "https://attack.mitre.org/groups/G1053"
+  },
+  {
+    "id": "G0010",
+    "name": "Turla",
+    "aliases": [
+      "IRON HUNTER",
+      "Group 88",
+      "Waterbug",
+      "WhiteBear",
+      "Snake",
+      "Krypton",
+      "Venomous Bear",
+      "Secret Blizzard",
+      "BELUGASTURGEON"
+    ],
+    "description": "Turla is a cyber espionage threat group that has been attributed to Russia's Federal Security Service (FSB).  They have compromised victims in over 50 countries since at least 2004, spanning a range of industries including government, embassies, military, education, research and pharmaceutical companies. Turla is known for conducting watering hole and spearphishing campaigns, and leveraging in-house tools and malware, such as Uroburos.(Citation: Kaspersky Turla)(Citation: ESE",
+    "modified": "2026-07-31T18:48:02.956Z",
+    "url": "https://attack.mitre.org/groups/G0010"
+  },
+  {
+    "id": "G0083",
+    "name": "SilverTerrier",
+    "aliases": [],
+    "description": "SilverTerrier is a Nigerian threat group that has been seen active since 2014. SilverTerrier mainly targets organizations in high technology, higher education, and manufacturing.(Citation: Unit42 SilverTerrier 2018)(Citation: Unit42 SilverTerrier 2016)",
+    "modified": "2026-07-31T18:48:02.596Z",
+    "url": "https://attack.mitre.org/groups/G0083"
+  },
+  {
+    "id": "G1035",
+    "name": "Winter Vivern",
+    "aliases": [
+      "TA473",
+      "UAC-0114"
+    ],
+    "description": "Winter Vivern is a group linked to Russian and Belorussian interests active since at least 2020 targeting various European government and NGO entities, along with sporadic targeting of Indian and US victims. The group leverages a combination of document-based phishing activity and server-side exploitation for initial access, leveraging adversary-controlled and -created infrastructure for follow-on command and control.(Citation: DomainTools WinterVivern 2021)(Citation: Sentine",
+    "modified": "2026-07-31T18:48:02.493Z",
+    "url": "https://attack.mitre.org/groups/G1035"
+  },
+  {
+    "id": "G0108",
+    "name": "Blue Mockingbird",
+    "aliases": [],
+    "description": "Blue Mockingbird is a cluster of observed activity involving Monero cryptocurrency-mining payloads in dynamic-link library (DLL) form on Windows systems. The earliest observed Blue Mockingbird tools were created in December 2019.(Citation: RedCanary Mockingbird May 2020)",
+    "modified": "2026-07-31T18:48:01.934Z",
+    "url": "https://attack.mitre.org/groups/G0108"
+  },
+  {
+    "id": "G0043",
+    "name": "Group5",
+    "aliases": [],
+    "description": "Group5 is a threat group with a suspected Iranian nexus, though this attribution is not definite. The group has targeted individuals connected to the Syrian opposition via spearphishing and watering holes, normally using Syrian and Iranian themes. Group5 has used two commonly available remote access tools (RATs), njRAT and NanoCore, as well as an Android RAT, DroidJack. (Citation: Citizen Lab Group5)",
+    "modified": "2026-07-31T18:48:01.862Z",
+    "url": "https://attack.mitre.org/groups/G0043"
+  },
+  {
+    "id": "G0098",
+    "name": "BlackTech",
+    "aliases": [
+      "Palmerworm"
+    ],
+    "description": "BlackTech is a suspected Chinese cyber espionage group that has primarily targeted organizations in East Asia--particularly Taiwan, Japan, and Hong Kong--and the US since at least 2013. BlackTech has used a combination of custom malware, dual-use tools, and living off the land tactics to compromise media, construction, engineering, electronics, and financial company networks.(Citation: TrendMicro BlackTech June 2017)(Citation: Symantec Palmerworm Sep 2020)(Citation: Reuters T",
+    "modified": "2026-07-31T18:48:01.102Z",
+    "url": "https://attack.mitre.org/groups/G0098"
+  },
+  {
+    "id": "G0006",
+    "name": "APT1",
+    "aliases": [
+      "Comment Crew",
+      "Comment Group",
+      "Comment Panda"
+    ],
+    "description": "APT1 is a Chinese threat group that has been attributed to the 2nd Bureau of the People’s Liberation Army (PLA) General Staff Department’s (GSD) 3rd Department, commonly known by its Military Unit Cover Designator (MUCD) as Unit 61398. (Citation: Mandiant APT1)",
+    "modified": "2026-07-31T18:47:59.697Z",
+    "url": "https://attack.mitre.org/groups/G0006"
+  },
+  {
+    "id": "G1031",
+    "name": "Saint Bear",
+    "aliases": [
+      "Storm-0587",
+      "TA471",
+      "UAC-0056",
+      "Lorec53"
+    ],
+    "description": "Saint Bear is a Russian-nexus threat actor active since early 2021, primarily targeting entities in Ukraine and Georgia. The group is notable for a specific remote access tool, Saint Bot, and information stealer, OutSteel in campaigns. Saint Bear typically relies on phishing or web staging of malicious documents and related file types for initial access, spoofing government or related entities.(Citation: Palo Alto Unit 42 OutSteel SaintBot February 2022 )(Citation: Cadet Bliz",
+    "modified": "2026-07-31T18:47:59.664Z",
+    "url": "https://attack.mitre.org/groups/G1031"
+  },
+  {
+    "id": "G0004",
+    "name": "Ke3chang",
+    "aliases": [
+      "APT15",
+      "Mirage",
+      "Vixen Panda",
+      "GREF",
+      "Playful Dragon",
+      "RoyalAPT",
+      "NICKEL",
+      "Nylon Typhoon"
+    ],
+    "description": "Ke3chang is a threat group attributed to actors operating out of China. Ke3chang has targeted oil, government, diplomatic, military, and NGOs in Central and South America, the Caribbean, Europe, and North America since at least 2010.(Citation: Mandiant Operation Ke3chang November 2014)(Citation: NCC Group APT15 Alive and Strong)(Citation: APT15 Intezer June 2018)(Citation: Microsoft NICKEL December 2021)",
+    "modified": "2026-07-31T18:47:59.619Z",
+    "url": "https://attack.mitre.org/groups/G0004"
+  },
+  {
+    "id": "G0089",
+    "name": "The White Company",
+    "aliases": [],
+    "description": "The White Company is a likely state-sponsored threat actor with advanced capabilities. From 2017 through 2018, the group led an espionage campaign called Operation Shaheen targeting government and military organizations in Pakistan.(Citation: Cylance Shaheen Nov 2018)",
+    "modified": "2026-07-31T18:47:59.296Z",
+    "url": "https://attack.mitre.org/groups/G0089"
+  },
+  {
+    "id": "G0137",
+    "name": "Ferocious Kitten",
+    "aliases": [],
+    "description": "Ferocious Kitten is a threat group that has primarily targeted Persian-speaking individuals in Iran since at least 2015.(Citation: Kaspersky Ferocious Kitten Jun 2021)",
+    "modified": "2026-07-31T18:47:58.927Z",
+    "url": "https://attack.mitre.org/groups/G0137"
+  },
+  {
+    "id": "G1007",
+    "name": "Aoqin Dragon",
+    "aliases": [],
+    "description": "Aoqin Dragon is a suspected Chinese cyber espionage threat group that has been active since at least 2013. Aoqin Dragon has primarily targeted government, education, and telecommunication organizations in Australia, Cambodia, Hong Kong, Singapore, and Vietnam. Security researchers noted a potential association between Aoqin Dragon and UNC94, based on malware, infrastructure, and targets.(Citation: SentinelOne Aoqin Dragon June 2022)",
+    "modified": "2026-07-31T18:47:58.829Z",
+    "url": "https://attack.mitre.org/groups/G1007"
+  },
+  {
+    "id": "G0143",
+    "name": "Aquatic Panda",
+    "aliases": [],
+    "description": "Aquatic Panda is a suspected China-based threat group with a dual mission of intelligence collection and industrial espionage. Active since at least May 2020, Aquatic Panda has primarily targeted entities in the telecommunications, technology, and government sectors.(Citation: CrowdStrike AQUATIC PANDA December 2021)",
+    "modified": "2026-07-31T18:47:58.464Z",
+    "url": "https://attack.mitre.org/groups/G0143"
+  },
+  {
+    "id": "G0062",
+    "name": "TA459",
+    "aliases": [],
+    "description": "TA459 is a threat group believed to operate out of China that has targeted countries including Russia, Belarus, Mongolia, and others. (Citation: Proofpoint TA459 April 2017)",
+    "modified": "2026-07-31T18:47:58.066Z",
+    "url": "https://attack.mitre.org/groups/G0062"
+  },
+  {
+    "id": "G1005",
+    "name": "POLONIUM",
+    "aliases": [
+      "Plaid Rain"
+    ],
+    "description": "POLONIUM is a Lebanon-based group that has primarily targeted Israeli organizations, including critical manufacturing, information technology, and defense industry companies, since at least February 2022. Security researchers assess POLONIUM has coordinated their operations with multiple actors affiliated with Iran’s Ministry of Intelligence and Security (MOIS), based on victim overlap as well as common techniques and tooling.(Citation: Microsoft POLONIUM June 2022)",
+    "modified": "2026-07-31T18:47:57.978Z",
+    "url": "https://attack.mitre.org/groups/G1005"
+  },
+  {
+    "id": "G1057",
+    "name": "ShinyHunters",
+    "aliases": [
+      "UNC6240",
+      "Bling Libra"
+    ],
+    "description": "ShinyHunters is a cyber criminal collective that has been active since at least 2019 operating under the ShinyCorp persona. ShinyHunters has targeted multiple industries and geographic regions gathering legitimate credentials and personally identifiable information (PII) for resale or extortion of victims. ShinyHunters has been associated with the broader collective called The Community, also known as The Com whose members have also included Scattered Spider and LAPSUS$. Publ",
+    "modified": "2026-07-31T18:47:57.967Z",
+    "url": "https://attack.mitre.org/groups/G1057"
+  },
+  {
+    "id": "G0024",
+    "name": "Putter Panda",
+    "aliases": [
+      "APT2",
+      "MSUpdater"
+    ],
+    "description": "Putter Panda is a Chinese threat group that has been attributed to Unit 61486 of the 12th Bureau of the PLA’s 3rd General Staff Department (GSD). (Citation: CrowdStrike Putter Panda)",
+    "modified": "2026-07-31T18:47:57.762Z",
+    "url": "https://attack.mitre.org/groups/G0024"
+  },
+  {
+    "id": "G0039",
+    "name": "Suckfly",
+    "aliases": [],
+    "description": "Suckfly is a China-based threat group that has been active since at least 2014. (Citation: Symantec Suckfly March 2016)",
+    "modified": "2026-07-31T18:47:57.501Z",
+    "url": "https://attack.mitre.org/groups/G0039"
+  },
+  {
+    "id": "G1041",
+    "name": "Sea Turtle",
+    "aliases": [
+      "Teal Kurma",
+      "Marbled Dust",
+      "Cosmic Wolf",
+      "SILICON"
+    ],
+    "description": "Sea Turtle is a Türkiye-linked threat actor active since at least 2017 performing espionage and service provider compromise operations against victims in Asia, Europe, and North America. Sea Turtle is notable for targeting registrars managing ccTLDs and complex DNS-based intrusions where the threat actor compromised DNS providers to hijack DNS resolution for ultimate victims, enabling Sea Turtle to spoof log in portals and other applications for credential collection.(Citatio",
+    "modified": "2026-07-31T18:47:56.961Z",
+    "url": "https://attack.mitre.org/groups/G1041"
+  },
+  {
+    "id": "G0081",
+    "name": "Tropic Trooper",
+    "aliases": [
+      "Pirate Panda",
+      "KeyBoy"
+    ],
+    "description": "Tropic Trooper is an unaffiliated threat group that has led targeted campaigns against targets in Taiwan, the Philippines, and Hong Kong. Tropic Trooper focuses on targeting government, healthcare, transportation, and high-tech industries and has been active since 2011.(Citation: TrendMicro Tropic Trooper Mar 2018)(Citation: Unit 42 Tropic Trooper Nov 2016)(Citation: TrendMicro Tropic Trooper May 2020)",
+    "modified": "2026-07-31T18:47:56.506Z",
+    "url": "https://attack.mitre.org/groups/G0081"
+  },
+  {
+    "id": "G0008",
+    "name": "Carbanak",
+    "aliases": [
+      "Anunak"
+    ],
+    "description": "Carbanak is a cybercriminal group that has used Carbanak malware to target financial institutions since at least 2013. Carbanak may be linked to groups tracked separately as Cobalt Group and FIN7 that have also used Carbanak malware.(Citation: Kaspersky Carbanak)(Citation: FireEye FIN7 April 2017)(Citation: Europol Cobalt Mar 2018)(Citation: Secureworks GOLD NIAGARA Threat Profile)(Citation: Secureworks GOLD KINGSWOOD Threat Profile)",
+    "modified": "2026-07-31T18:47:55.855Z",
+    "url": "https://attack.mitre.org/groups/G0008"
+  },
+  {
+    "id": "G0126",
+    "name": "Higaisa",
+    "aliases": [],
+    "description": "Higaisa is a threat group suspected to have South Korean origins. Higaisa has targeted government, public, and trade organizations in North Korea; however, they have also carried out attacks in China, Japan, Russia, Poland, and other nations. Higaisa was first disclosed in early 2019 but is assessed to have operated as early as 2009.(Citation: Malwarebytes Higaisa 2020)(Citation: Zscaler Higaisa 2020)(Citation: PTSecurity Higaisa 2020)",
+    "modified": "2026-07-31T18:47:55.735Z",
+    "url": "https://attack.mitre.org/groups/G0126"
+  },
+  {
+    "id": "G0124",
+    "name": "Windigo",
+    "aliases": [],
+    "description": "The Windigo group has been operating since at least 2011, compromising thousands of Linux and Unix servers using the Ebury SSH backdoor to create a spam botnet. Despite law enforcement intervention against the creators, Windigo operators continued updating Ebury through 2019.(Citation: ESET Windigo Mar 2014)(Citation: CERN Windigo June 2019)",
+    "modified": "2026-07-31T18:47:55.695Z",
+    "url": "https://attack.mitre.org/groups/G0124"
+  },
+  {
+    "id": "G1009",
+    "name": "Moses Staff",
+    "aliases": [
+      "DEV-0500",
+      "Marigold Sandstorm"
+    ],
+    "description": "Moses Staff is a suspected Iranian threat group that has primarily targeted Israeli companies since at least September 2021. Moses Staff openly stated their motivation in attacking Israeli companies is to cause damage by leaking stolen sensitive data and encrypting the victim's networks without a ransom demand.(Citation: Checkpoint MosesStaff Nov 2021) \n\nSecurity researchers assess Moses Staff is politically motivated, and has targeted government, finance, travel, energy, man",
+    "modified": "2026-07-31T18:47:55.061Z",
+    "url": "https://attack.mitre.org/groups/G1009"
+  },
+  {
+    "id": "G0067",
+    "name": "APT37",
+    "aliases": [
+      "InkySquid",
+      "ScarCruft",
+      "Reaper",
+      "Group123",
+      "TEMP.Reaper",
+      "Ricochet Chollima"
+    ],
+    "description": "APT37 is a North Korean state-sponsored cyber espionage group that has been active since at least 2012. The group has targeted victims primarily in South Korea, but also in Japan, Vietnam, Russia, Nepal, China, India, Romania, Kuwait, and other parts of the Middle East. APT37 has also been linked to the following campaigns between 2016-2018: Operation Daybreak, Operation Erebus, Golden Time, Evil New Year, Are you Happy?, FreeMilk, North Korean Human Rights, and Evil New Year",
+    "modified": "2026-07-31T18:47:54.407Z",
+    "url": "https://attack.mitre.org/groups/G0067"
+  },
+  {
+    "id": "G1024",
+    "name": "Akira",
+    "aliases": [
+      "GOLD SAHARA",
+      "PUNK SPIDER",
+      "Howling Scorpius"
+    ],
+    "description": "Akira is a ransomware variant and ransomware deployment entity active since at least March 2023.(Citation: Arctic Wolf Akira 2023) Akira uses compromised credentials to access single-factor external access mechanisms such as VPNs for initial access, then various publicly-available tools and techniques for lateral movement.(Citation: Arctic Wolf Akira 2023)(Citation: Secureworks GOLD SAHARA) Akira operations are associated with \"double extortion\" ransomware activity, where dat",
+    "modified": "2026-07-31T18:47:54.331Z",
+    "url": "https://attack.mitre.org/groups/G1024"
+  },
+  {
+    "id": "G1018",
+    "name": "TA2541",
+    "aliases": [],
+    "description": "TA2541 is a cybercriminal group that has been targeting the aviation, aerospace, transportation, manufacturing, and defense industries since at least 2017. TA2541 campaigns are typically high volume and involve the use of commodity remote access tools obfuscated by crypters and themes related to aviation, transportation, and travel.(Citation: Proofpoint TA2541 February 2022)(Citation: Cisco Operation Layover September 2021)",
+    "modified": "2026-07-31T18:47:54.288Z",
+    "url": "https://attack.mitre.org/groups/G1018"
+  },
+  {
+    "id": "G1052",
+    "name": "Contagious Interview",
+    "aliases": [
+      "DeceptiveDevelopment",
+      "Gwisin Gang",
+      "Tenacious Pungsan",
+      "DEV#POPPER",
+      "PurpleBravo",
+      "TAG-121"
+    ],
+    "description": "Contagious Interview is a North Korea–aligned threat group active since 2023. The group conducts both cyberespionage and financially motivated operations, including the theft of cryptocurrency and user credentials. Contagious Interview targets Windows, Linux, and macOS systems, with a particular focus on individuals engaged in software development and cryptocurrency-related activities. (Citation: Validin Contagious Interview North Korea ClickFix January 2025)(Citation: Esenti",
+    "modified": "2026-07-31T18:47:53.854Z",
+    "url": "https://attack.mitre.org/groups/G1052"
   }
 ]
