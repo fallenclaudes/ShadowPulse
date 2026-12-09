@@ -1,0 +1,81 @@
+[
+  {
+    "id": "G1015",
+    "name": "Scattered Spider",
+    "aliases": [
+      "UNC3944",
+      "Octo Tempest",
+      "0ktapus",
+      "Muddled Libra"
+    ],
+    "description": "Financially motivated threat group specializing in social engineering, help-desk vishing, MFA fatigue/device-code phishing, Entra ID privilege escalation, and deploying RMM tools (ScreenConnect, AnyDesk) before ransomware detonation.",
+    "modified": "2026-12-07T00:00:00.000Z",
+    "url": "https://attack.mitre.org/groups/G1015/",
+    "ttps": [
+      "T1078.004",
+      "T1566.004",
+      "T1219",
+      "T1098.005"
+    ],
+    "huntHint": "Hunt for anomalous Entra ID device registrations, help-desk MFA resets, and unapproved RMM binaries (ScreenConnect, TacticalRMM, AnyDesk) spawned by browser processes."
+  },
+  {
+    "id": "G1017",
+    "name": "Volt Typhoon",
+    "aliases": [
+      "BRONZE SILHOUETTE",
+      "Vanguard Panda",
+      "DEV-0391"
+    ],
+    "description": "State-sponsored cyber espionage actor targeting critical infrastructure and enterprise edge appliances. Relies heavily on Living-off-the-Land Binaries (LOLBins), WMIC, ntdsutil, and compromised SOHO routers as operational relays.",
+    "modified": "2026-12-05T00:00:00.000Z",
+    "url": "https://attack.mitre.org/groups/G1017/",
+    "ttps": [
+      "T1003.003",
+      "T1047",
+      "T1090.002",
+      "T1078"
+    ],
+    "huntHint": "Hunt for ntdsutil.exe or vssadmin creating shadow copies, unusual WMI remote execution, and outbound VPN logins from residential/SOHO ISP ASNs."
+  },
+  {
+    "id": "G0016",
+    "name": "APT29",
+    "aliases": [
+      "Midnight Blizzard",
+      "Cozy Bear",
+      "The Dukes",
+      "UNC2452"
+    ],
+    "description": "Espionage group attributed to Russia's SVR. Conducts OAuth application consent phishing, password spraying against cloud tenants, and stealthy token replay against Microsoft 365 and Entra ID.",
+    "modified": "2026-11-28T00:00:00.000Z",
+    "url": "https://attack.mitre.org/groups/G0016/",
+    "ttps": [
+      "T1528",
+      "T1110.003",
+      "T1550.001",
+      "T1078.004"
+    ],
+    "huntHint": "Hunt for high-privilege OAuth app permissions (Mail.Read, offline_access), legacy protocol sign-ins, and anomalous Exchange Online mailbox export/search operations."
+  },
+  {
+    "id": "G0032",
+    "name": "Lazarus Group",
+    "aliases": [
+      "HIDDEN COBRA",
+      "Guardians of Peace",
+      "ZINC",
+      "Diamond Sleet"
+    ],
+    "description": "DPRK state-sponsored group conducting both cyber espionage and financial theft, frequently abusing trojanized open-source packages, fake recruiter lures, and BYOVD driver exploitation.",
+    "modified": "2026-11-22T00:00:00.000Z",
+    "url": "https://attack.mitre.org/groups/G0032/",
+    "ttps": [
+      "T1195.002",
+      "T1068",
+      "T1059.001",
+      "T1566.001"
+    ],
+    "huntHint": "Hunt for developer workstations executing unsigned binaries from AppData/Temp, suspicious npm/pip post-install scripts, and vulnerable kernel driver loads."
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "news-001",
+    "title": "CISA Orders Federal Agencies to Patch Actively Exploited Exchange OWA XSS Flaw (CVE-2026-145693)",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-08T16:30:00.000Z",
+    "summary": "CISA added CVE-2026-145693 to its Known Exploited Vulnerabilities catalog following active exploitation allowing attackers to execute arbitrary script in Outlook on the Web sessions via crafted emails.",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "tags": [
+      "Microsoft",
+      "Exchange",
+      "Zero-Day",
+      "Phishing"
+    ]
+  },
+  {
+    "id": "news-002",
+    "title": "Scattered Spider Affiliates Pivot to Entra ID Device Code Phishing & RMM Abuse",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-07T14:15:00.000Z",
+    "summary": "Threat researchers observed financially motivated operators chaining vishing calls with Microsoft Entra ID device authorization grants and legitimate ScreenConnect/AnyDesk installers to bypass MFA.",
+    "url": "https://www.bleepingcomputer.com/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Entra ID",
+      "Phishing",
+      "Cloud",
+      "Ransomware"
+    ]
+  },
+  {
+    "id": "news-003",
+    "title": "Lumma Stealer Operators Leverage ClickFix Fake CAPTCHA Pages to Deliver PowerShell Payloads",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-06T10:45:00.000Z",
+    "summary": "A widespread malvertising campaign lures users into copying malicious mshta and encoded PowerShell commands via fake browser verification prompts, dropping LummaC2 infostealer.",
+    "url": "https://thehackernews.com/",
+    "severity": "High",
+    "cves": [],
+    "tags": [
+      "Infostealer",
+      "Windows",
+      "Phishing"
+    ]
+  },
+  {
+    "id": "news-004",
+    "title": "Volt Typhoon-Linked Infrastructure Targets Edge Appliances for Living-off-the-Land Persistence",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-05T19:00:00.000Z",
+    "summary": "State-sponsored actors continue compromising SOHO routers and edge VPN gateways to proxy credential harvesting and NTDS.dit extraction across enterprise Active Directory environments.",
+    "url": "https://www.darkreading.com/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "APT",
+      "VPN",
+      "Active Directory",
+      "Windows"
+    ]
+  },
+  {
+    "id": "news-005",
+    "title": "Critical Command Injection in HPE Juniper Session Smart Router Added to CISA KEV",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-04T15:10:00.000Z",
+    "summary": "CVE-2026-103406 allows unauthenticated network attackers to execute OS commands on vulnerable Session Smart Conductor and Router deployments.",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-103406"
+    ],
+    "tags": [
+      "VPN",
+      "Linux",
+      "Zero-Day"
+    ]
+  },
+  {
+    "id": "news-006",
+    "title": "LockBit Affiliates Adopt Pure-Rust Encryptor with Automated ESXi & Veeam Backup Termination",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-03T11:20:00.000Z",
+    "summary": "Telemetry from incident response engagements highlights rapid service termination targeting Veeam Backup services, vssadmin shadow copies, and Linux hypervisors.",
+    "url": "https://www.bleepingcomputer.com/",
+    "severity": "High",
+    "cves": [],
+    "tags": [
+      "Ransomware",
+      "Linux",
+      "Windows",
+      "Active Directory"
+    ]
+  }
+]

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShadowPulse CTI | Open-Source Threat Intelligence & Weekly Hunting Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">SP</div>
+        <div>
+          <div class="brand-title">ShadowPulse</div>
+          <div class="brand-sub">OPEN CTI &amp; HUNT HUB</div>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-dot"></span> Executive &amp; Hunt Overview
+        </button>
+        <button class="nav-btn" data-view="news">
+          <span class="nav-dot"></span> Advisories &amp; Threat News
+          <span class="nav-badge" id="badgeNews">0</span>
+        </button>
+        <button class="nav-btn" data-view="actors">
+          <span class="nav-dot"></span> Threat Actors (APT / Crime)
+          <span class="nav-badge" id="badgeActors">0</span>
+        </button>
+        <button class="nav-btn" data-view="malware">
+          <span class="nav-dot"></span> Malware Families &amp; TTPs
+          <span class="nav-badge" id="badgeMalware">0</span>
+        </button>
+        <button class="nav-btn" data-view="kevs">
+          <span class="nav-dot"></span> CISA KEV &amp; Vuln Radar
+          <span class="nav-badge badge-crit" id="badgeKevs">0</span>
+        </button>
+        <button class="nav-btn" data-view="iocs">
+          <span class="nav-dot"></span> IOC &amp; Hunt Query Forge
+          <span class="nav-badge" id="badgeIocs">0</span>
+        </button>
+        <button class="nav-btn" data-view="workbench">
+          <span class="nav-dot"></span> Weekly Hunt Workbench
+          <span class="nav-badge badge-accent" id="badgeQueue">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sync-box">
+          <div class="sync-label">LAST FEED INGESTION</div>
+          <div class="sync-time" id="lastSyncTime">Loading...</div>
+          <button class="btn btn-sm btn-outline full-width" id="btnLiveSync" title="Pull latest CISA KEV &amp; RSS feeds directly in browser">
+            &#8635; Live Browser Sync
+          </button>
+        </div>
+        <div class="repo-note">
+          Open-Source Jamstack TIP &bull; GitHub + Netlify
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <!-- Top Control Bar -->
+      <header class="topbar">
+        <div class="search-wrap">
+          <input type="text" id="globalSearch" placeholder="Search CVEs, Threat Actors, Malware, IPs, Domains, or TTPs (e.g., Lumma, Exchange, Scattered Spider)..." />
+        </div>
+        <div class="topbar-controls">
+          <select id="timeFilter" aria-label="Timeframe filter">
+            <option value="7" selected>Weekly Window (Last 7 Days)</option>
+            <option value="30">Monthly Window (Last 30 Days)</option>
+            <option value="all">All Ingested Intelligence</option>
+          </select>
+          <select id="severityFilter" aria-label="Severity filter">
+            <option value="all">All Severities</option>
+            <option value="Critical">Critical Only</option>
+            <option value="High">High &amp; Above</option>
+          </select>
+        </div>
+      </header>
+
+      <!-- VIEW 1: DASHBOARD -->
+      <section class="view active" id="view-dashboard">
+        <div class="view-header">
+          <div>
+            <h1>Weekly Threat Hunting Intelligence Overview</h1>
+            <p class="subtitle">Centralized situational awareness modeled on Digital Shadows &mdash; prioritize high-signal advisories, active KEVs, and adversary TTPs for this week's hunt sprint.</p>
+          </div>
+          <button class="btn btn-primary" onclick="switchView('workbench')">Open Weekly Hunt Plan (<span id="dashQueueCount">0</span>)</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">INGESTED ADVISORIES &amp; NEWS</div>
+            <div class="kpi-value" id="kpiNews">0</div>
+            <div class="kpi-meta" id="kpiNewsCrit">0 Critical alerts in window</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">CISA KNOWN EXPLOITED (KEV)</div>
+            <div class="kpi-value text-crit" id="kpiKevs">0</div>
+            <div class="kpi-meta" id="kpiKevRansom">0 linked to ransomware</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">TRACKED ADVERSARIES &amp; MALWARE</div>
+            <div class="kpi-value text-accent" id="kpiEntities">0</div>
+            <div class="kpi-meta">MITRE ATT&amp;CK STIX 2.1 Synced</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">ACTIVE IOCS &amp; HUNT QUEUE</div>
+            <div class="kpi-value text-ok" id="kpiIocs">0</div>
+            <div class="kpi-meta" id="kpiQueuedMeta">0 items queued for weekly hunt</div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Priority Advisories &amp; Breaking Campaigns</h2>
+              <button class="link-btn" onclick="switchView('news')">View All &rarr;</button>
+            </div>
+            <div id="dashPriorityNews" class="stack-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Latest CISA KEV Exploited Vulnerabilities</h2>
+              <button class="link-btn" onclick="switchView('kevs')">View KEV Radar &rarr;</button>
+            </div>
+            <div id="dashPriorityKevs" class="stack-list"></div>
+          </div>
+        </div>
+
+        <div class="panel mt-16">
+          <div class="panel-header">
+            <h2>Active Adversary &amp; Malware Spotlight (Quick Hunt Launch)</h2>
+            <button class="link-btn" onclick="switchView('actors')">Browse Full Wiki &rarr;</button>
+          </div>
+          <div id="dashSpotlight" class="card-grid-3"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: NEWS & ADVISORIES -->
+      <section class="view" id="view-news">
+        <div class="view-header">
+          <div>
+            <h1>Threat News &amp; Security Advisories</h1>
+            <p class="subtitle">Aggregated intelligence from CISA, BleepingComputer, The Hacker News, and Dark Reading with automated CVE tagging.</p>
+          </div>
+          <div class="filter-pills" id="newsSourceFilters"></div>
+        </div>
+        <div id="newsList" class="stack-list"></div>
+      </section>
+
+      <!-- VIEW 3: THREAT ACTORS -->
+      <section class="view" id="view-actors">
+        <div class="view-header">
+          <div>
+            <h1>Threat Actor Intelligence Directory</h1>
+            <p class="subtitle">Browse APT groups, eCrime syndicates, aliases, and MITRE ATT&amp;CK profiles. Generate EDR/SIEM hunt queries directly from any actor.</p>
+          </div>
+        </div>
+        <div id="actorsGrid" class="card-grid-2"></div>
+      </section>
+
+      <!-- VIEW 4: MALWARE FAMILIES -->
+      <section class="view" id="view-malware">
+        <div class="view-header">
+          <div>
+            <h1>Malware Families &amp; Tooling Wiki</h1>
+            <p class="subtitle">Infostealers, RATs, C2 frameworks, and ransomware payloads with platform tags and behavioral hunt guidance.</p>
+          </div>
+        </div>
+        <div id="malwareGrid" class="card-grid-2"></div>
+      </section>
+
+      <!-- VIEW 5: CISA KEV RADAR -->
+      <section class="view" id="view-kevs">
+        <div class="view-header">
+          <div>
+            <h1>CISA Known Exploited Vulnerabilities (KEV) Radar</h1>
+            <p class="subtitle">Prioritize weekly patch verification and perimeter/endpoint hunting for vulnerabilities confirmed under active exploitation.</p>
+          </div>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="kevRansomOnly" /> Ransomware-Linked Only
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>CVE ID</th>
+                <th>Vendor / Product</th>
+                <th>Vulnerability</th>
+                <th>Date Added</th>
+                <th>Due Date</th>
+                <th>Ransomware</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="kevTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW 6: IOC & HUNT QUERY FORGE -->
+      <section class="view" id="view-iocs">
+        <div class="view-header">
+          <div>
+            <h1>IOC Repository &amp; Multi-Platform Hunt Query Forge</h1>
+            <p class="subtitle">Generate ready-to-run hunting queries for <strong>SentinelOne Deep Visibility (S1QL)</strong>, <strong>Microsoft Defender XDR (KQL)</strong>, and <strong>Stellar Cyber</strong>.</p>
+          </div>
+        </div>
+
+        <div class="panel mb-16">
+          <div class="panel-header">
+            <h2>Interactive Hunt Query Generator</h2>
+            <span class="tag tag-accent">SentinelOne &bull; M365 Defender &bull; Stellar Cyber</span>
+          </div>
+          <div class="query-builder-controls">
+            <input type="text" id="huntTargetInput" placeholder="Enter Malware, Actor, Domain, IP, SHA256, or CVE (e.g., Lumma Stealer, 185.220.101.44, CVE-2026-145693)..." value="Lumma Stealer" />
+            <button class="btn btn-primary" id="btnBuildQueries">Generate Hunt Queries</button>
+          </div>
+          <div class="query-outputs">
+            <div class="query-box">
+              <div class="query-box-head">
+                <span>SentinelOne Deep Visibility (S1QL)</span>
+                <button class="btn btn-xs btn-outline" onclick="copyQuery('outS1')">Copy</button>
+              </div>
+              <pre id="outS1"></pre>
+            </div>
+            <div class="query-box">
+              <div class="query-box-head">
+                <span>Microsoft Defender XDR (Advanced Hunting KQL)</span>
+                <button class="btn btn-xs btn-outline" onclick="copyQuery('outKql')">Copy</button>
+              </div>
+              <pre id="outKql"></pre>
+            </div>
+            <div class="query-box">
+              <div class="query-box-head">
+                <span>Stellar Cyber SIEM (Threat Hunting Lucene)</span>
+                <button class="btn btn-xs btn-outline" onclick="copyQuery('outStellar')">Copy</button>
+              </div>
+              <pre id="outStellar"></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Indicator (Defanged/Raw)</th>
+                <th>Type</th>
+                <th>Malware / Campaign</th>
+                <th>Confidence</th>
+                <th>First Seen</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="iocTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW 7: WEEKLY HUNT WORKBENCH -->
+      <section class="view" id="view-workbench">
+        <div class="view-header">
+          <div>
+            <h1>Weekly Threat Hunting Workbench (STRIDE)</h1>
+            <p class="subtitle">Organize queued intelligence into structured weekly hunt hypotheses, document analyst findings, and export executive Markdown reports.</p>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-outline" id="btnAddCustomHunt">+ Custom Hunt Hypothesis</button>
+            <button class="btn btn-primary" id="btnExportReport">&#8681; Export Weekly Report (.md)</button>
+          </div>
+        </div>
+
+        <div id="workbenchEmpty" class="empty-state" style="display:none;">
+          <h3>Your Weekly Hunt Queue is Empty</h3>
+          <p>Browse Advisories, Threat Actors, Malware Families, or CISA KEVs and click <strong>"+ Queue Hunt"</strong> to build this week's hunt plan.</p>
+        </div>
+
+        <div id="workbenchList" class="stack-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Entity Detail Modal -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Intelligence Details</h3>
+        <button class="icon-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot" id="modalFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
