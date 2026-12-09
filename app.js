@@ -188,6 +188,7 @@ function renderAll() {
   renderMalware();
   renderKevs();
   renderIocs();
+  renderPlaybooks();
   renderWorkbench();
   updateBadges();
 }
@@ -205,6 +206,7 @@ function updateBadges() {
   document.getElementById('badgeMalware').textContent = filteredMalware.length;
   document.getElementById('badgeKevs').textContent = filteredKevs.length;
   document.getElementById('badgeIocs').textContent = filteredIocs.length;
+  document.getElementById('badgePlaybooks').textContent = getSeriousPlaybooks().length;
   document.getElementById('badgeQueue').textContent = state.huntQueue.length;
   document.getElementById('dashQueueCount').textContent = state.huntQueue.length;
 }
@@ -630,4 +632,202 @@ function showToast(msg) {
   el.textContent = msg;
   el.classList.add('show');
   setTimeout(() => el.classList.remove('show'), 2400);
+}
+
+// Selective Playbook Engine (Triggers ONLY for serious/exploited threats)
+function isSeriousThreat(item) {
+  if (item.isKev) return true;
+  const text = `${item.title || ''} ${item.summary || ''}`.toLowerCase();
+  const isCrit = item.severity === 'Critical';
+  const highImpactKeywords = /zero-day|0-day|actively exploited|in the wild|code injection|remote code execution|\brce\b|ransomware|authentication bypass|\.net framework|nemesiis|exchange|vpn|fortinet|ivanti|citrix/;
+  return isCrit && highImpactKeywords.test(text);
+}
+
+function buildPlaybookForThreat(item) {
+  const text = `${item.title || ''} ${item.summary || ''} ${item.cve || ''}`.toLowerCase();
+
+  // Specific Playbook 1: Microsoft .NET Framework / IIS Code Injection (CVE-2026-142748 / NemesIIS)
+  if (/\.net|nemesiis|142748|asp\.net|iis/.test(text)) {
+    return {
+      playbookTitle: 'IR & Hunting Playbook: Microsoft .NET Framework / IIS Code Injection (CVE-2026-142748)',
+      urgency: 'P1 — Immediate Action Required (Active Exploitation in the Wild)',
+      exposureCheck: 'Identify all internet-facing or internal Windows IIS servers running ASP.NET on .NET Framework (Exchange OWA, SharePoint, WSUS, RD Web Access, Citrix StoreFront, custom ASP.NET apps). Note: .NET Core / .NET 5+ are not affected.',
+      triageSteps: [
+        '1. Hunt in SentinelOne (S1QL v2) for IIS worker process (w3wp.exe) spawning the VB.NET compiler (vbc.exe) or recon shells (whoami, hostname, ipconfig, net user).',
+        '2. Inspect IIS / WAF / Reverse Proxy logs from Dec 8, 2026 onward for abnormal request paths starting with /:”,1) (Unicode U+201D) or URL paths exceeding 259 characters.',
+        '3. Check affected IIS servers for compiler output artifacts in C:\\Windows\\TEMP\\o_[6-chars].txt or newly dropped .aspx web shells in webroot directories.'
+      ],
+      containmentRemediation: [
+        '• Patch Immediately: Deploy the December 2026 .NET Framework Security Update (released Dec 8) via ConnectSecure/Ninite or WSUS—and reboot the server (Windows cumulative update alone does not fix this).',
+        '• Temporary Mitigation: Restrict external access to OWA/RDWeb/WSUS behind VPN, enable WAF rules blocking encoded Unicode quotes/long paths, or disable Switch.System.IO.UseLegacyPathHandling.',
+        '• If Compromised: Isolate the host in SentinelOne immediately, preserve IIS logs and C:\\Windows\\TEMP\\o_*.txt files, rotate IIS AppPool/service credentials, and regenerate ASP.NET machine keys.'
+      ],
+      s1Query: 'event.type = "Process Creation" AND src.process.name in:anycase ("w3wp.exe") AND tgt.process.name in:anycase ("vbc.exe", "csc.exe", "cmd.exe", "powershell.exe", "whoami.exe", "net.exe")',
+      kqlQuery: 'DeviceProcessEvents\n| where Timestamp > ago(7d)\n| where InitiatingProcessFileName =~ "w3wp.exe"\n| where FileName in~ ("vbc.exe", "csc.exe", "cmd.exe", "powershell.exe", "whoami.exe", "net.exe", "nltest.exe")\n| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine'
+    };
+  }
+
+  // Dynamic Playbook 2: Identity / Entra ID / M365 / OAuth / Phishing
+  if (/entra|m365|oauth|exchange|owa|phishing|device code|okta|mfa/.test(text)) {
+    return {
+      playbookTitle: `Identity & Email Compromise Playbook: ${item.cve || item.title.slice(0, 55)}`,
+      urgency: 'P1 — High Priority Identity & Tenant Triage',
+      exposureCheck: 'Check M365 / Entra ID sign-in logs, Exchange Online OWA exposure, and Duo MFA / help-desk reset logs across client tenants.',
+      triageSteps: [
+        '1. Audit Entra ID sign-in logs for anomalous device code flows, unfamiliar residential/VPN ASNs, or legacy authentication protocols.',
+        '2. Check Entra ID Enterprise Applications for newly consented OAuth apps with Mail.Read, offline_access, or Directory.Read.All permissions.',
+        '3. Review Exchange Online / Proofpoint message traces and inbox rules for unauthorized forwarding or session hijacking.'
+      ],
+      containmentRemediation: [
+        '• Revoke active refresh tokens and Entra ID sessions for any suspicious user accounts immediately.',
+        '• Enforce phishing-resistant MFA / Conditional Access policies and patch on-prem Exchange servers if applicable.',
+        '• Require out-of-band video/manager verification for all help-desk MFA resets.'
+      ],
+      s1Query: 'event.type = "Process Creation" AND tgt.process.name in:anycase ("ScreenConnect.ClientService.exe", "AnyDesk.exe", "TeamViewer.exe")',
+      kqlQuery: 'SigninLogs\n| where TimeGenerated > ago(7d)\n| where AuthenticationProtocol == "deviceCode" or ResultType != 0\n| project TimeGenerated, UserPrincipalName, IPAddress, Location, AppDisplayName, ClientAppUsed'
+    };
+  }
+
+  // Dynamic Playbook 3: Edge Appliance / VPN / Firewall / Network RCE
+  if (/vpn|router|firewall|juniper|fortinet|ivanti|citrix|mitel|smtp|command injection/.test(text)) {
+    return {
+      playbookTitle: `Perimeter & Edge Appliance Playbook: ${item.cve || item.title.slice(0, 55)}`,
+      urgency: 'P1 — Critical Perimeter Exposure Check',
+      exposureCheck: 'Audit Auvik network inventory, firewall management interfaces, and public IP exposure for affected edge appliances.',
+      triageSteps: [
+        '1. Verify via Auvik and ConnectSecure whether any managed client operates the affected appliance or firmware version.',
+        '2. Review firewall, reverse proxy, and Stellar Cyber network logs for unauthenticated exploit attempts or anomalous outbound connections from management interfaces.',
+        '3. Check for unauthorized admin account creation or configuration changes on edge gateways.'
+      ],
+      containmentRemediation: [
+        '• Remove management interfaces (HTTP/HTTPS/SSH) from public internet exposure immediately.',
+        '• Apply the vendor emergency patch or mitigation advisory and reboot the appliance.',
+        '• Rotate local admin, LDAP/RADIUS bind, and VPN pre-shared keys if exposure is confirmed.'
+      ],
+      s1Query: 'event.category = "network" AND dst.port in (22, 443, 8443, 4443) AND src.process.name in:anycase ("cmd.exe", "powershell.exe", "curl.exe")',
+      kqlQuery: 'DeviceNetworkEvents\n| where Timestamp > ago(7d)\n| where RemotePort in (443, 8443, 4443)\n| summarize count() by DeviceName, RemoteIP, RemotePort, InitiatingProcessFileName'
+    };
+  }
+
+  // Default Playbook 4: Critical Endpoint / RCE / Malware Campaign
+  return {
+    playbookTitle: `Critical Endpoint & RCE Response Playbook: ${item.cve || item.title.slice(0, 55)}`,
+    urgency: 'P1 — Proactive Threat Hunt & Patch Verification',
+    exposureCheck: 'Query Microsoft Defender TVM and ConnectSecure across all client endpoints for vulnerable software versions or active indicators.',
+    triageSteps: [
+      '1. Run the generated SentinelOne S1QL v2 and Defender KQL queries across the last 7 days of telemetry.',
+      '2. Inspect suspicious parent-child process chains (e.g., web/office/explorer processes spawning shells or script engines).',
+      '3. Pivot on any matched IOCs (IPs, domains, hashes) inside Stellar Cyber and DNSFilter.'
+    ],
+    containmentRemediation: [
+      '• Deploy vendor patches via ConnectSecure / Ninite immediately for all exposed assets.',
+      '• Isolate any endpoint showing anomalous child process execution in SentinelOne before remediation.',
+      '• Document hunt results in the Weekly Hunt Workbench and escalate confirmed true positives.'
+    ],
+    s1Query: 'event.type = "Process Creation" AND src.process.name in:anycase ("explorer.exe", "w3wp.exe", "winword.exe") AND tgt.process.name in:anycase ("mshta.exe", "powershell.exe", "cmd.exe", "rundll32.exe")',
+    kqlQuery: 'DeviceProcessEvents\n| where Timestamp > ago(7d)\n| where FileName in~ ("mshta.exe", "powershell.exe", "cmd.exe", "rundll32.exe", "vbc.exe")\n| project Timestamp, DeviceName, AccountName, InitiatingProcessFileName, FileName, ProcessCommandLine'
+  };
+}
+
+function getSeriousPlaybooks() {
+  const candidates = [
+    ...state.kevs.map(k => ({
+      id: k.cveID,
+      cve: k.cveID,
+      title: `${k.cveID}: ${k.vulnerabilityName}`,
+      summary: k.shortDescription,
+      date: k.dateAdded,
+      source: 'CISA KEV (Exploited in Wild)',
+      severity: 'Critical',
+      isKev: true
+    })),
+    ...state.news
+      .filter(n => isSeriousThreat(n))
+      .map(n => ({
+        id: n.id,
+        cve: n.cves?.[0] || '',
+        title: n.title,
+        summary: n.summary,
+        date: formatDate(n.published),
+        source: n.source,
+        severity: n.severity,
+        isKev: false
+      }))
+  ];
+
+  // Deduplicate by CVE or Title
+  const seen = new Set();
+  return candidates.filter(c => {
+    const key = c.cve || c.title;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).slice(0, 20);
+}
+
+function openPlaybookModal(encodedItem) {
+  const item = JSON.parse(decodeURIComponent(encodedItem));
+  const pb = buildPlaybookForThreat(item);
+
+  document.getElementById('modalTitle').textContent = pb.playbookTitle;
+  document.getElementById('modalBody').innerHTML = `
+    <div style="margin-bottom:12px;">
+      <span class="tag tag-crit">${escapeHtml(pb.urgency)}</span>
+      <span class="tag">${escapeHtml(item.source)}</span>
+    </div>
+    <h4 style="color:var(--accent);margin-bottom:4px;">1. Exposure &amp; Scope Assessment</h4>
+    <p class="card-desc">${escapeHtml(pb.exposureCheck)}</p>
+
+    <h4 style="color:var(--accent);margin:12px 0 4px;">2. Triage &amp; Threat Hunting Steps</h4>
+    <div class="card-desc" style="white-space:pre-line;">${escapeHtml(pb.triageSteps.join('\n'))}</div>
+
+    <h4 style="color:var(--accent);margin:12px 0 4px;">3. Containment &amp; Remediation (iSupport Action)</h4>
+    <div class="card-desc" style="white-space:pre-line;">${escapeHtml(pb.containmentRemediation.join('\n'))}</div>
+
+    <h4 style="color:var(--accent);margin:12px 0 4px;">4. Ready-to-Run SentinelOne Query (S1QL v2)</h4>
+    <pre style="background:var(--bg-input);padding:10px;border-radius:6px;border:1px solid var(--border);font-family:var(--font-mono);font-size:11.5px;white-space:pre-wrap;margin-bottom:10px;">${escapeHtml(pb.s1Query)}</pre>
+
+    <h4 style="color:var(--accent);margin:8px 0 4px;">5. Ready-to-Run Microsoft Defender XDR Query (KQL)</h4>
+    <pre style="background:var(--bg-input);padding:10px;border-radius:6px;border:1px solid var(--border);font-family:var(--font-mono);font-size:11.5px;white-space:pre-wrap;">${escapeHtml(pb.kqlQuery)}</pre>
+  `;
+
+  document.getElementById('modalFoot').innerHTML = `
+    <button class="btn btn-outline" onclick="closeModal()">Close</button>
+    <button class="btn btn-primary" onclick='queueItem(${JSON.stringify({ title: pb.playbookTitle, type: "Alert Playbook", refId: item.cve || item.source, summary: pb.exposureCheck })}); closeModal();'>+ Queue Playbook Hunt</button>
+  `;
+  document.getElementById('detailModal').classList.add('open');
+}
+
+function renderPlaybooks() {
+  const { q, days } = getFilters();
+  const list = getSeriousPlaybooks().filter(p => withinTimeWindow(p.date, days) && matchesQuery(p, q));
+
+  const el = document.getElementById('playbooksList');
+  if (!el) return;
+
+  el.innerHTML = list.map(item => {
+    const pb = buildPlaybookForThreat(item);
+    const encoded = encodeURIComponent(JSON.stringify(item));
+    return `
+      <div class="intel-card" style="border-left: 4px solid var(--crit);">
+        <div class="card-top">
+          <div class="tag-row">
+            <span class="tag tag-crit">ACTIONABLE PLAYBOOK</span>
+            ${item.cve ? `<span class="tag tag-crit">${escapeHtml(item.cve)}</span>` : ''}
+            <span class="tag">${escapeHtml(item.source)}</span>
+          </div>
+          <span class="mono" style="color:var(--text-muted)">${escapeHtml(item.date)}</span>
+        </div>
+        <div class="card-title">${escapeHtml(pb.playbookTitle)}</div>
+        <p class="card-desc"><strong>Scope:</strong> ${escapeHtml(pb.exposureCheck)}</p>
+        <div class="card-footer">
+          <span class="tag tag-high">${escapeHtml(pb.urgency)}</span>
+          <div class="btn-group">
+            <button class="btn btn-xs btn-outline" onclick="openPlaybookModal('${encoded}')">Open Full Playbook</button>
+            <button class="btn btn-xs btn-primary" onclick='queueItem(${JSON.stringify({ title: pb.playbookTitle, type: "Alert Playbook", refId: item.cve || item.source, summary: pb.exposureCheck })})'>+ Queue Hunt</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('') || '<div class="empty-state"><h3>No Critical Playbooks in Selected Window</h3><p>Switch to 30 Days or All Ingested Intelligence to view older critical playbooks.</p></div>';
 }
