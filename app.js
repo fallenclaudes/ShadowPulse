@@ -519,7 +519,7 @@ function addToHuntQueue(item) {
     type: item.type || 'Intelligence',
     refId: item.refId || 'CTI',
     summary: item.summary || '',
-    stride: 'Elevation of Privilege',
+    analyst: '',
     status: 'Planned',
     notes: 'Upon checking, '
   });
@@ -574,10 +574,8 @@ function renderWorkbench() {
       <p class="card-desc" style="margin-top:6px;">${escapeHtml(h.summary)}</p>
       <div class="hunt-grid">
         <div>
-          <label style="font-size:11px;color:var(--text-muted);display:block;margin-bottom:4px;">STRIDE THREAT MODEL</label>
-          <select style="width:100%" onchange="updateHuntField('${h.uid}', 'stride', this.value)">
-            ${STRIDE_CATEGORIES.map(s => `<option value="${s}" ${h.stride === s ? 'selected' : ''}>${s}</option>`).join('')}
-          </select>
+          <label style="font-size:11px;color:var(--text-muted);display:block;margin-bottom:4px;">ASSIGNED ANALYST</label>
+          <input type="text" style="width:100%" placeholder="Enter analyst name..." value="${escapeHtml(h.analyst || '')}" oninput="updateHuntField('${h.uid}', 'analyst', this.value)" />
         </div>
         <div>
           <label style="font-size:11px;color:var(--text-muted);display:block;margin-bottom:4px;">HUNT STATUS</label>
@@ -587,7 +585,7 @@ function renderWorkbench() {
         </div>
         <div>
           <label style="font-size:11px;color:var(--text-muted);display:block;margin-bottom:4px;">HYPOTHESIS &amp; TELEMETRY SCOPE</label>
-          <input type="text" style="width:100%" value="${escapeHtml(h.summary)}" onchange="updateHuntField('${h.uid}', 'summary', this.value)" />
+          <input type="text" style="width:100%" value="${escapeHtml(h.summary)}" oninput="updateHuntField('${h.uid}', 'summary', this.value)" />
         </div>
       </div>
       <label style="font-size:11px;color:var(--text-muted);display:block;margin-top:6px;">ANALYST INVESTIGATION NOTES</label>
@@ -608,8 +606,8 @@ function exportMarkdownReport() {
 
   state.huntQueue.forEach((h, idx) => {
     md += `## ${idx + 1}. ${h.title}\n`;
+    md += `- **Assigned Analyst:** ${h.analyst?.trim() || 'Unassigned'}\n`;
     md += `- **Reference / Source:** ${h.type} (${h.refId})\n`;
-    md += `- **STRIDE Category:** ${h.stride}\n`;
     md += `- **Status:** ${h.status}\n`;
     md += `- **Hypothesis / Context:** ${h.summary}\n`;
     md += `- **Analyst Note:** ${h.notes}\n\n`;
