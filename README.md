@@ -1,6 +1,6 @@
 # ShadowPulse CTI — Open-Source Threat Intelligence & Weekly Hunting Platform
 
-A zero-cost, Digital Shadows-inspired **Threat Intelligence Platform (TIP)** built specifically for **weekly threat hunting workflows** and effortless deployment on **GitHub + Netlify**.
+A zero-cost, **Threat Intelligence Platform (TIP)** built specifically for **weekly threat hunting workflows** and effortless deployment on **GitHub + Netlify**.
 
 ## Key Capabilities
 - **Automated Feed Ingestion (GitHub Actions):** Pulls live intelligence every 6 hours from **CISA KEV**, **MITRE ATT&CK STIX 2.1** (Threat Actors & Malware Families), **CISA Cybersecurity Advisories**, **BleepingComputer**, **The Hacker News**, **Dark Reading**, and **abuse.ch ThreatFox**.
