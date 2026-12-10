@@ -10,7 +10,7 @@ A zero-cost, **Threat Intelligence Platform (TIP)** built specifically for **wee
   - **SentinelOne Deep Visibility (S1QL)**
   - **Microsoft Defender XDR (KQL)**
   - **Stellar Cyber SIEM (Lucene)**
-- **STRIDE Weekly Hunt Workbench:** Queue intelligence items into a weekly hunt sprint, categorize using STRIDE, document analyst findings, and export Markdown reports (`.md`).
+- **Weekly Hunt Workbench:** Queue intelligence items into a weekly hunt sprint, document analyst findings, and export Markdown reports (`.md`).
 
 ---
 
