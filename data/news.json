@@ -1,24 +1,38 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
     "source": "Dark Reading",
     "category": "Analysis",
-    "published": "2026-12-09T21:14:07.000Z",
-    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "published": "2026-12-11T21:13:30.000Z",
+    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ransomware"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T20:16:48.000Z",
+    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "severity": "Info",
     "cves": [],
     "tags": []
   },
   {
     "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
     "source": "BleepingComputer",
     "category": "Threat News",
-    "published": "2026-12-09T20:57:15.000Z",
-    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "published": "2026-12-11T19:28:28.000Z",
+    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "severity": "Info",
     "cves": [],
     "tags": [
@@ -26,14 +40,282 @@
     ]
   },
   {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-11T18:26:41.000Z",
+    "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-11T18:24:17.000Z",
+    "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+    "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
     "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "title": "Czech government shuts down IT systems to contain cyberattack",
     "source": "BleepingComputer",
     "category": "Threat News",
-    "published": "2026-12-09T20:11:08.000Z",
-    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "published": "2026-12-11T18:20:25.000Z",
+    "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T17:48:35.000Z",
+    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T17:30:58.000Z",
+    "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
     "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T17:09:20.000Z",
+    "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ransomware"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T16:41:37.000Z",
+    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), a",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T15:01:11.000Z",
+    "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Cloud"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T13:37:18.000Z",
+    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read ",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T12:40:00.000Z",
+    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confir",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T12:00:03.000Z",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published t",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": [
+      "Microsoft",
+      "Supply Chain"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-11T12:00:00.000Z",
+    "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses signifi",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T10:58:58.000Z",
+    "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T09:34:17.000Z",
+    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Zero-Day"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T09:19:37.000Z",
+    "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which att",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Zero-Day",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T08:23:15.000Z",
+    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "severity": "Medium",
+    "cves": [],
+    "tags": [
+      "Windows",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T08:13:21.000Z",
+    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent",
+    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T07:19:57.000Z",
+    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and i",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T07:06:30.000Z",
+    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Citrix",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-11T07:04:46.000Z",
+    "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-11T06:35:13.000Z",
+    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and som",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "severity": "Info",
     "cves": [],
     "tags": [
       "Windows"
@@ -41,13 +323,421 @@
   },
   {
     "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
     "source": "The Hacker News",
     "category": "Threat News",
-    "published": "2026-12-09T17:28:54.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation ",
-    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "published": "2026-12-11T05:03:54.000Z",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-10T23:15:51.000Z",
+    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ransomware",
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-10T22:37:40.000Z",
+    "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-10T21:43:49.000Z",
+    "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-10T21:38:10.000Z",
+    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Who Knew DNA Could Secure Data Storage?",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-10T20:38:29.000Z",
+    "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+    "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-10T20:18:19.000Z",
+    "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Zero-Day",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-10T19:38:50.000Z",
+    "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+    "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T18:44:25.000Z",
+    "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vu",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "tags": [
+      "Fortinet"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T18:18:28.000Z",
+    "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authe",
+    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T18:07:02.000Z",
+    "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI an",
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T17:43:18.000Z",
+    "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and bot",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
     "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Emperador Ransomware Attack Spills From One Company to Another",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-10T16:33:02.000Z",
+    "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ransomware"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T16:23:21.000Z",
+    "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in t",
+    "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "severity": "High",
+    "cves": [],
+    "tags": [
+      "Linux"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T14:00:57.000Z",
+    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Frame",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp; CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerabi",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-105519"
+    ],
+    "tags": [
+      "Windows",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Systerel S2OPC",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0| CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastruct",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Sunhillo Sureline",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use ",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17| =5.0.0| Azure Injector (",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Dynon SkyView HDX EFIS",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 SkyView HDX SV-HDX800 CVS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Sungrow Logger1000A",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberP",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-120992",
+      "CVE-2026-123004"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max =5.0.0| TE5 =5.0.0| TE7 =5.0.0| ",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-10T12:00:00.000Z",
+    "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet I",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-10T11:20:00.000Z",
+    "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T11:19:29.000Z",
+    "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of ",
+    "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": [
+      "Windows"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T10:45:54.000Z",
+    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech ",
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "severity": "High",
+    "cves": [],
+    "tags": [
+      "Windows",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T07:27:01.000Z",
+    "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72,",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-10T06:41:22.000Z",
+    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the for",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ivanti"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-09T22:52:05.000Z",
+    "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-09T21:14:07.000Z",
+    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "severity": "Info",
     "cves": [],
     "tags": []
   },
@@ -64,29 +754,12 @@
     "tags": []
   },
   {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T15:52:58.000Z",
-    "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
     "source": "Dark Reading",
     "category": "Analysis",
     "published": "2026-12-09T15:41:45.000Z",
-    "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+    "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
     "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
     "severity": "Info",
     "cves": [],
@@ -95,258 +768,23 @@
     ]
   },
   {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T15:01:11.000Z",
-    "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T14:54:01.000Z",
-    "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2",
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T14:27:04.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNT",
-    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T12:40:00.000Z",
-    "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last ",
-    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T11:56:28.000Z",
-    "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-    "severity": "Medium",
-    "cves": [],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T11:30:00.000Z",
-    "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch show",
-    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-    "severity": "High",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T11:26:24.000Z",
-    "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Inform",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-09T12:00:00.000Z",
+    "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&nbsp; CVE-2026-131530 &nbsp;Cisco ",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
     "severity": "Critical",
     "cves": [
-      "CVE-2026-142748"
+      "CVE-2026-23871",
+      "CVE-2026-52910",
+      "CVE-2026-131530"
     ],
     "tags": [
-      "Microsoft"
+      "Linux",
+      "Cisco"
     ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T11:07:42.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on Wor",
-    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Supply Chain"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T11:00:00.000Z",
-    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Ransomware",
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T10:50:25.000Z",
-    "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Ivanti"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Microsoft fixes boot issues caused by recent Windows updates",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T09:44:22.000Z",
-    "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-    "severity": "Medium",
-    "cves": [],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T09:00:37.000Z",
-    "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "tags": [
-      "Microsoft",
-      "Exchange",
-      "Citrix"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-09T08:25:38.000Z",
-    "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Cloud"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T07:04:21.000Z",
-    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker ",
-    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T06:42:54.000Z",
-    "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's mon",
-    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "tags": [
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T06:22:36.000Z",
-    "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools,",
-    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-    "severity": "High",
-    "cves": [],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T06:22:09.000Z",
-    "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other",
-    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Ivanti"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-09T04:52:38.000Z",
-    "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wid",
-    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-    "severity": "Medium",
-    "cves": [],
-    "tags": []
   },
   {
     "id": "aHR0cHM6Ly93d3cuZG",
@@ -357,18 +795,6 @@
     "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
     "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-08T22:56:57.000Z",
-    "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-    "severity": "Medium",
     "cves": [],
     "tags": []
   },
@@ -385,30 +811,6 @@
     "tags": [
       "Microsoft"
     ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-08T22:26:09.000Z",
-    "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-08T21:55:55.000Z",
-    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
   },
   {
     "id": "aHR0cHM6Ly93d3cuZG",
@@ -437,35 +839,6 @@
     ]
   },
   {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-08T20:55:48.000Z",
-    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Supply Chain"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-08T19:55:16.000Z",
-    "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-    "severity": "Medium",
-    "cves": [],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
     "source": "Dark Reading",
@@ -474,18 +847,6 @@
     "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
     "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
     "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T16:41:03.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a bac",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "severity": "Medium",
     "cves": [],
     "tags": []
   },
@@ -502,39 +863,13 @@
     "tags": []
   },
   {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T13:31:48.000Z",
-    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not ",
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T12:50:20.000Z",
-    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a ",
-    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Cloud"
-    ]
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Siemens Mendix OIDC Provider",
+    "title": "Schneider Electric Oracle Java SE and OpenJDK",
     "source": "CISA Advisories",
     "category": "Advisory",
     "published": "2026-12-08T12:00:00.000Z",
-    "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Men",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
     "severity": "High",
     "cves": [],
     "tags": []
@@ -553,6 +888,20 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-08T12:00:00.000Z",
+    "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Inclu",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
     "title": "Hitachi Energy RTU500 series CMU",
     "source": "CISA Advisories",
     "category": "Advisory",
@@ -565,16 +914,14 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Siemens Desigo CC, Siveillance Control",
+    "title": "Siemens Mendix OIDC Provider",
     "source": "CISA Advisories",
     "category": "Advisory",
     "published": "2026-12-08T12:00:00.000Z",
-    "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that c",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-114938"
-    ],
+    "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Men",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "severity": "High",
+    "cves": [],
     "tags": []
   },
   {
@@ -593,28 +940,16 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "title": "Siemens Desigo CC, Siveillance Control",
     "source": "CISA Advisories",
     "category": "Advisory",
     "published": "2026-12-08T12:00:00.000Z",
-    "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Inclu",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-    "severity": "High",
+    "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that c",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+    "severity": "Critical",
     "cves": [
       "CVE-2026-114938"
     ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Schneider Electric Oracle Java SE and OpenJDK",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-08T12:00:00.000Z",
-    "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-    "severity": "High",
-    "cves": [],
     "tags": []
   },
   {
@@ -648,70 +983,6 @@
     "tags": []
   },
   {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T11:39:46.000Z",
-    "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start",
-    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T11:20:18.000Z",
-    "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week ",
-    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-    "severity": "Info",
-    "cves": [
-      "CVE-2026-143532"
-    ],
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T10:49:13.000Z",
-    "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are us",
-    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T08:48:17.000Z",
-    "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositori",
-    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-08T07:44:42.000Z",
-    "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more inf",
-    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
     "source": "Dark Reading",
@@ -735,275 +1006,6 @@
     "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
     "severity": "Medium",
     "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-07T18:20:28.000Z",
-    "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-    "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-07T15:55:18.000Z",
-    "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-    "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Zero-Day",
-      "Microsoft",
-      "Exchange"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-07T12:00:00.000Z",
-    "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent ",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-145693"
-    ],
-    "tags": [
-      "Microsoft",
-      "Exchange"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T20:39:25.000Z",
-    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T18:59:17.000Z",
-    "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-    "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T18:15:04.000Z",
-    "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-    "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "November's Outages Are a Resilience Wake-up Call",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T16:25:19.000Z",
-    "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-    "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Who's Responsible for the AI Agents Running in Your Network?",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T15:00:00.000Z",
-    "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-    "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-04T14:14:58.000Z",
-    "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-    "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-04T12:00:00.000Z",
-    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vul",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-80325",
-      "CVE-2026-80326"
-    ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-03T22:51:31.000Z",
-    "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-    "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-03T12:00:00.000Z",
-    "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-87887"
-    ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Defense Critical Infrastructure Community Coordination Guide",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-02T12:00:00.000Z",
-    "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.&nbsp; This guide, developed by the U.S. Army, Cybersecurity and Infrastructur",
-    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Nextgen Healthcare Mirth Connect",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-01T12:00:00.000Z",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink CVSS Vendor Equipme",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-    "severity": "High",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-01T12:00:00.000Z",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4| CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-    "severity": "High",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "WAGO OS Linux",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-01T12:00:00.000Z",
-    "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-    "severity": "High",
-    "cves": [],
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-11-30T12:00:00.000Z",
-    "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity.&nbsp; Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to trad",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-11-30T12:00:00.000Z",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnera",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-61500",
-      "CVE-2026-125160"
-    ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-11-27T12:00:00.000Z",
-    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp; CVE-2026-136716 Drupal Core Improper Check for",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-120705",
-      "CVE-2026-129243",
-      "CVE-2026-136716"
-    ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-11-25T12:00:00.000Z",
-    "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability&nbsp; CVE-2025-41450 Danfoss AK-SM",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2023-25914",
-      "CVE-2023-25915",
-      "CVE-2025-41450"
-    ],
     "tags": []
   }
 ]
