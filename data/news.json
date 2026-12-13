@@ -1,5 +1,120 @@
 [
   {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-13T15:26:13.000Z",
+    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-13T06:14:43.000Z",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "severity": "Medium",
+    "cves": [],
+    "tags": [
+      "Phishing"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-12T17:50:56.000Z",
+    "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-12T15:16:54.000Z",
+    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-12T14:10:19.000Z",
+    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-12T11:48:35.000Z",
+    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are a",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-12T10:53:27.000Z",
+    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to ",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-12T10:10:06.000Z",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the search",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "severity": "Medium",
+    "cves": [],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-12T09:44:28.000Z",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after in",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Windows",
+      "Microsoft"
+    ]
+  },
+  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "International Police Take Down Chaos Ransomware, Arrest 4",
     "source": "Dark Reading",
@@ -59,7 +174,7 @@
     "source": "Dark Reading",
     "category": "Analysis",
     "published": "2026-12-11T18:24:17.000Z",
-    "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+    "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
     "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
     "severity": "High",
     "cves": [],
@@ -338,33 +453,6 @@
     ]
   },
   {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-10T23:15:51.000Z",
-    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Ransomware",
-      "Fortinet"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-10T22:37:40.000Z",
-    "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "severity": "High",
-    "cves": [],
-    "tags": []
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
     "source": "Dark Reading",
@@ -373,18 +461,6 @@
     "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
     "severity": "High",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-10T21:38:10.000Z",
-    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "severity": "Info",
     "cves": [],
     "tags": []
   },
@@ -399,21 +475,6 @@
     "severity": "Info",
     "cves": [],
     "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-10T20:18:19.000Z",
-    "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Zero-Day",
-      "Microsoft"
-    ]
   },
   {
     "id": "aHR0cHM6Ly93d3cuZG",
@@ -510,20 +571,6 @@
     "tags": [
       "Linux"
     ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-10T14:00:57.000Z",
-    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Frame",
-    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-142748"
-    ],
-    "tags": []
   },
   {
     "id": "aHR0cHM6Ly93d3cuY2",
@@ -657,61 +704,6 @@
     "severity": "Info",
     "cves": [],
     "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-10T11:19:29.000Z",
-    "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of ",
-    "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Windows"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-10T10:45:54.000Z",
-    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech ",
-    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "severity": "High",
-    "cves": [],
-    "tags": [
-      "Windows",
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-10T07:27:01.000Z",
-    "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72,",
-    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-10T06:41:22.000Z",
-    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the for",
-    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Ivanti"
-    ]
   },
   {
     "id": "aHR0cHM6Ly93d3cuZG",
