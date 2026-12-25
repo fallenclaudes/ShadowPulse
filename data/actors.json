@@ -1,5 +1,27 @@
 [
   {
+    "id": "G1027",
+    "name": "CyberAv3ngers",
+    "aliases": [
+      "Soldiers of Solomon",
+      "HYDRO KITTEN",
+      "UNC5691",
+      "Storm-0784",
+      "TGR-STA-1128"
+    ],
+    "description": "CyberAv3ngers is an Iranian threat group that has been attributed to the Islamic Revolutionary Guard Corps Cyber-Electronic Command (IRGC-CEC).(Citation: CISA-AA26-097A)(Citation: CISA AA23-335A IRGC-Affiliated December 2023) CyberAv3ngers reportedly operates as a public-facing persona of Shahid Kaveh, (Citation: Check Point Shahid Kaveh November 2026)(Citation: DomainTools Intelligence Group 13 2026) an offensive cyber unit of the IRGC-CEC.(Citation: Refrigerator-Attacks-CER",
+    "modified": "2026-12-23T17:15:00.211Z",
+    "url": "https://attack.mitre.org/groups/G1027"
+  },
+  {
+    "id": "G1060",
+    "name": "VAPOR PANDA",
+    "aliases": [],
+    "description": "VAPOR PANDA is a China-nexus threat group that has been active since at least 2021. VAPOR PANDA has primarily targeted government, think tank, energy, and extractive organizations across Europe, North America, Oceania, and the United Kingdom to develop long-term access. Since October 2026, VAPOR PANDA has used the agentic offensive framework ARTEX to target foreign ministries and the pharmaceutical, semiconductor, nuclear, and defense sectors in new regions, in addition to it",
+    "modified": "2026-12-22T03:07:10.280Z",
+    "url": "https://attack.mitre.org/groups/G1060"
+  },
+  {
     "id": "G0071",
     "name": "Orangeworm",
     "aliases": [],
@@ -1530,28 +1552,5 @@
     "description": "Akira is a ransomware variant and ransomware deployment entity active since at least March 2023.(Citation: Arctic Wolf Akira 2023) Akira uses compromised credentials to access single-factor external access mechanisms such as VPNs for initial access, then various publicly-available tools and techniques for lateral movement.(Citation: Arctic Wolf Akira 2023)(Citation: Secureworks GOLD SAHARA) Akira operations are associated with \"double extortion\" ransomware activity, where dat",
     "modified": "2026-07-31T18:47:54.331Z",
     "url": "https://attack.mitre.org/groups/G1024"
-  },
-  {
-    "id": "G1018",
-    "name": "TA2541",
-    "aliases": [],
-    "description": "TA2541 is a cybercriminal group that has been targeting the aviation, aerospace, transportation, manufacturing, and defense industries since at least 2017. TA2541 campaigns are typically high volume and involve the use of commodity remote access tools obfuscated by crypters and themes related to aviation, transportation, and travel.(Citation: Proofpoint TA2541 February 2022)(Citation: Cisco Operation Layover September 2021)",
-    "modified": "2026-07-31T18:47:54.288Z",
-    "url": "https://attack.mitre.org/groups/G1018"
-  },
-  {
-    "id": "G1052",
-    "name": "Contagious Interview",
-    "aliases": [
-      "DeceptiveDevelopment",
-      "Gwisin Gang",
-      "Tenacious Pungsan",
-      "DEV#POPPER",
-      "PurpleBravo",
-      "TAG-121"
-    ],
-    "description": "Contagious Interview is a North Korea–aligned threat group active since 2023. The group conducts both cyberespionage and financially motivated operations, including the theft of cryptocurrency and user credentials. Contagious Interview targets Windows, Linux, and macOS systems, with a particular focus on individuals engaged in software development and cryptocurrency-related activities. (Citation: Validin Contagious Interview North Korea ClickFix January 2025)(Citation: Esenti",
-    "modified": "2026-07-31T18:47:53.854Z",
-    "url": "https://attack.mitre.org/groups/G1052"
   }
 ]
