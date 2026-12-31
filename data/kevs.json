@@ -1,5 +1,175 @@
 [
   {
+    "cveID": "CVE-2026-107105",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-288"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-149566",
+    "vendorProject": "Broadcom",
+    "product": "VMware vCenter",
+    "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-78"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-13403",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-918"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-107101",
+    "vendorProject": "Trellix",
+    "product": "Trellix HX Console",
+    "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-290"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-94182",
+    "vendorProject": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-1390"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-160616",
+    "vendorProject": "PaperCut",
+    "product": "PaperCut NG/MF",
+    "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-13",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-1220"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-160618",
+    "vendorProject": "PaperCut",
+    "product": "NG/MF",
+    "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-13",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-73"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-160619",
+    "vendorProject": "PaperCut",
+    "product": "MF",
+    "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "dateAdded": "2026-12-30",
+    "shortDescription": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-02",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-502"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-161211",
+    "vendorProject": "Validator",
+    "product": "Nu.Validator",
+    "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "dateAdded": "2026-12-29",
+    "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-01",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-73",
+      "CWE-94"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-52728",
+    "vendorProject": "pluginsGLPI",
+    "product": "GenericObject",
+    "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "dateAdded": "2026-12-29",
+    "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-01",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-78",
+      "CWE-94"
+    ]
+  },
+  {
+    "cveID": "CVE-2020-15175",
+    "vendorProject": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "dateAdded": "2026-12-29",
+    "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-01",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-552"
+    ]
+  },
+  {
+    "cveID": "CVE-2026-149358",
+    "vendorProject": "CAREL",
+    "product": "boss Supervisors",
+    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "dateAdded": "2026-12-29",
+    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2027-01-01",
+    "knownRansomwareCampaignUse": "Unknown",
+    "cwes": [
+      "CWE-1391"
+    ]
+  },
+  {
     "cveID": "CVE-2026-152654",
     "vendorProject": "SonicWall",
     "product": "SMA1000 Appliances",
@@ -1956,175 +2126,6 @@
     "knownRansomwareCampaignUse": "Unknown",
     "cwes": [
       "CWE-269"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-102489",
-    "vendorProject": "Zammad GmbH",
-    "product": "Zammad",
-    "vulnerabilityName": "Zammad GmbH Zammad Session Fixation Vulnerability",
-    "dateAdded": "2026-10-02",
-    "shortDescription": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-10-05",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-384"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-104286",
-    "vendorProject": "Fortinet",
-    "product": "FortiMail",
-    "vulnerabilityName": "Fortinet FortiMail Path Traversal Vulnerability",
-    "dateAdded": "2026-10-01",
-    "shortDescription": "Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-10-04",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-22",
-      "CWE-158"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-76504",
-    "vendorProject": "Cisco",
-    "product": "Catalyst SD-WAN Manager",
-    "vulnerabilityName": "Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
-    "dateAdded": "2026-09-30",
-    "shortDescription": "Cisco Catalyst SD-WAN Manager contains a hex encoding vulnerability that could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user due to improper handling of URI encoding in an HTTP request.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-10-03",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-177"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-86950",
-    "vendorProject": "Apple",
-    "product": "Multiple Products",
-    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "dateAdded": "2026-09-29",
-    "shortDescription": "Apple iOS, macOS, and iPadOS contain an out-of-bounds write vulnerability in CoreGraphics that may lead to arbitrary code execution.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-10-13",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-787"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-88772",
-    "vendorProject": "Citrix",
-    "product": "NetScaler",
-    "vulnerabilityName": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-    "dateAdded": "2026-09-27",
-    "shortDescription": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-30",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-119"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-88771",
-    "vendorProject": "Citrix",
-    "product": "NetScaler",
-    "vulnerabilityName": "Citrix NetScaler Improper Input Validation Vulnerability",
-    "dateAdded": "2026-09-27",
-    "shortDescription": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-30",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-119"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-67279",
-    "vendorProject": "MikroTik",
-    "product": "RouterOS",
-    "vulnerabilityName": "Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
-    "dateAdded": "2026-09-25",
-    "shortDescription": "Mikrotik RouterOS contains an improper enforcement of behavioral workflow vulnerability that could allow an unauthenticated client to open a session channel and send an exec request. This vulnerability can be chained to achieve unauthenticated exploitation of CVE-2026-86060.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-28",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-841"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-65660",
-    "vendorProject": "Microsoft",
-    "product": "SharePoint",
-    "vulnerabilityName": "Microsoft SharePoint Code Injection Vulnerability",
-    "dateAdded": "2026-09-25",
-    "shortDescription": "Microsoft SharePoint contains a code injection vulnerability which could allow an authorized attacker to execute code over a network.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-28",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-94"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-87902",
-    "vendorProject": "WordPress",
-    "product": "Core",
-    "vulnerabilityName": "WordPress Core Remote File Inclusion Vulnerability",
-    "dateAdded": "2026-09-25",
-    "shortDescription": "WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-28",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-98"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-5430",
-    "vendorProject": "WSO2",
-    "product": "Multiple Products",
-    "vulnerabilityName": "WSO2 Multiple Products Path Traversal Vulnerability",
-    "dateAdded": "2026-09-24",
-    "shortDescription": "WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-27",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-347"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-71362",
-    "vendorProject": "Adobe",
-    "product": "Commerce and Magento",
-    "vulnerabilityName": "Adobe Commerce and Magento Incorrect Authorization Vulnerability",
-    "dateAdded": "2026-09-24",
-    "shortDescription": "Adobe Commerce and Magento contains an incorrect authorization vulnerability that could allow an attacker to leverage this vulnerability to gain elevated access to sensitive resources without any user interaction.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-27",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-863"
-    ]
-  },
-  {
-    "cveID": "CVE-2026-93952",
-    "vendorProject": "Arista",
-    "product": "VeloCloud Orchestrator",
-    "vulnerabilityName": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
-    "dateAdded": "2026-09-22",
-    "shortDescription": "Arista VeloCloud Orchestrator (VCO) on-prem contains an improper input validation vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "dueDate": "2026-09-25",
-    "knownRansomwareCampaignUse": "Unknown",
-    "cwes": [
-      "CWE-20"
     ]
   }
 ]
