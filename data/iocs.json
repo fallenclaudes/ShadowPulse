@@ -1,42 +1,12 @@
 [
   {
-    "id": "2135415",
-    "ioc": "3e7e31144ca525b259483fb8b9f029931b2ce976bfdc07c74d2cde3491f8302e",
+    "id": "2137608",
+    "ioc": "e33219394ad5ef022a956621619d156de28dc6dc752f4a6d974bb9c98708b03c",
     "type": "sha256_hash",
     "threatType": "payload",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 13:49:59 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135414",
-    "ioc": "9098646597023c3739589fb7566ca23679c64d7119fa432dd2792b1dd87ca45d",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:49:48 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135413",
-    "ioc": "c47db4e2739f2a509ed54ebf969b5462b1800c9cc7a215069042bd69aacce873",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:49:33 UTC",
+    "firstSeen": "2027-01-01 14:26:13 UTC",
     "tags": [
       "Android",
       "PrivaraUnmask",
@@ -45,287 +15,13 @@
     ]
   },
   {
-    "id": "2135412",
-    "ioc": "c2b7fe3c1e286c709fe0a47121c099fa402b658524dcc99b7e87abe9a502224a",
+    "id": "2137607",
+    "ioc": "0ca0d4c27f7fbbf5e9d2bce0fb11322cb4b7518af094fa010274559b69fed797",
     "type": "sha256_hash",
     "threatType": "payload",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 13:49:24 UTC",
-    "tags": [
-      "Android",
-      "PrivaraUnmask",
-      "RatHat",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135411",
-    "ioc": "162.248.101.122:2052",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:46:44 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135410",
-    "ioc": "162.248.101.117:2052",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:46:44 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135409",
-    "ioc": "http://119.102.100.48:52968/Mozi.6",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Mozi",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:39:19 UTC",
-    "tags": [
-      "telnet"
-    ]
-  },
-  {
-    "id": "2135408",
-    "ioc": "162.248.101.93:4569",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:35:39 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135407",
-    "ioc": "162.248.101.122:6969",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:35:39 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135406",
-    "ioc": "162.248.101.117:6969",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:35:39 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135405",
-    "ioc": "162.248.100.153:2083",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:35:39 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135404",
-    "ioc": "103.163.214.135:7070",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:35:39 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135403",
-    "ioc": "19e1b94cea68b3eba40559a43f266b3e46f62e0a0fea7b7cfdb1aaeead12d560",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Phantom Stealer",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:31:15 UTC",
-    "tags": [
-      "etherhiding",
-      "Github",
-      "PhantomStealer"
-    ]
-  },
-  {
-    "id": "2135402",
-    "ioc": "2834b899a09af14eefc33a086ab143298a5e1f50d88013497585db9c22668310",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Phantom Stealer",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:31:13 UTC",
-    "tags": [
-      "etherhiding",
-      "Github",
-      "PhantomStealer"
-    ]
-  },
-  {
-    "id": "2135401",
-    "ioc": "https://github.com/axelmaster213/refergf43g34g/releases/download/asdaa/nvid.bin",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Phantom Stealer",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:31:12 UTC",
-    "tags": [
-      "etherhiding",
-      "Github",
-      "PhantomStealer"
-    ]
-  },
-  {
-    "id": "2135400",
-    "ioc": "109.107.185.130:8787",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 80,
-    "firstSeen": "2026-12-31 13:29:08 UTC",
-    "tags": [
-      "ARTEX",
-      "artex-console-teamserver"
-    ]
-  },
-  {
-    "id": "2135399",
-    "ioc": "http://125.45.55.63:57202/i",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Mozi",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:27:16 UTC",
-    "tags": [
-      "telnet"
-    ]
-  },
-  {
-    "id": "2135398",
-    "ioc": "162.248.101.211:8086",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Jackskid",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:19:34 UTC",
-    "tags": [
-      "botnet",
-      "DDoS",
-      "Jackskid",
-      "Mirai",
-      "rctea"
-    ]
-  },
-  {
-    "id": "2135397",
-    "ioc": "https://gitlab.com/olivercole5289/425367d-e115-4add-8d88-a9166a6db489/-/raw/main/78183425E8c4Cde-8CF1-0C151E7beb40",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "ClearFake",
-    "confidence": 90,
-    "firstSeen": "2026-12-31 13:14:21 UTC",
-    "tags": [
-      "ClearFake",
-      "ClickFix",
-      "etherhiding",
-      "gitlab"
-    ]
-  },
-  {
-    "id": "2135396",
-    "ioc": "web-57126e31.cf-jscexsup.workers.dev",
-    "type": "domain",
-    "threatType": "payload_delivery",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 13:09:25 UTC",
-    "tags": [
-      "drainer",
-      "WalletDrainer"
-    ]
-  },
-  {
-    "id": "2135395",
-    "ioc": "burungjp.org",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Vidar",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:34 UTC",
-    "tags": [
-      "Vidar"
-    ]
-  },
-  {
-    "id": "2135394",
-    "ioc": "rn7.burungjp.org",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Vidar",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:34 UTC",
-    "tags": [
-      "Vidar"
-    ]
-  },
-  {
-    "id": "2135393",
-    "ioc": "a6c89e669d33c1beed4c2a05eeb47433b67ce244d6380408653df39b7094b8f2",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:08 UTC",
+    "firstSeen": "2027-01-01 14:26:09 UTC",
     "tags": [
       "Android",
       "GhostBatRAT",
@@ -334,658 +30,812 @@
     ]
   },
   {
-    "id": "2135392",
-    "ioc": "8.137.12.148:58083",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "VShell",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:07 UTC",
-    "tags": [
-      "Vshell"
-    ]
-  },
-  {
-    "id": "2135391",
-    "ioc": "45.195.8.80:8080",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Quasar RAT",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:06 UTC",
-    "tags": [
-      "QuasarRAT"
-    ]
-  },
-  {
-    "id": "2135390",
-    "ioc": "119.28.160.161:5513",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Cobalt Strike",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 13:05:05 UTC",
-    "tags": [
-      "CobaltStrike"
-    ]
-  },
-  {
-    "id": "2135389",
-    "ioc": "113.31.188.195:8084",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "VShell",
-    "confidence": 80,
-    "firstSeen": "2026-12-31 13:02:54 UTC",
-    "tags": [
-      "Vshell",
-      "vshell-decoy-listener"
-    ]
-  },
-  {
-    "id": "2135388",
-    "ioc": "9f9e1941f9cebeb431842349f4f6324f68286add0b50e03574a138b9e9087282",
+    "id": "2137606",
+    "ioc": "1377d69b67e6efb310d4dc099f3cc3cc203941a8e64f40b6cf988c608ab35966",
     "type": "sha256_hash",
     "threatType": "payload",
-    "malware": "Mirai",
-    "confidence": 96,
-    "firstSeen": "2026-12-31 12:50:47 UTC",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 14:26:05 UTC",
     "tags": [
-      "BlackfishSecurity",
-      "elf",
-      "IoT",
-      "MIPS",
-      "Mirai",
-      "shrike"
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
     ]
   },
   {
-    "id": "2135387",
-    "ioc": "http://107.172.10.154:8897/bot_mipsel_mt7621",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Mirai",
-    "confidence": 96,
-    "firstSeen": "2026-12-31 12:50:47 UTC",
-    "tags": [
-      "BlackfishSecurity",
-      "elf",
-      "IoT",
-      "MIPS",
-      "Mirai",
-      "shrike"
-    ]
-  },
-  {
-    "id": "2135386",
-    "ioc": "5a6291b8e7878b26534d263a000d827444c075f48de6b948c1af5d5d8c7b0fbc",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown Loader",
-    "confidence": 95,
-    "firstSeen": "2026-12-31 12:50:46 UTC",
-    "tags": [
-      "BlackfishSecurity",
-      "bot",
-      "elf",
-      "RUST",
-      "shrike",
-      "ssh"
-    ]
-  },
-  {
-    "id": "2135385",
-    "ioc": "http://93.113.25.132:9000/pikachi-linux-x86_64",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Unknown Loader",
-    "confidence": 95,
-    "firstSeen": "2026-12-31 12:50:46 UTC",
-    "tags": [
-      "BlackfishSecurity",
-      "bot",
-      "elf",
-      "RUST",
-      "shrike",
-      "ssh"
-    ]
-  },
-  {
-    "id": "2135384",
-    "ioc": "5652434a8f336c628c0e58a7bcbfb3904064cd9ecdf23451527014ece3697cdb",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown Loader",
-    "confidence": 92,
-    "firstSeen": "2026-12-31 12:50:45 UTC",
-    "tags": [
-      "BlackfishSecurity",
-      "elf",
-      "iot-bot",
-      "RUST",
-      "shrike",
-      "ssh-spreader"
-    ]
-  },
-  {
-    "id": "2135383",
-    "ioc": "http://93.113.25.132:9000/x",
+    "id": "2137605",
+    "ioc": "http://91.92.137.147:3456/ps.exe",
     "type": "url",
     "threatType": "payload_delivery",
     "malware": "Unknown Loader",
     "confidence": 92,
-    "firstSeen": "2026-12-31 12:50:44 UTC",
+    "firstSeen": "2027-01-01 14:23:20 UTC",
     "tags": [
       "BlackfishSecurity",
-      "elf",
-      "iot-bot",
-      "RUST",
-      "shrike",
-      "ssh-spreader"
+      "certutil_staging",
+      "iis_aspnet_exploit",
+      "shrike"
     ]
   },
   {
-    "id": "2135382",
-    "ioc": "http://146.190.27.51:7001/kdevw.sh",
+    "id": "2137604",
+    "ioc": "http://91.92.137.147:3456/efs.exe",
     "type": "url",
     "threatType": "payload_delivery",
-    "malware": "XMRIG",
+    "malware": "Unknown Loader",
+    "confidence": 92,
+    "firstSeen": "2027-01-01 14:23:20 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "certutil_staging",
+      "iis_aspnet_exploit",
+      "shrike"
+    ]
+  },
+  {
+    "id": "2137603",
+    "ioc": "http://91.92.137.147:3456/cheshi.exe",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
     "confidence": 91,
-    "firstSeen": "2026-12-31 12:50:44 UTC",
+    "firstSeen": "2027-01-01 14:23:19 UTC",
     "tags": [
       "BlackfishSecurity",
-      "cryptominer",
-      "elf",
-      "evasion",
-      "shell-wrapper",
+      "certutil_staging",
+      "iis_aspnet_exploit",
       "shrike"
     ]
   },
   {
-    "id": "2135381",
-    "ioc": "http://103.38.83.145:9112/cmd.sh",
+    "id": "2137602",
+    "ioc": "http://91.92.137.147:3456/jp.exe",
     "type": "url",
     "threatType": "payload_delivery",
-    "malware": "Unknown RAT",
-    "confidence": 92,
-    "firstSeen": "2026-12-31 12:50:43 UTC",
+    "malware": "Unknown Loader",
+    "confidence": 93,
+    "firstSeen": "2027-01-01 14:23:19 UTC",
     "tags": [
-      "authorized_keys-backdoor",
       "BlackfishSecurity",
-      "hostguard-recon",
-      "shrike",
-      "ssh-persistence"
+      "certutil_staging",
+      "iis_aspnet_exploit",
+      "shrike"
     ]
   },
   {
-    "id": "2135380",
-    "ioc": "http://119.102.100.48:52968/Mozi.m",
+    "id": "2137601",
+    "ioc": "http://103.52.114.138:8082/payload.sh",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2027-01-01 14:21:13 UTC",
+    "tags": []
+  },
+  {
+    "id": "2137600",
+    "ioc": "http://110.38.8.219:35415/Mozi.m",
     "type": "url",
     "threatType": "payload_delivery",
     "malware": "Mozi",
     "confidence": 75,
-    "firstSeen": "2026-12-31 12:46:16 UTC",
+    "firstSeen": "2027-01-01 14:19:52 UTC",
+    "tags": [
+      "elf",
+      "Mozi"
+    ]
+  },
+  {
+    "id": "2137599",
+    "ioc": "104.233.0.31:1258",
+    "type": "ip:port",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
+    "confidence": 50,
+    "firstSeen": "2027-01-01 14:19:51 UTC",
+    "tags": [
+      "Sh"
+    ]
+  },
+  {
+    "id": "2137598",
+    "ioc": "751f25a87e3939f1d17596805efc675aac068d02072f47663af379657d83befc",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 50,
+    "firstSeen": "2027-01-01 14:19:20 UTC",
+    "tags": [
+      "botnet-loader",
+      "script",
+      "telnet"
+    ]
+  },
+  {
+    "id": "2137597",
+    "ioc": "http://124.6.167.121:45437/i",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mozi",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 14:19:18 UTC",
     "tags": [
       "telnet"
     ]
   },
   {
-    "id": "2135379",
-    "ioc": "mparivahan-nx1gen.org",
-    "type": "domain",
-    "threatType": "payload_delivery",
-    "malware": "Unknown malware",
-    "confidence": 95,
-    "firstSeen": "2026-12-31 12:46:04 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135378",
-    "ioc": "https://mparivahan-nx1gen.org/testm/Test_mParivahan.apk",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Unknown malware",
-    "confidence": 95,
-    "firstSeen": "2026-12-31 12:46:01 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135377",
-    "ioc": "https://mparivahan-nx1gen.org/testm/",
-    "type": "url",
-    "threatType": "payload_delivery",
-    "malware": "Unknown malware",
-    "confidence": 95,
-    "firstSeen": "2026-12-31 12:45:58 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135376",
-    "ioc": "86005f232adb3f0672ed55912c900b1e986cffcf8138fc20681326cec75d4553",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:45:55 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135375",
-    "ioc": "7135dbd7f1c41b4a6f1d0c415711d13d2a859839a0316c66737f411fe416e0fd",
-    "type": "sha256_hash",
-    "threatType": "payload",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:45:52 UTC",
-    "tags": [
-      "Android",
-      "GhostBatRAT",
-      "PrivaraUnmask",
-      "TAJAPPS"
-    ]
-  },
-  {
-    "id": "2135374",
-    "ioc": "adeyqa.com",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:38 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135373",
-    "ioc": "adeyjo.net",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:38 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135372",
-    "ioc": "78.40.193.235:80",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:37 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135371",
-    "ioc": "47.236.116.9:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:37 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135370",
-    "ioc": "196.251.107.248:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:36 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135369",
-    "ioc": "196.251.107.186:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:36 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135368",
-    "ioc": "194.102.105.70:80",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:35 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135367",
-    "ioc": "192.162.199.186:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:35 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135366",
-    "ioc": "138.199.154.175:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:34 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135365",
-    "ioc": "13.143.234.121:443",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:34 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135364",
-    "ioc": "109.238.87.75:80",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:43:33 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135363",
-    "ioc": "https://13.143.234.121/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135362",
-    "ioc": "https://192.162.199.186/aB7xTy2N/mAjOR.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135361",
-    "ioc": "https://196.251.107.186/qK3mRv9L/pLdWr.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135360",
-    "ioc": "http://telemety-sys.lol/cvdfnaFJBmC2/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135359",
-    "ioc": "http://telemety-xbox.lol/cvdfnaFJBmC1/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135358",
-    "ioc": "https://47.236.116.9/y8jdGc5jS/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135357",
-    "ioc": "https://cloudscrsolutions.com/v8sjh3hs8/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135356",
-    "ioc": "https://atraflaxtt.com/g9sjh3djv/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135355",
-    "ioc": "https://jazoopsloo.info/k92lsA3dpb/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135354",
-    "ioc": "https://196.251.107.186/8jdjZhdf7/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135353",
-    "ioc": "https://196.251.107.186/Bjsw3DlG1/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135352",
-    "ioc": "https://138.199.154.175/Z34jfdOt/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135351",
-    "ioc": "https://196.251.107.248/kont2rt/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135350",
-    "ioc": "http://adeyjo.net/L4fi32Bzk9A/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135349",
-    "ioc": "http://adeyqa.com/0kgXhd4hsq/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135348",
-    "ioc": "http://78.40.193.235/Lc6Sch32d/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:56 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135347",
-    "ioc": "https://13.143.234.121/YJH6fdDW/index.php",
-    "type": "url",
-    "threatType": "botnet_cc",
-    "malware": "Amadey",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:39:55 UTC",
-    "tags": [
-      "Amadey"
-    ]
-  },
-  {
-    "id": "2135346",
-    "ioc": "1.12.80.218:8787",
+    "id": "2137596",
+    "ioc": "185.178.32.58:8787",
     "type": "ip:port",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 80,
-    "firstSeen": "2026-12-31 12:39:49 UTC",
-    "tags": [
-      "ARTEX",
-      "artex-console-teamserver"
-    ]
-  },
-  {
-    "id": "2135345",
-    "ioc": "167.99.74.215:8787",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 80,
-    "firstSeen": "2026-12-31 12:36:58 UTC",
+    "firstSeen": "2027-01-01 14:16:17 UTC",
     "tags": [
       "ARTEX",
       "artex-console-gzip-teamserver"
     ]
   },
   {
-    "id": "2135344",
-    "ioc": "cdhp3w2e76o5ch3.icu",
+    "id": "2137595",
+    "ioc": "43.173.70.214:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 80,
+    "firstSeen": "2027-01-01 14:13:24 UTC",
+    "tags": [
+      "ARTEX",
+      "artex-console-teamserver"
+    ]
+  },
+  {
+    "id": "2137594",
+    "ioc": "8.213.146.104:8787",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Unknown malware",
+    "confidence": 80,
+    "firstSeen": "2027-01-01 14:12:21 UTC",
+    "tags": [
+      "ARTEX",
+      "artex-console-teamserver"
+    ]
+  },
+  {
+    "id": "2137593",
+    "ioc": "aqm.byd018.org",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Vidar",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 14:05:35 UTC",
+    "tags": [
+      "Vidar"
+    ]
+  },
+  {
+    "id": "2137592",
+    "ioc": "z.sg688.org",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Vidar",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 14:05:34 UTC",
+    "tags": [
+      "Vidar"
+    ]
+  },
+  {
+    "id": "2137591",
+    "ioc": "http://101.53.224.195:58477/Mozi.m",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mozi",
+    "confidence": 50,
+    "firstSeen": "2027-01-01 14:05:17 UTC",
+    "tags": []
+  },
+  {
+    "id": "2137590",
+    "ioc": "fa3a5f623df16141d24bc870d87fd512b62cde585a14f40d4773d77c1c51c697",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:58:43 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137589",
+    "ioc": "bc16e8d6d2b6da49b4bf7372ca8adadf09a8f7ab88713ba0da1d8a099247edd1",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:58:40 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137588",
+    "ioc": "https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798796319",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:35 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137587",
+    "ioc": "https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798794419",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:33 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137586",
+    "ioc": "https://tb2p0z74kilq.chunhuawuduhtd.com/umEKseqxJ?v=1798792527",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:29 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137585",
+    "ioc": "https://q4gzyw8nm3xm.wucunhtgeng.com/umEKseqxJ?v=1798803284",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:26 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137584",
+    "ioc": "https://iocqxjf3057kb.s3.ap-south-1.amazonaws.com/eChallan.apk",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:22 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137583",
+    "ioc": "https://0wvgrcrsf82k.youranjushgds.com/hTAzqUex5?v=1798800742",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:18 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137582",
+    "ioc": "https://bz1nnf0s66k7.youranjushgds.com/umEKseqxJ?v=1798801384",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:15 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137581",
+    "ioc": "https://lqkoqsw8nudug.s3.ap-south-1.amazonaws.com/e-challan.apk",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:11 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137580",
+    "ioc": "bz1nnf0s66k7.youranjushgds.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:07 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137579",
+    "ioc": "https://wshefksb174qs.s3.ap-south-1.amazonaws.com/IpEg0hf13eVW.apk",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:58:03 UTC",
+    "tags": [
+      "Android",
+      "PrivaraUnmask",
+      "RatHat",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137578",
+    "ioc": "8.211.181.42:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:47:05 UTC",
+    "tags": [
+      "CobaltStrike",
+      "drb-ra",
+      "modat"
+    ]
+  },
+  {
+    "id": "2137577",
+    "ioc": "45.227.253.132:28658",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:46:56 UTC",
+    "tags": [
+      "CobaltStrike",
+      "drb-ra",
+      "modat"
+    ]
+  },
+  {
+    "id": "2137576",
+    "ioc": "38.60.192.101:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:46:51 UTC",
+    "tags": [
+      "CobaltStrike",
+      "drb-ra",
+      "modat"
+    ]
+  },
+  {
+    "id": "2137575",
+    "ioc": "youtubie.b-cdn.net",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:46:22 UTC",
+    "tags": [
+      "CobaltStrike",
+      "drb-ra",
+      "modat"
+    ]
+  },
+  {
+    "id": "2137574",
+    "ioc": "cy.qazcycycy.top",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:46:21 UTC",
+    "tags": [
+      "CobaltStrike",
+      "drb-ra",
+      "modat"
+    ]
+  },
+  {
+    "id": "2137573",
+    "ioc": "79fe7201eb22fb9d584bbfe95a292bff2df1ea1d91cfefe5382f49023fdaf703",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:44:41 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137572",
+    "ioc": "783fbbdfb96bcb99212e4f32428bdd00621d259934c8f3c027ec11d3f0813294",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:44:37 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137571",
+    "ioc": "relay-12ffff8d.cf-o7tw6gsp.workers.dev",
     "type": "domain",
     "threatType": "payload_delivery",
     "malware": "Unknown malware",
     "confidence": 75,
-    "firstSeen": "2026-12-31 12:35:02 UTC",
+    "firstSeen": "2027-01-01 13:37:29 UTC",
     "tags": [
-      "ClickFix"
+      "drainer",
+      "WalletDrainer"
     ]
   },
   {
-    "id": "2135343",
-    "ioc": "162.248.100.153:9999",
+    "id": "2137570",
+    "ioc": "050b899cd1d21df4cbe2a8f3d7e21ec5beb2fe1e25de2753091d373ddcf61736",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:33:16 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137569",
+    "ioc": "e5278867d1689e3c3bfbe2264cbb8e1e71668f8a6423b2504a91bb70ac12a3b4",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:33:13 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137568",
+    "ioc": "78ef270481895382d7c11347388637b522e9ec4fccc7733879cb5bc43f65c780",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:33:09 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137567",
+    "ioc": "5aa146daad50acf50f5915d1b9ff2a3f62b5fe82664822b2e4e738d951cd4a77",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Unknown malware",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:33:06 UTC",
+    "tags": [
+      "Android",
+      "GhostBatRAT",
+      "PrivaraUnmask",
+      "TAJAPPS"
+    ]
+  },
+  {
+    "id": "2137566",
+    "ioc": "http://146.247.159.96:38313/Mozi.6",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mozi",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:32:14 UTC",
+    "tags": [
+      "telnet"
+    ]
+  },
+  {
+    "id": "2137565",
+    "ioc": "3tuqvq4b.91thai02-login.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "ClearFake",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:31:04 UTC",
+    "tags": [
+      "ClearFake",
+      "mac-0x0f14",
+      "macOS"
+    ]
+  },
+  {
+    "id": "2137564",
+    "ioc": "rxl77tee.1bsbetv1.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "ClearFake",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:30:55 UTC",
+    "tags": [
+      "ClearFake",
+      "mac-0xdcf2",
+      "macOS"
+    ]
+  },
+  {
+    "id": "2137563",
+    "ioc": "http://178.17.240.215:8533/jks_stager.sh",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "XMRIG",
+    "confidence": 96,
+    "firstSeen": "2027-01-01 13:30:16 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "cryptominer",
+      "Dropper",
+      "jenkins",
+      "shrike",
+      "xmrig"
+    ]
+  },
+  {
+    "id": "2137562",
+    "ioc": "http://146.190.27.51:7001/wstage.bat",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
+    "confidence": 98,
+    "firstSeen": "2027-01-01 13:30:16 UTC",
+    "tags": [
+      "batch",
+      "BlackfishSecurity",
+      "Dropper",
+      "persistence",
+      "shrike",
+      "xmrig"
+    ]
+  },
+  {
+    "id": "2137561",
+    "ioc": "http://146.190.27.51:7001/xmrig.zip",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:15 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "CoinMiner",
+      "shrike",
+      "WinRing0",
+      "xmrig"
+    ]
+  },
+  {
+    "id": "2137560",
+    "ioc": "59016f0e25bc937b9935722194a89ffea2340a3a5210097e78c6bf19b3606a1b",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:15 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "Downloader",
+      "MIPS",
+      "Mirai",
+      "mt7621",
+      "shrike"
+    ]
+  },
+  {
+    "id": "2137559",
+    "ioc": "http://107.172.10.154:8897/bot_mipsel_mt7621_v2",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:14 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "Downloader",
+      "MIPS",
+      "Mirai",
+      "mt7621",
+      "shrike"
+    ]
+  },
+  {
+    "id": "2137558",
+    "ioc": "417c69b81b8beb3b63bb04b1907d2c20ecef0a6964e835153acadcf92479ff47",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:14 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "elf",
+      "huawei_upnp_exploit",
+      "Mirai",
+      "shrike",
+      "x86_64"
+    ]
+  },
+  {
+    "id": "2137557",
+    "ioc": "http://134.195.158.46/mirai.x86_64",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:13 UTC",
+    "tags": [
+      "BlackfishSecurity",
+      "elf",
+      "huawei_upnp_exploit",
+      "Mirai",
+      "shrike",
+      "x86_64"
+    ]
+  },
+  {
+    "id": "2137556",
+    "ioc": "d60f891638dfbe58583bb39763518bf0f69da25428545e6da1842e96bbce41be",
+    "type": "sha256_hash",
+    "threatType": "payload",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:12 UTC",
+    "tags": [
+      "aarch64",
+      "arm64",
+      "BlackfishSecurity",
+      "elf",
+      "Mirai",
+      "shrike"
+    ]
+  },
+  {
+    "id": "2137555",
+    "ioc": "http://134.195.158.46/mirai.arm64",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mirai",
+    "confidence": 95,
+    "firstSeen": "2027-01-01 13:30:12 UTC",
+    "tags": [
+      "aarch64",
+      "arm64",
+      "BlackfishSecurity",
+      "elf",
+      "Mirai",
+      "shrike"
+    ]
+  },
+  {
+    "id": "2137554",
+    "ioc": "http://146.56.143.102:8999/wa_dep2.bat",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Unknown Loader",
+    "confidence": 96,
+    "firstSeen": "2027-01-01 13:30:11 UTC",
+    "tags": [
+      "batch",
+      "BlackfishSecurity",
+      "Dropper",
+      "shrike",
+      "xmrig"
+    ]
+  },
+  {
+    "id": "2137553",
+    "ioc": "1bsbetv1.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "ClearFake",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:28:25 UTC",
+    "tags": [
+      "1January2027",
+      "ClearFake",
+      "Commandline",
+      "macOS"
+    ]
+  },
+  {
+    "id": "2137552",
+    "ioc": "91thai02-login.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "ClearFake",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:27:12 UTC",
+    "tags": [
+      "1January2027",
+      "ClearFake",
+      "Commandline",
+      "macOS"
+    ]
+  },
+  {
+    "id": "2137551",
+    "ioc": "103.163.214.135:3000",
     "type": "ip:port",
     "threatType": "botnet_cc",
     "malware": "Jackskid",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:34:26 UTC",
+    "firstSeen": "2027-01-01 13:23:10 UTC",
     "tags": [
       "botnet",
       "DDoS",
@@ -995,165 +845,444 @@
     ]
   },
   {
-    "id": "2135342",
-    "ioc": "186.240.201.197:80",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "ValleyRAT",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:32:04 UTC",
-    "tags": [
-      "SilverFox",
-      "ValleyRAT"
-    ]
-  },
-  {
-    "id": "2135341",
-    "ioc": "122.10.27.114:18081",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:31:48 UTC",
-    "tags": [
-      "AOF",
-      "offensive-agency",
-      "ToShell"
-    ]
-  },
-  {
-    "id": "2135340",
-    "ioc": "13.212.80.75:18081",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:31:35 UTC",
-    "tags": [
-      "AOF",
-      "offensive-agency",
-      "ToShell"
-    ]
-  },
-  {
-    "id": "2135339",
-    "ioc": "feilong.id",
+    "id": "2137550",
+    "ioc": "flyjj03.icu",
     "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "ValleyRAT",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:31:22 UTC",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:18:26 UTC",
     "tags": [
-      "SilverFox",
-      "ValleyRAT"
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
     ]
   },
   {
-    "id": "2135338",
-    "ioc": "156.247.47.138:443",
+    "id": "2137549",
+    "ioc": "ios18.caomei.bar",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:56 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137548",
+    "ioc": "caomei.bar",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:52 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137547",
+    "ioc": "buud.top",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:49 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137546",
+    "ioc": "pd.feiawe3dnq1.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:43 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137545",
+    "ioc": "fuds.shop",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:40 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137544",
+    "ioc": "im.3k0f77f4nq7qa4a.icu",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:35 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137543",
+    "ioc": "novabloom.pro",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:32 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137542",
+    "ioc": "ceshi.xbgq.app",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:29 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137541",
+    "ioc": "vipsj9m2wvq3z1t.icu",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:26 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137540",
+    "ioc": "ceshi.xyxy.shop",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:22 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137539",
+    "ioc": "zeeoe.com",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:19 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137538",
+    "ioc": "usdtaoolp.top",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:16 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137537",
+    "ioc": "cookiemonster.cx",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:07 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137536",
+    "ioc": "fl5.xyxy.shop",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:17:04 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137535",
+    "ioc": "tou.aapple.icu",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:16:59 UTC",
+    "tags": [
+      "Coruna",
+      "DarkSword",
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137534",
+    "ioc": "103.235.106.24:8443",
     "type": "ip:port",
     "threatType": "botnet_cc",
-    "malware": "ValleyRAT",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:30:14 UTC",
+    "malware": "Havoc",
+    "confidence": 80,
+    "firstSeen": "2027-01-01 13:13:40 UTC",
     "tags": [
-      "SilverFox",
-      "ValleyRAT"
+      "Havoc",
+      "havoc-teamserver"
     ]
   },
   {
-    "id": "2135337",
-    "ioc": "219897e23ec28a828a774d029f7a49c5fb289a688556684374f5e4769dbf7392",
+    "id": "2137533",
+    "ioc": "cf-captcha.cfd",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Unknown malware",
+    "confidence": 90,
+    "firstSeen": "2027-01-01 13:12:31 UTC",
+    "tags": [
+      "ClickFix",
+      "inject",
+      "WordPress"
+    ]
+  },
+  {
+    "id": "2137532",
+    "ioc": "fce98c02cc24759ffe4a8a928636d80938c51e39cff5785ef80f03e6028c6b80",
     "type": "sha256_hash",
     "threatType": "payload",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:29:53 UTC",
+    "firstSeen": "2027-01-01 13:12:24 UTC",
     "tags": [
       "Android",
+      "GhostBatRAT",
       "PrivaraUnmask",
-      "RatHat",
       "TAJAPPS"
     ]
   },
   {
-    "id": "2135336",
-    "ioc": "59bec7f260a2e0bdeb8c50e6cceceea213aa6f1a130cab56c87b30b414ca395e",
+    "id": "2137531",
+    "ioc": "003128830dec28692b2ed06ee004ad955f7e9522a8481d1d8dbcd9cbb7b451ba",
     "type": "sha256_hash",
     "threatType": "payload",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:29:50 UTC",
+    "firstSeen": "2027-01-01 13:12:13 UTC",
     "tags": [
       "Android",
+      "GhostBatRAT",
       "PrivaraUnmask",
-      "RatHat",
       "TAJAPPS"
     ]
   },
   {
-    "id": "2135335",
-    "ioc": "erqwswdasa.com",
+    "id": "2137530",
+    "ioc": "http://120.28.195.245:52176/Mozi.6",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mozi",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:11:13 UTC",
+    "tags": [
+      "telnet"
+    ]
+  },
+  {
+    "id": "2137529",
+    "ioc": "k7k8.pages.dev",
+    "type": "domain",
+    "threatType": "payload_delivery",
+    "malware": "Coruna",
+    "confidence": 80,
+    "firstSeen": "2027-01-01 13:10:46 UTC",
+    "tags": [
+      "ExploitKit",
+      "ios"
+    ]
+  },
+  {
+    "id": "2137528",
+    "ioc": "http://84.2.252.227:56000/.i",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Hajime",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:10:13 UTC",
+    "tags": [
+      "telnet"
+    ]
+  },
+  {
+    "id": "2137527",
+    "ioc": "175.178.172.182:4321",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "AdaptixC2",
+    "confidence": 80,
+    "firstSeen": "2027-01-01 13:09:51 UTC",
+    "tags": [
+      "Adaptix",
+      "adaptix-1.2-teamserver"
+    ]
+  },
+  {
+    "id": "2137526",
+    "ioc": "byd018.org",
     "type": "domain",
     "threatType": "botnet_cc",
-    "malware": "ValleyRAT",
+    "malware": "Vidar",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:29:26 UTC",
+    "firstSeen": "2027-01-01 13:05:34 UTC",
     "tags": [
-      "SilverFox",
-      "ValleyRAT"
+      "Vidar"
     ]
   },
   {
-    "id": "2135334",
-    "ioc": "179.199.199.118:1316",
+    "id": "2137525",
+    "ioc": "je.byd018.org",
+    "type": "domain",
+    "threatType": "botnet_cc",
+    "malware": "Vidar",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:05:34 UTC",
+    "tags": [
+      "Vidar"
+    ]
+  },
+  {
+    "id": "2137524",
+    "ioc": "http://119.179.255.121:41018/Mozi.6",
+    "type": "url",
+    "threatType": "payload_delivery",
+    "malware": "Mozi",
+    "confidence": 75,
+    "firstSeen": "2027-01-01 13:05:14 UTC",
+    "tags": [
+      "telnet"
+    ]
+  },
+  {
+    "id": "2137523",
+    "ioc": "8.129.88.210:5589",
     "type": "ip:port",
     "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:29:22 UTC",
+    "malware": "VShell",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:05:10 UTC",
     "tags": [
-      "AOF",
-      "offensive-agency",
-      "ToShell"
+      "Vshell"
     ]
   },
   {
-    "id": "2135333",
-    "ioc": "179.199.199.71:1316",
+    "id": "2137522",
+    "ioc": "120.46.197.246:7683",
     "type": "ip:port",
     "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:29:22 UTC",
+    "malware": "Cobalt Strike",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:05:10 UTC",
     "tags": [
-      "AOF",
-      "offensive-agency",
-      "ToShell"
+      "CobaltStrike"
     ]
   },
   {
-    "id": "2135332",
-    "ioc": "27.124.12.206:18081",
+    "id": "2137521",
+    "ioc": "8.160.199.247:8080",
     "type": "ip:port",
     "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 75,
-    "firstSeen": "2026-12-31 12:27:22 UTC",
+    "malware": "Cobalt Strike",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:05:09 UTC",
     "tags": [
-      "AOF",
-      "offensive-agency",
-      "ToShell"
+      "CobaltStrike"
     ]
   },
   {
-    "id": "2135331",
-    "ioc": "akoma.cc.cd",
+    "id": "2137520",
+    "ioc": "8.160.199.247:443",
+    "type": "ip:port",
+    "threatType": "botnet_cc",
+    "malware": "Cobalt Strike",
+    "confidence": 100,
+    "firstSeen": "2027-01-01 13:05:08 UTC",
+    "tags": [
+      "CobaltStrike"
+    ]
+  },
+  {
+    "id": "2137519",
+    "ioc": "artex.dev.litchi.co.kr",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:51 UTC",
+    "firstSeen": "2027-01-01 12:55:18 UTC",
     "tags": [
       "AOF",
       "ScopeWeaver",
@@ -1161,83 +1290,13 @@
     ]
   },
   {
-    "id": "2135330",
-    "ioc": "pentagi-ctv9.srv1946270.hstgr.cloud",
+    "id": "2137518",
+    "ioc": "z60.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:46 UTC",
-    "tags": [
-      "AOF",
-      "PentAGI",
-      "validin"
-    ]
-  },
-  {
-    "id": "2135329",
-    "ioc": "kr.seguo666.com",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:46 UTC",
-    "tags": [
-      "AOF",
-      "PentAGI",
-      "validin"
-    ]
-  },
-  {
-    "id": "2135328",
-    "ioc": "999.caonima.my",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:46 UTC",
-    "tags": [
-      "AOF",
-      "PentAGI",
-      "validin"
-    ]
-  },
-  {
-    "id": "2135327",
-    "ioc": "antifox2.bugledger.tech",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:44 UTC",
-    "tags": [
-      "AntiFox",
-      "AOF",
-      "validin"
-    ]
-  },
-  {
-    "id": "2135326",
-    "ioc": "154.51.26.245:8787",
-    "type": "ip:port",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:42 UTC",
-    "tags": [
-      "AntiFox",
-      "AOF",
-      "validin"
-    ]
-  },
-  {
-    "id": "2135325",
-    "ioc": "zfsqfbdutb.shop",
-    "type": "domain",
-    "threatType": "botnet_cc",
-    "malware": "Unknown malware",
-    "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1245,13 +1304,13 @@
     ]
   },
   {
-    "id": "2135324",
-    "ioc": "xdn.dj1.745928.shop",
+    "id": "2137517",
+    "ioc": "z2u.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1259,13 +1318,13 @@
     ]
   },
   {
-    "id": "2135323",
-    "ioc": "www.551kefu.com",
+    "id": "2137516",
+    "ioc": "y7v.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1273,13 +1332,13 @@
     ]
   },
   {
-    "id": "2135322",
-    "ioc": "w6h.745928.shop",
+    "id": "2137515",
+    "ioc": "y5x4mw3j0ezse92w9b.07if.cn",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1287,13 +1346,13 @@
     ]
   },
   {
-    "id": "2135321",
-    "ioc": "u3e.745928.shop",
+    "id": "2137514",
+    "ioc": "y123n.com",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1301,13 +1360,13 @@
     ]
   },
   {
-    "id": "2135320",
-    "ioc": "test3.hrnhta.com",
+    "id": "2137513",
+    "ioc": "x2o.g36.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1315,13 +1374,13 @@
     ]
   },
   {
-    "id": "2135319",
-    "ioc": "test2.hrnhta.com",
+    "id": "2137512",
+    "ioc": "www.shengying.top",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1329,13 +1388,13 @@
     ]
   },
   {
-    "id": "2135318",
-    "ioc": "test1.hrnhta.com",
+    "id": "2137511",
+    "ioc": "www.hbet188.cc",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1343,13 +1402,13 @@
     ]
   },
   {
-    "id": "2135317",
-    "ioc": "st.dy500.cn",
+    "id": "2137510",
+    "ioc": "vbj.c7q.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1357,13 +1416,13 @@
     ]
   },
   {
-    "id": "2135316",
-    "ioc": "realistic-cyan-cat.143-92-53-133.cpanel.site",
+    "id": "2137509",
+    "ioc": "uje.cuo.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1371,13 +1430,13 @@
     ]
   },
   {
-    "id": "2135315",
-    "ioc": "origin.816952.shop",
+    "id": "2137508",
+    "ioc": "t1o.iag.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1385,13 +1444,13 @@
     ]
   },
   {
-    "id": "2135314",
-    "ioc": "mtls9tlsserver.143.92.37.193.sslip.io",
+    "id": "2137507",
+    "ioc": "oj0.zy8.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1399,13 +1458,13 @@
     ]
   },
   {
-    "id": "2135313",
-    "ioc": "mtls9shortlived.143.92.37.193.sslip.io",
+    "id": "2137506",
+    "ioc": "m2-ygfgog.143.92.37.193.sslip.io",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1413,13 +1472,13 @@
     ]
   },
   {
-    "id": "2135312",
-    "ioc": "mtls9classic.143.92.37.193.sslip.io",
+    "id": "2137505",
+    "ioc": "klefjrrzlu.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:39 UTC",
+    "firstSeen": "2027-01-01 12:55:15 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1427,13 +1486,13 @@
     ]
   },
   {
-    "id": "2135311",
-    "ioc": "mtls8.143.92.37.193.sslip.io",
+    "id": "2137504",
+    "ioc": "kbw.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1441,13 +1500,13 @@
     ]
   },
   {
-    "id": "2135310",
-    "ioc": "mtls7.143.92.37.193.sslip.io",
+    "id": "2137503",
+    "ioc": "izx.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1455,13 +1514,13 @@
     ]
   },
   {
-    "id": "2135309",
-    "ioc": "mtls5.143.92.37.193.sslip.io",
+    "id": "2137502",
+    "ioc": "iag.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1469,13 +1528,13 @@
     ]
   },
   {
-    "id": "2135308",
-    "ioc": "mtls14.143.92.37.193.sslip.io",
+    "id": "2137501",
+    "ioc": "hbet188.cc",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1483,13 +1542,13 @@
     ]
   },
   {
-    "id": "2135307",
-    "ioc": "mtls10.143.92.37.193.sslip.io",
+    "id": "2137500",
+    "ioc": "gzn.yve.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1497,13 +1556,13 @@
     ]
   },
   {
-    "id": "2135306",
-    "ioc": "htyba.ybjka.top",
+    "id": "2137499",
+    "ioc": "ftrm7jf7izq88kt.icu",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1511,13 +1570,13 @@
     ]
   },
   {
-    "id": "2135305",
-    "ioc": "eyfvrzxfan.shop",
+    "id": "2137498",
+    "ioc": "fox.boxhahainput.space",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1525,13 +1584,13 @@
     ]
   },
   {
-    "id": "2135304",
-    "ioc": "declgnbilx.shop",
+    "id": "2137497",
+    "ioc": "ezbdlhmoxo.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1539,13 +1598,13 @@
     ]
   },
   {
-    "id": "2135303",
-    "ioc": "cyberstrike.yucc.xyz",
+    "id": "2137496",
+    "ioc": "cyber.38.55.121.16.sslip.io",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1553,13 +1612,13 @@
     ]
   },
   {
-    "id": "2135302",
-    "ioc": "cyberstrike.168-110-206-41.sslip.io",
+    "id": "2137495",
+    "ioc": "csai.tarxf.com",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1567,13 +1626,13 @@
     ]
   },
   {
-    "id": "2135301",
-    "ioc": "cc.hackrss.net",
+    "id": "2137494",
+    "ioc": "cs.alphastock.cfd",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1581,13 +1640,13 @@
     ]
   },
   {
-    "id": "2135300",
-    "ioc": "bedkflqlgl.shop",
+    "id": "2137493",
+    "ioc": "azi.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1595,13 +1654,13 @@
     ]
   },
   {
-    "id": "2135299",
-    "ioc": "acttrvexa.xyz",
+    "id": "2137492",
+    "ioc": "601.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1609,13 +1668,13 @@
     ]
   },
   {
-    "id": "2135298",
-    "ioc": "8pt.745928.shop",
+    "id": "2137491",
+    "ioc": "3dx.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1623,13 +1682,13 @@
     ]
   },
   {
-    "id": "2135297",
-    "ioc": "5vh.745928.shop",
+    "id": "2137490",
+    "ioc": "2eu.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",
@@ -1637,13 +1696,13 @@
     ]
   },
   {
-    "id": "2135296",
-    "ioc": "5tg.2eu.745928.shop",
+    "id": "2137489",
+    "ioc": "21s.745928.shop",
     "type": "domain",
     "threatType": "botnet_cc",
     "malware": "Unknown malware",
     "confidence": 100,
-    "firstSeen": "2026-12-31 12:26:38 UTC",
+    "firstSeen": "2027-01-01 12:55:14 UTC",
     "tags": [
       "AOF",
       "CyberStrikeAI",

@@ -4,11 +4,213 @@
     "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
     "source": "Dark Reading",
     "category": "Analysis",
-    "published": "2026-12-31T13:51:49.195Z",
+    "published": "2027-01-01T14:27:48.689Z",
     "summary": "No summary provided by feed.",
     "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
     "severity": "Info",
     "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2027-01-01T13:31:39.000Z",
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "severity": "High",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T11:30:00.000Z",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the ",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T11:20:28.000Z",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cyberse",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T10:32:44.000Z",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sif",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T07:02:29.000Z",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain cust",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "severity": "High",
+    "cves": [],
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T06:54:38.000Z",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records an",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T05:47:13.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) ca",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2027-01-01T02:03:26.000Z",
+    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things mes",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Ransomware"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-31T20:56:54.000Z",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-31T16:14:11.000Z",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-31T15:49:47.000Z",
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly90aGVoYW",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "source": "The Hacker News",
+    "category": "Threat News",
+    "published": "2026-12-31T15:17:26.000Z",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, ",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "severity": "Critical",
+    "cves": [],
+    "tags": [
+      "Zero-Day"
+    ]
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuYm",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "source": "BleepingComputer",
+    "category": "Threat News",
+    "published": "2026-12-31T14:45:30.000Z",
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-31T14:30:54.000Z",
+    "summary": "No summary provided by feed.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "severity": "Info",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuZG",
+    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "source": "Dark Reading",
+    "category": "Analysis",
+    "published": "2026-12-31T14:00:00.000Z",
+    "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+    "severity": "Medium",
+    "cves": [],
+    "tags": []
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cuY2",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "source": "CISA Advisories",
+    "category": "Advisory",
+    "published": "2026-12-31T12:00:00.000Z",
+    "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for mal",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-160777"
+    ],
     "tags": []
   },
   {
@@ -312,18 +514,6 @@
     "tags": []
   },
   {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-30T02:38:42.000Z",
-    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identifie",
-    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
     "source": "Dark Reading",
@@ -350,96 +540,6 @@
     ]
   },
   {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-29T19:17:32.000Z",
-    "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "severity": "Critical",
-    "cves": [
-      "CVE-2026-81735"
-    ],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Wyoming declares state of emergency after flood of cyberattacks",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-29T16:32:43.000Z",
-    "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T16:11:48.000Z",
-    "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini ",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "severity": "High",
-    "cves": [],
-    "tags": [
-      "Cloud"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T16:11:45.000Z",
-    "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention",
-    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T16:07:53.000Z",
-    "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A rebo",
-    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-29T15:00:16.000Z",
-    "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-    "severity": "Info",
-    "cves": [],
-    "tags": [
-      "Cloud"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Hidden Claude Code data collector used on less than 10% of users",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-29T14:43:10.000Z",
-    "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuZG",
     "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
     "source": "Dark Reading",
@@ -460,70 +560,6 @@
     "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
     "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
     "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T12:46:39.000Z",
-    "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv",
-    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-    "severity": "Info",
-    "cves": [
-      "CVE-2026-157642"
-    ],
-    "tags": [
-      "Linux"
-    ]
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T12:31:15.000Z",
-    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been",
-    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-    "severity": "Critical",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuYm",
-    "title": "Red Hat takes Ansible Galaxy offline following security breach",
-    "source": "BleepingComputer",
-    "category": "Threat News",
-    "published": "2026-12-29T12:28:42.000Z",
-    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "A Defensive Framework to Mitigate Agentic Attacks",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T12:15:11.000Z",
-    "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the ",
-    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly90aGVoYW",
-    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-    "source": "The Hacker News",
-    "category": "Threat News",
-    "published": "2026-12-29T12:03:05.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of ",
-    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-    "severity": "Critical",
     "cves": [],
     "tags": []
   },
@@ -745,30 +781,6 @@
     "tags": []
   },
   {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-21T19:31:58.000Z",
-    "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-    "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuZG",
-    "title": "How SelectQuote Turned Compliance Into Better Access Control",
-    "source": "Dark Reading",
-    "category": "Analysis",
-    "published": "2026-12-21T15:27:39.000Z",
-    "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
-    "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-    "severity": "Info",
-    "cves": [],
-    "tags": []
-  },
-  {
     "id": "aHR0cHM6Ly93d3cuY2",
     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
     "source": "CISA Advisories",
@@ -950,19 +962,5 @@
       "CVE-2022-32793"
     ],
     "tags": []
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cuY2",
-    "title": "Schneider Electric Google Brotli Decoder",
-    "source": "CISA Advisories",
-    "category": "Advisory",
-    "published": "2026-12-15T12:00:00.000Z",
-    "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-    "severity": "Critical",
-    "cves": [],
-    "tags": [
-      "Microsoft"
-    ]
   }
 ]
